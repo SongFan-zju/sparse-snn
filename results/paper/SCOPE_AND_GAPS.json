@@ -1,14 +1,9 @@
 {
   "standard_CIFAR100_ResNet18": {
-    "status": "unverified_not_in_main_table",
-    "reason": "Historical R18 scripts/configuration found, but an explicit matched same-L/T standard signed binary pair with actual official10000test metrics has not been verified; no Fast-SNN or M3 substitution",
-    "search_leads": [
-      "configs/experiments.json",
-      "results/teacher_phase_t2_20261104",
-      "results/warm_channel_ecl_triangular_control_20261104",
-      "results/diagonal_phase_t2_20261104"
-    ],
-    "known_issue": "These legacy summaries state official_test_read=false and show development/confirmation only."
+    "status": "official_T2_CE_KD_reported_in_main_table",
+    "notes": "L2/T2 full J has an official endpoint of 78.71%. A same-recipe triangular arm is unavailable. The historical L2/T4 recursive shared-phase pair has official results of 80.18% vs 79.34%.",
+    "historical_pair": "results/table1_completion_20261126/resnet18_historical_kd_pair.json",
+    "historical_source_recheck": "results/teacher_phase_t4_20261105/source_recheck_20261201.json"
   },
   "excluded": [
     "T15 all new paper material",
@@ -19,5 +14,12 @@
   ],
   "historical_negative_exception": "ViStream uses a truncated ResNet50; retained explicitly as a historical supplementary negative result, not a revived R50 experiment or main classification backbone.",
   "private_paths": "Machine absolute paths rewritten to repository-relative identifiers or ${EXTERNAL_ROOT}/basename; original source hashes retained.",
-  "single_seed": 2026100321
+  "single_seed": 2026100321,
+  "ImageNet_1K": {
+    "status": "four_matched_pairs_complete",
+    "validation_images": 50000,
+    "direct_only_cells": 4,
+    "ATan": "Fused backend timing only. No ImageNet-1K ATan accuracy endpoint.",
+    "data_provenance": "results/imagenet1k_r34_vgg16_20261128/plan.json"
+  }
 }

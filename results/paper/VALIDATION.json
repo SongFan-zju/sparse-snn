@@ -1,16 +1,16 @@
 {
   "status": "passed",
-  "containers": 21,
-  "records": 1105,
-  "source_manifest_entries": 1159,
-  "full_epoch_histories": 121,
-  "epoch_records": 19642,
+  "containers": 23,
+  "records": 1422,
+  "source_manifest_entries": 1476,
+  "full_epoch_histories": 150,
+  "epoch_records": 22106,
   "pending_pairs": 0,
   "original_source_hashes_preserved": true,
   "training_or_GPU_work": false,
   "initial_packaging_scope": "Lossless CPU text packing, all record/content/container/raw-source hashes, complete epoch text, unchanged result tables, no model/data/log/script/symlink files",
   "initial_result_tables_byte_identical": true,
-  "scope": "Historical packing verification plus the CIFAR100 T4 pairs, 20 ATan endpoints and two ResNet18 CE+KD endpoints and DVS128 ResNet18 retraining checkpoints",
+  "scope": "Historical packing verification plus the CIFAR100 T4 pairs, 20 ATan endpoints and two ResNet18 CE+KD endpoints and DVS128 ResNet18 retraining checkpoints, ImageNet-1K paired results and CIFAR100 results completed on 2026-12-01",
   "cifar100_t4_supplement": {
     "checked_utc": "2026-11-27T01:40:40.322904+00:00",
     "matched_pairs": 4,
@@ -49,5 +49,22 @@
     "epoch": 160,
     "training_images": 8000000,
     "checkpoint_hash_verified": true
+  },
+  "results_20261201": {
+    "checked_utc": "2026-12-01T06:28:32.572775+00:00",
+    "new_evidence": {
+      "records": 317,
+      "histories": 29,
+      "epoch_records": 2464
+    },
+    "imagenet_matched_pairs": 4,
+    "imagenet_direct_results": 8,
+    "cifar_r20_matched_pairs": 4,
+    "portable_endpoint_tables": true,
+    "cifar_ce_kd_chase_endpoints": 2,
+    "continuation_test_endpoints": 4,
+    "verified_main_csv_json_rows": 44,
+    "historical_cifar_resnet18_rows": 1,
+    "verified_bundle_and_manifest_entries": 1476
   }
 }

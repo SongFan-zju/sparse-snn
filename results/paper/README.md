@@ -1,18 +1,61 @@
 # Experiment results and reproducibility evidence
 
-`RESULTS_TABLE.csv` and `RESULTS_TABLE.json` separate QCFS source ANN, direct unsigned QCFS, direct signed ECL, triangular fine-tuning and the new gradient. Null means unavailable or not run, never zero. Results use predefined final epochs, retaining negative and tied comparisons. Published-paper references remain separate in source comparison evidence. Standard CIFAR100/ResNet18 appears in the column-sum ablation below. `SCOPE_AND_GAPS.json` documents its historical triangular comparison, and Fast-SNN's author three-stage ResNet18 uses a separate architecture.
+`RESULTS_TABLE.csv` and `RESULTS_TABLE.json` separate QCFS source ANN, direct unsigned QCFS, direct signed ECL, triangular fine-tuning and the new gradient. Null means unavailable or not run. Results use the recorded final epochs, retaining negative and tied comparisons. Published-paper references remain separate in source comparison evidence. The standard CIFAR-100 ResNet18 and Fast-SNN's three-stage ResNet18 use separate architectures.
 
 All currently included experiment rows have their recorded final endpoints. No pending matched pair is recorded in PENDING.json.
 
-CIFAR100 uses official 10000-image test metrics; CIFAR10-DVS uses fixed local9000/1000 membership; DVS128 Gesture uses official trials_to_train/test. Tiny-ImageNet-200 uses official labeled10000-image validation, not ImageNet-1K test. VOC2007 uses official4952-image test and11pointAP50. Both tracking tasks use local MOT16 held-out protocols: ViStream HOTA and DiMP AO are separate metrics and cannot be compared directly. ViStream's truncated ResNet50 is a preserved historical supplementary negative result. T15 and retired R50 classification/Transformer experiments are excluded from the new main results.
+CIFAR-100 uses the official 10,000-image test set. ImageNet-1K and Tiny-ImageNet-200 use their official labeled validation sets of 50,000 and 10,000 images, respectively. CIFAR10-DVS uses a fixed local 9,000/1,000 split and DVS128 Gesture uses the official `trials_to_train/test` split. VOC2007 uses its official 4,952-image test set and 11-point AP50. Local MOT16 tracking results use HOTA for ViStream and AO for DiMP. ViStream's truncated ResNet50 is a historical supplementary result.
 
-`evidence_packed/` contains one UTF-8 JSONL file per logical experiment group, plus shared configs and independent checks. Each line is an object with `path` (the original logical exported filename), `sha256` (SHA256 of the exact UTF-8 `text` bytes), and `text` (the complete exported file). All 121 epoch histories are preserved as full JSONL text inside their records, including intermediate results. Historical protocol status text can reflect an earlier time; the endpoint tables and final assessments define completion.
+`evidence_packed/` contains one UTF-8 JSONL file per logical experiment group, plus shared configs and independent checks. Each line is an object with `path` (the original logical exported filename), `sha256` (SHA256 of the exact UTF-8 `text` bytes), and `text` (the complete exported file). Each included epoch history preserves its intermediate results. The endpoint tables and final assessments record completion.
 
 To retrieve a file, find its entry in `FILE_MANIFEST.json`, read the JSONL container at `bundle_path`, and select the line whose `path` equals `record_path`. Decode `text` as UTF-8. Its SHA256 must equal `content_sha256`; the container SHA256 must equal `bundle_sha256`. Each manifest entry also preserves the original raw `source_sha256`, source identifier, category and prior text-normalization details. Repeated identical exported files can share one record. Packing changes no numeric evidence or raw source hashes.
 
 `IMPLEMENTATION_VARIANTS.json` records actual closed-formT2, horizon-recurrence, nativeFast-SNN and bounded historical variants, forward definitions and code SHA evidence. Coincident-boundary tie conventions can differ; uniform-phase and M3 variants are not relabeled as the current method. `HASH_EVIDENCE.json` preserves recorded source/checkpoint/split hashes. `splits/` preserves all DVS membership and interval labels plus original manifest hashes; Tiny uses official split metadata and its full-manifest hash. Model/data bytes and per-frame predictions are excluded.
 
 `VALIDATION.json` records the CPU packing checks. `BUNDLE_FILES.json` records hashes of all public files except itself. This handoff contains result evidence and does not require the original workstation directory to read.
+
+## ImageNet-1K
+
+Top-1 accuracy (%) on the official 50,000-image validation set. The triangular and full-J endpoints use 10 epochs of cross-entropy fine-tuning from a common QCFS checkpoint, with 12,811,670 training image presentations per arm. A dash indicates a direct-conversion-only configuration. The initial ANN scores were 77.464% for ResNet34 and 73.370% for VGG16.
+
+| Backbone | L | T | QCFS ANN | Direct ECL | Triangular | Full J | J − triangular (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ResNet34 | 2 | 2 | 67.158 | 56.152 | 47.178 | **65.494** | +18.316 |
+| ResNet34 | 2 | 4 | 67.158 | 61.684 | — | — | — |
+| ResNet34 | 4 | 2 | 72.248 | 13.760 | — | — | — |
+| ResNet34 | 4 | 4 | 72.248 | 60.430 | 48.622 | **71.900** | +23.278 |
+| VGG16 | 2 | 2 | 71.628 | 69.566 | 70.886 | **71.404** | +0.518 |
+| VGG16 | 2 | 4 | 71.628 | 67.140 | — | — | — |
+| VGG16 | 4 | 2 | 73.448 | 59.810 | — | — | — |
+| VGG16 | 4 | 4 | 73.448 | 73.026 | 72.976 | **73.494** | +0.518 |
+
+The ResNet34 triangular runs declined during fine-tuning. Relative to direct ECL, full J gained 9.342 pp at L=2/T=2 and 11.470 pp at L=4/T=4. The ImageNet ATan evidence covers backend timing only.
+
+[All eight configurations](supplements/results_20261201/imagenet1k.csv) · [Configurations, histories, endpoint tests and timing](evidence_packed/imagenet1k_20261201.jsonl)
+
+## CIFAR-100 results updated 2026-12-01
+
+Top-1 accuracy (%) on the official 10,000-image test set. Each ResNet20 pair shares the QCFS checkpoint, full 50,000-image training set and CE+KD loss for 160 epochs. The previous L=4 CE-only pairs remain in the evidence. The VGG16 and ResNet18 CE+KD runs are compared here with published numbers under their respective protocols.
+
+| Backbone | L | T | QCFS ANN | Direct ECL | Triangular | Full J | J − triangular (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ResNet20 | 4 | 2 | 65.57 | 47.17 | 59.60 | **59.87** | +0.27 |
+| ResNet20 | 4 | 4 | 65.57 | 60.19 | **65.47** | 65.29 | −0.18 |
+| ResNet20 | 8 | 2 | 67.04 | 33.14 | 59.84 | **60.12** | +0.28 |
+| ResNet20 | 8 | 4 | 67.04 | 56.51 | 64.84 | **65.70** | +0.86 |
+
+At L=8, full J scored 60.12% and 65.70% for T=2 and T=4, respectively, versus 64.91% and 65.35% reported by CS-QCFS. Continuing J alone to epoch 180 and then epoch 200 gave 60.46% and 59.73% at T=2, and 65.08% and 65.04% at T=4. The matched table uses epoch 160 for both arms.
+
+The selected ResNet20 L=4 QCFS source reached 65.57%. Three other source trials reached 54.57% with the initial distillation recipe, 64.55% with an auxiliary static T=2 objective, and 60.00% with an auxiliary hard T=2 objective. Their source and conversion measurements are in the training evidence.
+
+| Backbone | L | T | CE+KD stage | Full J | Published reference | Difference (pp) |
+|---|---:|---:|---|---:|---:|---:|
+| VGG16 | 4 | 2 | 160 epochs from QCFS | 76.75 | CS-QCFS 76.56 | +0.19 |
+| ResNet18 | 2 | 2 | 80 additional epochs from 78.13% | 78.71 | Xia BPTT 78.52 | +0.19 |
+
+The ResNet18 continuation reached 78.90% at epoch 60. The earlier ResNet18 L=2/T=4 result of 80.18% used the historical recursive uniform-phase gradient, with 79.34% for its matched triangular control. A re-evaluation of its exact QCFS source gave 77.13%, and its direct ECL result was 78.96%. The 77.47% source in the T=2 row belongs to a later checkpoint.
+
+[Current, continuation and historical endpoints](supplements/results_20261201/cifar100.csv) · [Source trials, checkpoint hashes and training histories](evidence_packed/cifar100_20261201.jsonl) · [Xia et al., Table 4](https://doi.org/10.1016/j.neucom.2026.132604)
 
 ## CIFAR100 T=4 table supplement
 
