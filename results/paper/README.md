@@ -57,6 +57,19 @@ The ResNet18 continuation reached 78.90% at epoch 60. The earlier ResNet18 L=2/T
 
 [Current, continuation and historical endpoints](supplements/results_20261201/cifar100.csv) · [Source trials, checkpoint hashes and training histories](evidence_packed/cifar100_20261201.jsonl) · [Xia et al., Table 4](https://doi.org/10.1016/j.neucom.2026.132604)
 
+### Best observed accuracy during training
+
+The [accuracy peaks CSV](supplements/results_20261201/accuracy_peaks.csv) lists the highest evaluated Top-1 before each run's last evaluation, the overall observed maximum, and the epoch of each value for all 29 training histories added on December 1. Every peak is backed by an official test or validation result. The main tables use the fixed endpoints above.
+
+| Dataset | Configuration and method | Best observed Top-1 | Epoch | Last evaluation |
+|---|---|---:|---:|---:|
+| ImageNet-1K | ResNet34 L=2/T=2, triangular | 56.696% | 2 | 47.178% |
+| ImageNet-1K | ResNet34 L=4/T=4, triangular | 60.206% | 1 | 48.622% |
+| CIFAR-100 | ResNet18 L=2/T=2, full J | 78.90% | 60 of the continuation | 78.71% |
+| CIFAR-100 | ResNet20 L=8/T=2, full J | 60.46% | 180 | 59.73% |
+
+Both ImageNet-1K ResNet34 full-J runs reached their highest evaluated accuracy at epoch 10. Comparing the observed maxima from each method gives +8.798 pp at L=2/T=2 and +11.694 pp at L=4/T=4. The maxima come from different epochs.
+
 ## CIFAR100 T=4 table supplement
 
 Each pair uses the same QCFS source, the fixed training split of 42,000 images and 160 fine-tuning epochs. Accuracy is Top-1 (%) on the official 10,000-image test set at epoch 160.

@@ -65,6 +65,7 @@
     "continuation_test_endpoints": 4,
     "verified_main_csv_json_rows": 44,
     "historical_cifar_resnet18_rows": 1,
-    "verified_bundle_and_manifest_entries": 1476
+    "verified_bundle_and_manifest_entries": 1476,
+    "verified_peak_summary_histories": 29
   }
 }

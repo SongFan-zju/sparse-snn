@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "d37701bdd1229d6bed4dba1c908c7a15d05304f38fb9cf0a7ce0522be8f62c56",
-      "bytes": 14259
+      "sha256": "fbd6c6174f7dd1538fc7ef433680063f5284736515cbf1e8b3fcdc54d446e47a",
+      "bytes": 15303
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "3405399229d5971acef76846d6453a9de071cccc8a8970b590d2d2a66d532765",
-      "bytes": 2424
+      "sha256": "7b7706da176e426a5994ed55f4bf2775612d8025fc077e2fc5b647d2b131e896",
+      "bytes": 2467
     },
     {
       "path": "ablations/atan/results.csv",
@@ -230,6 +230,11 @@
       "path": "supplements/r18_ce_kd/results.csv",
       "sha256": "38e94e11939a23f38e91ee9c7be38194c74c0f2c85ffe0617c7fc1451feb0db1",
       "bytes": 910
+    },
+    {
+      "path": "supplements/results_20261201/accuracy_peaks.csv",
+      "sha256": "709ed3fdc9e49bab091bb7258c920d93a5300d599bc5474cfc5f9117330925a8",
+      "bytes": 7170
     },
     {
       "path": "supplements/results_20261201/cifar100.csv",
