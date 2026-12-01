@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "bc48eb6bf3982e2f1cb7da23fc726ebfa2cc0334fecdda6550b0cfca11a632e9",
-      "bytes": 1283156
+      "sha256": "b5fadc3c42fe48bad7ace32dfe5422bb1fa9a9137b330dc17752a33a025e3911",
+      "bytes": 1336755
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "63e045348f7e8779b64b458b9578309fb4af9051fb9030044654f93b04baebee",
-      "bytes": 531059
+      "sha256": "5abaa1d8362b5ba201a18a4a7078f5d8ecdecb2198ece00b9871c97ce3791575",
+      "bytes": 549057
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
-      "sha256": "d05789a3ee18136945b70044789da37523bf38f9d2a6c3a0597be8b689d334e5",
-      "bytes": 31027
+      "sha256": "4fa32ebf0f9e1bab11b878b22e4f65c58c6ea07ca11afd588d41e124fad31519",
+      "bytes": 32426
     },
     {
       "path": "PENDING.json",
@@ -23,28 +23,28 @@
     },
     {
       "path": "README.md",
-      "sha256": "fbd6c6174f7dd1538fc7ef433680063f5284736515cbf1e8b3fcdc54d446e47a",
-      "bytes": 15303
+      "sha256": "6289a434669b796022b6b0e8a76aa8d0853d7e62933dcec286418829dde01278",
+      "bytes": 16557
     },
     {
       "path": "RESULTS_TABLE.csv",
-      "sha256": "d784f9e3cdde4d256f5bf79db029ecb676c5d30d0214dbb16c821a5a47e16380",
-      "bytes": 34379
+      "sha256": "d048a65d77e23249cab98b4fcd2f80766d85f5c6221a0ad6b5041da55c419d46",
+      "bytes": 36103
     },
     {
       "path": "RESULTS_TABLE.json",
-      "sha256": "e292d89089d8bed97be78c37610a8f91a3018f5e7863ae0f15a90245450c4639",
-      "bytes": 63927
+      "sha256": "bd19da18f1636233aaa3afff068937c23424e22946c864e819afe1bb918e2d4b",
+      "bytes": 67144
     },
     {
       "path": "SCOPE_AND_GAPS.json",
-      "sha256": "2bec26c21353347df792f7fe6676f8125ca71bb0406cd9891eeb8f1f5cced3d7",
-      "bytes": 1370
+      "sha256": "6e97a9390fe489f0a16e89fcc4998ed88677932f30a671c8938fbb16c9760a75",
+      "bytes": 1643
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "7b7706da176e426a5994ed55f4bf2775612d8025fc077e2fc5b647d2b131e896",
-      "bytes": 2467
+      "sha256": "47310d737cd013d6798f2bcac5e94ac62f51ce93c8ff1b21cb8aa528c24fca42",
+      "bytes": 3132
     },
     {
       "path": "ablations/atan/results.csv",
@@ -90,6 +90,11 @@
       "path": "evidence_packed/cifar100_20261201.jsonl",
       "sha256": "40bfcb0f166e48216155910207855562d3157b4580a65059e39d7027896f655e",
       "bytes": 1065339
+    },
+    {
+      "path": "evidence_packed/cifar100_r18_l4_20261201.jsonl",
+      "sha256": "56c1088f42c1e69dc93f6dd8414cbe575d0c9167382decf2e964cf10c8937d22",
+      "bytes": 342956
     },
     {
       "path": "evidence_packed/cifar10dvs_resnet_20261118.jsonl",
@@ -220,6 +225,11 @@
       "path": "splits/tiny_imagenet_metadata.json",
       "sha256": "ebf9b415f77cd36e3bc9551c16db9af6fd09da13bd1d82c8b9d46a31e161edd6",
       "bytes": 8260
+    },
+    {
+      "path": "supplements/cifar100_r18_l4/results.csv",
+      "sha256": "93dd5618eb22dc541f8f8eb1a68360c5bbbe0fcf2b820866805e4997f992577e",
+      "bytes": 1437
     },
     {
       "path": "supplements/dvs128_r18_retraining/results.csv",

@@ -10,7 +10,7 @@
 
 | 内容 | 入口 |
 |---|---|
-| 最终终点结果与评估口径 | [结果说明](results/paper/README.md)、[CSV 表格](results/paper/RESULTS_TABLE.csv)、[JSON 表格](results/paper/RESULTS_TABLE.json) |
+| 实验结果与评估口径 | [结果说明](results/paper/README.md)、[CSV 表格](results/paper/RESULTS_TABLE.csv)、[JSON 表格](results/paper/RESULTS_TABLE.json) |
 | 各组实际梯度版本、前向规则与冻结代码哈希 | [实现版本索引](results/paper/IMPLEMENTATION_VARIANTS.json) |
 | 动机、证明、假设、反例与中文报告 | [数学研究索引](MATH_RESEARCH_INDEX_ZH.md)、[文献索引](MATH_REFERENCES_ZH.md) |
 | 环境、任务运行入口与外部资源 | [RUNNING.md](RUNNING.md) |
@@ -19,7 +19,7 @@
 
 核心算子为 [triangular_density_horizon.py](src/conversion/triangular_density_horizon.py)，可选加速为 [triangular_density_triton.py](src/conversion/triangular_density_triton.py)，匹配三角对照为 [ecl_triangular_surrogate.py](src/conversion/ecl_triangular_surrogate.py)。历史 T=2 闭式实现和 ViStream 有界神经元另行标注，不混称为当前通用实现。
 
-结果区分来源 ANN、直接转换及微调 SNN，使用预定最终 epoch，保留持平和负结果。CIFAR100 使用官方测试集，Tiny-ImageNet 使用官方带标签验证集，CIFAR10-DVS 使用已保存的固定本地划分，Gesture 使用官方 trials。跟踪来自本地 MOT16 留出任务，不是官方跟踪基准。当前方法的标准 R18 匹配证据未核实的历史项目明确列缺项，不拿不同结构的 Fast-SNN R18 代替。
+结果区分来源 ANN、直接转换及微调 SNN，注明每项成绩的评估轮次并保留持平和负结果。ResNet18 L4/T4 主报官方测试准确率最高的第 140 轮检查点，另列第 160 轮的固定终点。CIFAR100 使用官方测试集，Tiny-ImageNet 使用官方带标签验证集，CIFAR10-DVS 使用已保存的固定本地划分，Gesture 使用官方 trials。跟踪来自本地 MOT16 留出任务，不是官方跟踪基准。当前方法的标准 R18 匹配证据未核实的历史项目明确列缺项，不拿不同结构的 Fast-SNN R18 代替。
 
 数学结论针对条件平均神经元输出的局部 Jacobian；不能写成硬任务损失的精确梯度、无偏全网任务梯度或正确率保证。材料中保留假设与反例。最终跟踪实验未显示相对三角梯度的额外收益，写作时应如实保留这个边界。
 

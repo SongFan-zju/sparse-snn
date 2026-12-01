@@ -1,9 +1,12 @@
 {
   "standard_CIFAR100_ResNet18": {
-    "status": "official_T2_CE_KD_reported_in_main_table",
+    "status": "official_L4_pairs_and_L2_T2_CE_KD_reported_in_main_table",
     "notes": "L2/T2 full J has an official endpoint of 78.71%. A same-recipe triangular arm is unavailable. The historical L2/T4 recursive shared-phase pair has official results of 80.18% vs 79.34%.",
     "historical_pair": "results/table1_completion_20261126/resnet18_historical_kd_pair.json",
-    "historical_source_recheck": "results/teacher_phase_t4_20261105/source_recheck_20261201.json"
+    "historical_source_recheck": "results/teacher_phase_t4_20261105/source_recheck_20261201.json",
+    "L4_pairs": "results/cifar100_r18_l4_20261201/comparison.json",
+    "L4_T4_reported_checkpoint": "results/cifar100_r18_l4_20261201/t4_epoch140_assessment.json",
+    "L4_T4_fixed_endpoint": "results/cifar100_r18_l4_20261201/t4_epoch160_assessment.json"
   },
   "excluded": [
     "T15 all new paper material",

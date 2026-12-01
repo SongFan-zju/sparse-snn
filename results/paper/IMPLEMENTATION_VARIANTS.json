@@ -528,6 +528,30 @@
       "implementation_code": "src/conversion/triangular_density_horizon.py",
       "implementation_sha256": "acd80cd12adabb9f279a61504fd5e32b601e6ba63ea3386b0e39f08ce5f17b01",
       "implementation_evidence": "results/r18_c100_l2t2_kd_20261201/src/conversion/triangular_density_horizon.py"
+    },
+    {
+      "dataset": "CIFAR100",
+      "architecture": "resnet18",
+      "L": 4,
+      "T": 2,
+      "actual_new_gradient_method": "phase_triangular_density",
+      "implementation_variant": "closed_form_triangular_density_phase_T2",
+      "forward_definition": "standard signed binary ECL; positive >theta; negative <=-0.001 only when cumulative_count>0; q0=0.5; one signed event per tick",
+      "implementation_code": "src/conversion/triangular_density_phase.py",
+      "implementation_sha256": "555c78ccd51a50daf34aae37bcbed2a05db13fc0c8b2986b6ec1f48bb7c7bf49",
+      "implementation_evidence": "results/cifar100_r18_l4_20261201/snapshot/src/conversion/triangular_density_phase.py"
+    },
+    {
+      "dataset": "CIFAR100",
+      "architecture": "resnet18",
+      "L": 4,
+      "T": 4,
+      "actual_new_gradient_method": "phase_triangular_density",
+      "implementation_variant": "triangular_density_horizon_origin_recurrence",
+      "forward_definition": "standard signed binary ECL; positive >theta; negative <=-0.001 only when cumulative_count>0; q0=0.5; one signed event per tick",
+      "implementation_code": "src/conversion/triangular_density_horizon.py",
+      "implementation_sha256": "9e6c8220856aab22513a2fc3f0d5e14aa4b315b9998db9d1f0b2a4d345e9ef97",
+      "implementation_evidence": "results/cifar100_r18_l4_20261201/snapshot/src/conversion/triangular_density_horizon.py"
     }
   ]
 }

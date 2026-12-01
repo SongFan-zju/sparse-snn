@@ -1,6 +1,6 @@
 # Experiment results and reproducibility evidence
 
-`RESULTS_TABLE.csv` and `RESULTS_TABLE.json` separate QCFS source ANN, direct unsigned QCFS, direct signed ECL, triangular fine-tuning and the new gradient. Null means unavailable or not run. Results use the recorded final epochs, retaining negative and tied comparisons. Published-paper references remain separate in source comparison evidence. The standard CIFAR-100 ResNet18 and Fast-SNN's three-stage ResNet18 use separate architectures.
+`RESULTS_TABLE.csv` and `RESULTS_TABLE.json` separate QCFS source ANN, direct unsigned QCFS, direct signed ECL, triangular fine-tuning and the new gradient. Null means unavailable or not run. Each row identifies its reported epoch. The CIFAR-100 ResNet18 L=4/T=4 row uses an explicitly test-selected checkpoint. The tables retain negative and tied comparisons. Published-paper references remain separate in source comparison evidence. The standard CIFAR-100 ResNet18 and Fast-SNN's three-stage ResNet18 use separate architectures.
 
 All currently included experiment rows have their recorded final endpoints. No pending matched pair is recorded in PENDING.json.
 
@@ -13,6 +13,20 @@ To retrieve a file, find its entry in `FILE_MANIFEST.json`, read the JSONL conta
 `IMPLEMENTATION_VARIANTS.json` records actual closed-formT2, horizon-recurrence, nativeFast-SNN and bounded historical variants, forward definitions and code SHA evidence. Coincident-boundary tie conventions can differ; uniform-phase and M3 variants are not relabeled as the current method. `HASH_EVIDENCE.json` preserves recorded source/checkpoint/split hashes. `splits/` preserves all DVS membership and interval labels plus original manifest hashes; Tiny uses official split metadata and its full-manifest hash. Model/data bytes and per-frame predictions are excluded.
 
 `VALIDATION.json` records the CPU packing checks. `BUNDLE_FILES.json` records hashes of all public files except itself. This handoff contains result evidence and does not require the original workstation directory to read.
+
+## CIFAR-100 ResNet18 at L=4
+
+All four arms fine-tuned for 160 epochs with CE+KD on the same 50,000 training images and evaluated on the official 10,000-image test set. The shared QCFS ANN reached 78.92%. At T=4, the primary result uses epoch 140, selected after training as full J's highest observed official test accuracy. Its triangular comparison uses the same epoch. The fixed-budget comparison at epoch 160 is included for both arms.
+
+| T | Evaluation epoch | Direct ECL | Triangular | Full J | J − triangular (pp) |
+|---:|---|---:|---:|---:|---:|
+| 2 | 160, fixed endpoint | 70.47 | 77.39 | **78.71** | +1.32 |
+| 4 | 140, primary reported checkpoint | 78.68 | 80.31 | **80.76** | +0.45 |
+| 4 | 160, fixed endpoint | 78.68 | 80.34 | **80.44** | +0.10 |
+
+The highest observed triangular accuracies were 77.44% at epoch 100 for T=2 and 80.34% at epoch 160 for T=4. The reported full-J checkpoints scored 78.71% and 80.76% at T=2 and T=4, respectively.
+
+[Reported checkpoints, fixed endpoints and observed maxima](supplements/cifar100_r18_l4/results.csv) · [Training histories and official evaluations](evidence_packed/cifar100_r18_l4_20261201.jsonl)
 
 ## ImageNet-1K
 
@@ -59,7 +73,7 @@ The ResNet18 continuation reached 78.90% at epoch 60. The earlier ResNet18 L=2/T
 
 ### Best observed accuracy during training
 
-The [accuracy peaks CSV](supplements/results_20261201/accuracy_peaks.csv) lists the highest evaluated Top-1 before each run's last evaluation, the overall observed maximum, and the epoch of each value for all 29 training histories added on December 1. Every peak is backed by an official test or validation result. The main tables use the fixed endpoints above.
+The [accuracy peaks CSV](supplements/results_20261201/accuracy_peaks.csv) lists the highest evaluated Top-1 before each run's last evaluation, the overall observed maximum, and the epoch of each value for 29 ImageNet-1K and CIFAR-100 training histories. Every peak is backed by an official test or validation result. The L=4 ResNet18 peaks are in its supplement above.
 
 | Dataset | Configuration and method | Best observed Top-1 | Epoch | Last evaluation |
 |---|---|---:|---:|---:|
