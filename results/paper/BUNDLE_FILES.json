@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "35a509e2dc93f27b467f44ff155f0c00cbc02e70eab2bd279d192791b97b4ec7",
-      "bytes": 1410799
+      "sha256": "6d1acfaf4f6347ee74a9523ebdbdb08ebb63134b496ff8c24163d355b4e674a1",
+      "bytes": 1429195
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "935e62bc4a81dc6dc0004c4c46d6e94520e713104fa5866fb33905c93f851a0a",
-      "bytes": 570632
+      "sha256": "67e33a2d1a2993504fef4e50d5208f821a958e16b5e0f1cfcad340a46bbd5a03",
+      "bytes": 584153
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6f539f4ae40969ae90c382bb3e3f962a455a197cecfbab4d9db65bb68bea2dfb",
-      "bytes": 18547
+      "sha256": "d8d36c0615b0f4b28a9a0a7e482e397180721d24c7d4d40824a99261181db812",
+      "bytes": 20389
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "542549e67c5875b52d49ba6975e942a5397e22135505465ab14ecc60f24622cc",
-      "bytes": 3823
+      "sha256": "b6de493517cf43dd9b1c9816f13d9e2d616c767e375e83e6147ce08c2440e488",
+      "bytes": 4084
     },
     {
       "path": "ablations/atan/results.csv",
@@ -150,6 +150,11 @@
       "path": "evidence_packed/imagenet1k_20261201.jsonl",
       "sha256": "38a3659c0a99fa44f19c6766ec04077928ca14533d43359bc2c424c326e59834",
       "bytes": 265376
+    },
+    {
+      "path": "evidence_packed/imagenet_r34_l4_followup_20261205.jsonl",
+      "sha256": "92ed4f10c7ea7293e8b4e98218f1dc95280d76492cbe89c98cadeb9d1f2a74be",
+      "bytes": 38200
     },
     {
       "path": "evidence_packed/independent_checks.jsonl",
@@ -265,6 +270,16 @@
       "path": "supplements/dvs128_r18_retraining/results.csv",
       "sha256": "0521f451051611570cd8bf00584bf218c131c943bc5b3c41c1a96d635db75b52",
       "bytes": 1017
+    },
+    {
+      "path": "supplements/imagenet_r34_l4_followup/comparison.json",
+      "sha256": "409a2841fe7bf0c9273928e68ab413d84eb594977c1dcaa5ad4c457916284de7",
+      "bytes": 8859
+    },
+    {
+      "path": "supplements/imagenet_r34_l4_followup/results.csv",
+      "sha256": "86437b942ecb5ae3414c49622f9e094e60b07235c673786a3fcde2f6d389c3db",
+      "bytes": 4099
     },
     {
       "path": "supplements/r18_ce_kd/results.csv",

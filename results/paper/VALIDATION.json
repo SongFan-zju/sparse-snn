@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 26,
-  "records": 1582,
-  "source_manifest_entries": 1636,
+  "containers": 27,
+  "records": 1603,
+  "source_manifest_entries": 1657,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 1,
@@ -110,5 +110,13 @@
     "images_per_epoch": 50000,
     "endpoint_checkpoint_hashes_verified": 2,
     "exported_raw_config_and_test_results": 12
+  },
+  "imagenet_r34_l4_followup": {
+    "official_validation_images": 50000,
+    "rows": 13,
+    "checkpoint_files_rehashed": 6,
+    "evidence_records": 21,
+    "original_main_table_retained": true,
+    "stopped_run_reported_at_last_verified_checkpoint": true
   }
 }

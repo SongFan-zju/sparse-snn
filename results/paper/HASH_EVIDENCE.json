@@ -12625,6 +12625,271 @@
       "evidence": "results/cifar100_r18_l2t4_matched_20261205/adali/test_epoch160.json",
       "field": "/checkpoint_sha256",
       "sha256": "045001299a784d5c370ad9165dba7b220bc1675f8ebabb0f3f034519a772a55b"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T2_quantizer_aligned_best_verified_224.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T2_quantizer_aligned_best_verified_224.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "10d7adb34c2d282e74648fdae775ccf8f72be5015fe30509a126287757fc5c23"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T2_quantizer_aligned_direct_verified_224.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T4_EMA_epoch4_assessment.json",
+      "field": "/official_SNN_T4/checkpoint_sha256",
+      "sha256": "0b5d185a16287c68b6a6abf0174c6ebe91b340f3b44b6af9e8ec6c9ba188762e"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T4_best_224_verified.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0b5d185a16287c68b6a6abf0174c6ebe91b340f3b44b6af9e8ec6c9ba188762e"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T4_quantizer_aligned_best_verified_224.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T4_quantizer_aligned_best_verified_224.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "82fae7c86589965bdb8f88aedfe353d5100d801288055bcd623913c4d09b26cf"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/L4_T4_quantizer_aligned_direct_verified_224.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_eight_phase_from_grouped_224/assessment.json",
+      "field": "/donor_sha256",
+      "sha256": "10d7adb34c2d282e74648fdae775ccf8f72be5015fe30509a126287757fc5c23"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_eight_phase_from_grouped_224/assessment.json",
+      "field": "/four_phase_baseline/checkpoint_sha256",
+      "sha256": "10d7adb34c2d282e74648fdae775ccf8f72be5015fe30509a126287757fc5c23"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_eight_phase_from_grouped_224/assessment.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_quantizer_aligned_full_j_73398_staged_224/config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_quantizer_aligned_full_j_73398_staged_224/config.json",
+      "field": "/teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_quantizer_aligned_full_j_73398_staged_224/config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_quantizer_aligned_full_j_73398_staged_224/config.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T2_quantizer_aligned_full_j_73398_staged_224/test_epoch8.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "10d7adb34c2d282e74648fdae775ccf8f72be5015fe30509a126287757fc5c23"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_Full_J_epoch12_test_profile_288.json",
+      "field": "/baseline_224/checkpoint_sha256",
+      "sha256": "19f97ba5b77f24fa32d5159059aba0a8db3e243000f97633ad11b712daced68c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_Full_J_epoch12_test_profile_288.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "19f97ba5b77f24fa32d5159059aba0a8db3e243000f97633ad11b712daced68c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_Full_J_epoch12_test_profile_288.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_Full_J_epoch12_test_profile_288.json",
+      "field": "/source_sha256",
+      "sha256": "1524c49bfcd1e096dac6faddaac8dc33ffde47fc0101ceadfbbb1205dcc68495"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_eight_phase_from_grouped_224/assessment.json",
+      "field": "/donor_sha256",
+      "sha256": "82fae7c86589965bdb8f88aedfe353d5100d801288055bcd623913c4d09b26cf"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_eight_phase_from_grouped_224/assessment.json",
+      "field": "/four_phase_baseline/checkpoint_sha256",
+      "sha256": "82fae7c86589965bdb8f88aedfe353d5100d801288055bcd623913c4d09b26cf"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_eight_phase_from_grouped_224/assessment.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/config.json",
+      "field": "/teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/config.json",
+      "field": "/warm_start_snn_sha256",
+      "sha256": "a88c873bd4bbb2714c548379dfb18943a124cfbea6f695e07434efc82bf5d547"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/config.json",
+      "field": "/source_sha256",
+      "sha256": "1524c49bfcd1e096dac6faddaac8dc33ffde47fc0101ceadfbbb1205dcc68495"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_full_j_ema/test_epoch4.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0b5d185a16287c68b6a6abf0174c6ebe91b340f3b44b6af9e8ec6c9ba188762e"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/config.json",
+      "field": "/teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/config.json",
+      "field": "/warm_start_snn_sha256",
+      "sha256": "886b52428c40550db293282fe639f0924e841877683e857b7eef89e6e2d44530"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/config.json",
+      "field": "/source_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/test_epoch2.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "82fae7c86589965bdb8f88aedfe353d5100d801288055bcd623913c4d09b26cf"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/teacher_sha256",
+      "sha256": "cd907fc2a0de2292b2ba2b27d2216bc672d84632d1cf20058d01c0c03b5e020e"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "6bea62686c9d6afeafde9dcc1f38e8a5fb89984622f1a36edba6f59ddb433045"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/initializer_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/extension/donor_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/extension/teacher_change/from_teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/config.json",
+      "field": "/extension/teacher_change/from_teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_r101_224/test_epoch26.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0dc2f1c082553ec8105e6d21b6859f8c16bf57ae7db4fcf95743c9ac921c2f19"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_ra4_224/config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_ra4_224/config.json",
+      "field": "/teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_ra4_224/config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_ra4_224/config.json",
+      "field": "/initializer_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_channel_progressive_ra4_224/test_epoch24.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_progressive_epoch24_native_conversion_224/assessment.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_progressive_epoch24_native_conversion_224/assessment.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/resnet34_L4_qcfs_progressive_epoch24_native_conversion_224/assessment.json",
+      "field": "/source_ANN/checkpoint_sha256",
+      "sha256": "0363f360dda68e40ee8854ed8f71853320771698c0b5f060f2216191bcd63ec3"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/stop_imagenet_at_user_request_20261205.json",
+      "field": "/rows/resnet34_L4_T4_quantizer_aligned_full_j_73398_last_two_224/latest_evaluated_checkpoint/test/checkpoint_sha256",
+      "sha256": "82fae7c86589965bdb8f88aedfe353d5100d801288055bcd623913c4d09b26cf"
+    },
+    {
+      "evidence": "results/imagenet1k_r34_target_20261201/stop_imagenet_at_user_request_20261205.json",
+      "field": "/rows/resnet34_L4_qcfs_channel_progressive_r101_224/latest_evaluated_checkpoint/test/checkpoint_sha256",
+      "sha256": "0dc2f1c082553ec8105e6d21b6859f8c16bf57ae7db4fcf95743c9ac921c2f19"
     }
   ]
 }

@@ -47,6 +47,25 @@ The ResNet34 triangular runs declined during fine-tuning. Relative to direct ECL
 
 [All eight configurations](supplements/results_20261201/imagenet1k.csv) · [Configurations, histories, endpoint tests and timing](evidence_packed/imagenet1k_20261201.jsonl)
 
+## ImageNet-1K ResNet-34 follow-up at L=4
+
+All rows in this follow-up use the 50,000-image official validation set. The selected channel-wise QCFS source reached 73.398% Top-1. The single-state and grouped neurons use one shared-backbone inference per image.
+
+| Configuration | T | Validation crop | Membrane states | Top-1 (%) | Stage |
+|---|---:|---:|---:|---:|---|
+| Standard signed ECL from the 73.398% source | 2 | 224 | 1 | 29.188 | Direct conversion |
+| Standard signed ECL from the 73.398% source | 4 | 224 | 1 | 64.284 | Direct conversion |
+| Standard full J with EMA | 4 | 224 | 1 | 72.550 | Evaluated EMA at epoch 4 |
+| Four-phase grouped conversion | 2 | 224 | 4 | 74.606 | Direct conversion |
+| Four-phase grouped full J | 2 | 224 | 4 | 74.868 | Evaluated at epoch 8 |
+| Four-phase grouped conversion | 4 | 224 | 4 | 74.484 | Direct conversion |
+| Four-phase grouped full J | 4 | 224 | 4 | 74.632 | Best verified checkpoint at epoch 2 before stopping |
+| Standard full J, resolution re-evaluation | 4 | 288 | 1 | 74.642 | Same epoch-12 checkpoint scored 72.302% at 224 |
+
+The four-phase grouped SNN uses initial threshold fractions 0.125, 0.375, 0.625 and 0.875. The grouped full-J refinements use CE and distillation with a shared backbone, updating layer4 and the classifier after the first epoch at T=2, and layer3, layer4 and the classifier at T=4. The grouped T=4 run was stopped during epoch 4 and its last completed official evaluation was epoch 2. The supplemental table also includes eight-state inference probes and the stopped alternative QCFS source.
+
+[Normalized follow-up data](supplements/imagenet_r34_l4_followup/results.csv) · [Protocols and checkpoint identifiers](supplements/imagenet_r34_l4_followup/comparison.json) · [Packed official evaluations](evidence_packed/imagenet_r34_l4_followup_20261205.jsonl)
+
 ## CIFAR-100 results updated 2026-12-01
 
 Top-1 accuracy (%) on the official 10,000-image test set. Each ResNet20 pair shares the QCFS checkpoint, full 50,000-image training set and CE+KD loss for 160 epochs. The previous L=4 CE-only pairs remain in the evidence. The VGG16 and ResNet18 CE+KD runs are compared here with published numbers under their respective protocols.
