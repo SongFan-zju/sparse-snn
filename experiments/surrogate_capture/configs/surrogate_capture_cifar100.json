@@ -1,0 +1,33 @@
+{
+  "defaults": {
+    "seed": 2026100321,
+    "architecture": "resnet18",
+    "base_width": 64,
+    "stage": "snn",
+    "dataset": "cifar100",
+    "L": 2,
+    "T": 4,
+    "epochs": 160,
+    "batch_size": 512,
+    "lr": 0.008,
+    "min_lr": 0.0001,
+    "warmup_epochs": 5,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "gradient_clip": 5.0,
+    "kd_weight": 0.5,
+    "temperature": 2.0,
+    "teacher_chunk": 512,
+    "augmentation": "mixup_cutmix",
+    "eval_epochs": [],
+    "official_test_epochs": [1, 40, 80, 120, 160],
+    "training_examples": 50000,
+    "use_full_cifar100_training_set": true
+  },
+  "experiments": {
+    "r18-adali-l2t4": {"method": "adali"},
+    "r18-dspike-l2t4": {"method": "dspike"},
+    "r18-adali-l2t2": {"method": "adali", "T": 2},
+    "r18-dspike-l2t2": {"method": "dspike", "T": 2}
+  }
+}
