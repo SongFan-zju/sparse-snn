@@ -152,9 +152,9 @@ Fine-tuning starts from the same 76.53% QCFS source and uses the same signed ECL
 | T | Direct | Triangular | ATan | Dspike | AdaLi | Full J |
 |---:|---:|---:|---:|---:|---:|---:|
 | 2 | 72.63 | 76.16 | — | 73.70 | 76.31 | 76.75 |
-| 4 | 76.54 | — | — | — | — | — |
+| 4 | 76.54 | — | — | — | — | 78.87 |
 
-Dashes mark runs awaiting the 160-epoch endpoint.
+Dashes indicate cells without a completed CE+KD endpoint.
 
 The T=4 Direct evaluation uses batch 512, matching the fine-tuned checkpoint evaluations. The historical direct evaluation at batch 256 is available in the evidence. The supplement records the highest measured checkpoints separately from the fixed endpoints.
 

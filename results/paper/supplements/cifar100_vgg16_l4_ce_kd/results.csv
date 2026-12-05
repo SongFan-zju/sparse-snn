@@ -5,3 +5,4 @@ T,method,status,endpoint_top1,correct,test_count,endpoint_epoch,training_batch,e
 2,AdaLi,complete,76.31,7631,10000,160,1024,512,7840,76.31,160,385156fc2ce8ef1e77b5ea26c2dc4482a8d17e64660e4596c81881d556acf0f8,results/cifar100_vgg16_l4_ce_kd_20261205/t2_adali/test_epoch160.json
 2,Full J,complete,76.75,7675,10000,160,1024,512,7840,76.75,160,37c8df3f600e785960400af58864e639b9dff76e71e227109eef93a30dccb2ba,results/cifar100_vgg16_l4_ce_kd_20261205/t2_full_j/test_epoch160.json
 4,Direct,complete,76.54,7654,10000,0,,512,,,,a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57,results/cifar100_vgg16_l4_ce_kd_20261205/t4_direct/test.json
+4,Full J,complete,78.87,7887,10000,160,1024,512,7840,78.87,160,c1c3a32d66f347a5e5567bf24096c31f9e03f45c43c6cb31892551e3dc9f545f,results/cifar100_vgg16_l4_ce_kd_20261205/t4_full_j/test_epoch160.json

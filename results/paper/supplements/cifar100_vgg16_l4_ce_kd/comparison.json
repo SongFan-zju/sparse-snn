@@ -90,6 +90,22 @@
       "evaluation_batch": 512,
       "checkpoint_sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57",
       "evidence": "results/cifar100_vgg16_l4_ce_kd_20261205/t4_direct/test.json"
+    },
+    {
+      "T": 4,
+      "method": "Full J",
+      "status": "complete",
+      "endpoint_top1": 78.87,
+      "correct": 7887,
+      "test_count": 10000,
+      "endpoint_epoch": 160,
+      "evaluation_batch": 512,
+      "training_batch": 1024,
+      "optimizer_updates": 7840,
+      "peak_top1": 78.87,
+      "peak_epoch": 160,
+      "checkpoint_sha256": "c1c3a32d66f347a5e5567bf24096c31f9e03f45c43c6cb31892551e3dc9f545f",
+      "evidence": "results/cifar100_vgg16_l4_ce_kd_20261205/t4_full_j/test_epoch160.json"
     }
   ],
   "source_ann_top1": 76.53,
