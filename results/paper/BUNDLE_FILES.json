@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "6d1acfaf4f6347ee74a9523ebdbdb08ebb63134b496ff8c24163d355b4e674a1",
-      "bytes": 1429195
+      "sha256": "d1db0faa451d4bf72c6f90b83b1ebb06bc648deaee790430f7ef2523262aae49",
+      "bytes": 1433827
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "67e33a2d1a2993504fef4e50d5208f821a958e16b5e0f1cfcad340a46bbd5a03",
-      "bytes": 584153
+      "sha256": "651ae6c78973951f03bbbabab1a3d944cbe8dcf5a264320ddad70b58ec9f729d",
+      "bytes": 585881
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -18,13 +18,13 @@
     },
     {
       "path": "PENDING.json",
-      "sha256": "155ef6e149c1b6a87b64c2de490154e7e9228175f6f9b111012be26d8cbc3b56",
-      "bytes": 1106
+      "sha256": "e58adb7d0d5685f17941e6a69fd2d96c46ca7d0a72860ee2dd98f0cf3b883237",
+      "bytes": 834
     },
     {
       "path": "README.md",
-      "sha256": "d8d36c0615b0f4b28a9a0a7e482e397180721d24c7d4d40824a99261181db812",
-      "bytes": 20389
+      "sha256": "f4f3d4b822bc2b2d05427171750b8a7d19ab3607a33d04f41ee8e6a85e8c859b",
+      "bytes": 20412
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,7 +43,7 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "b6de493517cf43dd9b1c9816f13d9e2d616c767e375e83e6147ce08c2440e488",
+      "sha256": "46acf818513c48ecaa590327e8e955c2748e3554c2d37af8a513c1d06702c5f6",
       "bytes": 4084
     },
     {
@@ -108,8 +108,8 @@
     },
     {
       "path": "evidence_packed/cifar100_r18_l2t4_matched_20261205.jsonl",
-      "sha256": "773ba004dae9a66570b941e8bdb5589d68db58734b81ec9e9a0f045f85dcd5d9",
-      "bytes": 17203
+      "sha256": "6a603e9a3f14d4770bf60930a60fc1e85d4106b60a45211919ae2ddc9a0c6e29",
+      "bytes": 25838
     },
     {
       "path": "evidence_packed/cifar100_r18_l4_20261201.jsonl",
@@ -253,13 +253,13 @@
     },
     {
       "path": "supplements/cifar100_r18_l2t4_matched/comparison.json",
-      "sha256": "7aadacbfaf48f1bdab047c87c6f030253bf016971587e1b8cb702a6b5e3fb1c1",
-      "bytes": 1698
+      "sha256": "4d977963ef9fb54a242c3250dc23f8988c8a4172b354c59af63df90f8dfb17f2",
+      "bytes": 2010
     },
     {
       "path": "supplements/cifar100_r18_l2t4_matched/results.csv",
-      "sha256": "cc74043265960c55ddb9856c567aadd5e2e87dd91618aa5a84748c32d16e3750",
-      "bytes": 491
+      "sha256": "7d16a6e8a44861055d23ffdb15488078a087a684224d5f97576084cc09f1790e",
+      "bytes": 641
     },
     {
       "path": "supplements/cifar100_r18_l4/results.csv",

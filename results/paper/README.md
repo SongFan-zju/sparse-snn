@@ -137,9 +137,9 @@ The runs share the QCFS checkpoint with 77.47% ANN Top-1, frozen teacher, signed
 
 | Full J (%) | Dspike (%) | AdaLi (%) |
 |---:|---:|---:|
-| Pending | 79.92 | 80.51 |
+| 80.93 | 79.92 | 80.51 |
 
-The full-J run is in progress. Its final comparison is pending.
+At the matched endpoint, full J − Dspike is +1.01 pp and full J − AdaLi is +0.42 pp.
 
 [Results CSV](supplements/cifar100_r18_l2t4_matched/results.csv) · [Comparison and provenance](supplements/cifar100_r18_l2t4_matched/comparison.json) · [AdaLi and Dspike trajectory Release](https://github.com/SongFan-zju/sparse-snn/releases/tag/surrogate-capture-cifar100-l2t4-20261205-bf16)
 <!-- matched-r18-l2t4-end -->

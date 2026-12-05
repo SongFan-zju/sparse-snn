@@ -20,8 +20,15 @@
   "results": [
     {
       "method": "J",
-      "status": "running",
-      "endpoint_epoch": 160
+      "status": "complete",
+      "endpoint_epoch": 160,
+      "correct": 8093,
+      "test_count": 10000,
+      "endpoint_top1": 80.93,
+      "peak_epoch": 160,
+      "peak_top1": 80.93,
+      "checkpoint_sha256": "3aa58f6fb9e6b916fbd87782e0141ef26b742b1b4144a021f98cc7bd5ecbd270",
+      "evidence": "results/cifar100_r18_l2t4_matched_20261205/j/test_epoch160.json"
     },
     {
       "method": "Dspike",
