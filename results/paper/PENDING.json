@@ -1,6 +1,17 @@
 {
-  "ready_for_final_paper_push": true,
-  "pending_rows": [],
+  "ready_for_final_paper_push": false,
+  "pending_rows": [
+    {
+      "id": "r18_l2t4_matched_j",
+      "dataset": "CIFAR100",
+      "architecture": "resnet18",
+      "L": 2,
+      "T": 4,
+      "epoch": 160,
+      "status": "running",
+      "evidence": "results/cifar100_r18_l2t4_matched_20261205/j/test_epoch160.json"
+    }
+  ],
   "expected_update_sources": [
     "results/tiny_imagenet_sg_20261120/cases/resnet34_L4_T4/triangular/summary.json",
     "results/tiny_imagenet_sg_20261120/cases/resnet34_L4_T4/triangular/epochs.jsonl",

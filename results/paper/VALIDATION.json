@@ -1,11 +1,11 @@
 {
   "status": "passed",
-  "containers": 25,
-  "records": 1570,
-  "source_manifest_entries": 1624,
+  "containers": 26,
+  "records": 1582,
+  "source_manifest_entries": 1636,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
-  "pending_pairs": 0,
+  "pending_pairs": 1,
   "original_source_hashes_preserved": true,
   "training_or_GPU_work": false,
   "initial_packaging_scope": "Lossless CPU text packing, all record/content/container/raw-source hashes, complete epoch text, unchanged result tables, no model/data/log/script/symlink files",
@@ -102,5 +102,13 @@
     "endpoint_checkpoint_hashes_verified": 9,
     "full_J_wins_at_fixed_endpoint": 6,
     "lossless_evidence_records": 78
+  },
+  "cifar100_r18_l2t4_matched_bf16": {
+    "checked_complete_runs": 2,
+    "fixed_endpoint_epoch": 160,
+    "official_test_images": 10000,
+    "images_per_epoch": 50000,
+    "endpoint_checkpoint_hashes_verified": 2,
+    "exported_raw_config_and_test_results": 12
   }
 }

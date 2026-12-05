@@ -1,0 +1,4 @@
+method,status,endpoint_epoch,correct,test_count,endpoint_top1,peak_epoch,peak_top1,checkpoint_sha256,evidence
+J,running,160,,,,,,,
+Dspike,complete,160,7992,10000,79.92,160,79.92,279f482599f639853f3815522959ddeee70a3ad6580bbcb747817f2b5f1ded3c,results/cifar100_r18_l2t4_matched_20261205/dspike/test_epoch160.json
+AdaLi,complete,160,8051,10000,80.51,160,80.51,045001299a784d5c370ad9165dba7b220bc1675f8ebabb0f3f034519a772a55b,results/cifar100_r18_l2t4_matched_20261205/adali/test_epoch160.json

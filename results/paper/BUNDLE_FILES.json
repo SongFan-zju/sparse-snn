@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "bad1bd6ef76a3a6dc792ff8fe2c6e7b0edfc6ca8ac3626be9725219527ebeb04",
-      "bytes": 1401427
+      "sha256": "35a509e2dc93f27b467f44ff155f0c00cbc02e70eab2bd279d192791b97b4ec7",
+      "bytes": 1410799
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "6365da5cdc84528c71f8c0419e8c28aafd9c25764c001ed98811a74c2ff58712",
-      "bytes": 567104
+      "sha256": "935e62bc4a81dc6dc0004c4c46d6e94520e713104fa5866fb33905c93f851a0a",
+      "bytes": 570632
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -18,13 +18,13 @@
     },
     {
       "path": "PENDING.json",
-      "sha256": "e58adb7d0d5685f17941e6a69fd2d96c46ca7d0a72860ee2dd98f0cf3b883237",
-      "bytes": 834
+      "sha256": "155ef6e149c1b6a87b64c2de490154e7e9228175f6f9b111012be26d8cbc3b56",
+      "bytes": 1106
     },
     {
       "path": "README.md",
-      "sha256": "a1b9e78e87eb53eb285656e0c39494f557957cca45a8d0014197248e0526e274",
-      "bytes": 17659
+      "sha256": "6f539f4ae40969ae90c382bb3e3f962a455a197cecfbab4d9db65bb68bea2dfb",
+      "bytes": 18547
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "e7a3e016c532661511249386edabd77faa76f4a30aecae137aa25cbbc4923134",
-      "bytes": 3556
+      "sha256": "542549e67c5875b52d49ba6975e942a5397e22135505465ab14ecc60f24622cc",
+      "bytes": 3823
     },
     {
       "path": "ablations/atan/results.csv",
@@ -105,6 +105,11 @@
       "path": "evidence_packed/cifar100_dspike_adali_20261205.jsonl",
       "sha256": "b086a24b815faa4ecd0d0152eeaa487a6589266878d4e3e901120b4750f0d702",
       "bytes": 572244
+    },
+    {
+      "path": "evidence_packed/cifar100_r18_l2t4_matched_20261205.jsonl",
+      "sha256": "773ba004dae9a66570b941e8bdb5589d68db58734b81ec9e9a0f045f85dcd5d9",
+      "bytes": 17203
     },
     {
       "path": "evidence_packed/cifar100_r18_l4_20261201.jsonl",
@@ -240,6 +245,16 @@
       "path": "splits/tiny_imagenet_metadata.json",
       "sha256": "ebf9b415f77cd36e3bc9551c16db9af6fd09da13bd1d82c8b9d46a31e161edd6",
       "bytes": 8260
+    },
+    {
+      "path": "supplements/cifar100_r18_l2t4_matched/comparison.json",
+      "sha256": "7aadacbfaf48f1bdab047c87c6f030253bf016971587e1b8cb702a6b5e3fb1c1",
+      "bytes": 1698
+    },
+    {
+      "path": "supplements/cifar100_r18_l2t4_matched/results.csv",
+      "sha256": "cc74043265960c55ddb9856c567aadd5e2e87dd91618aa5a84748c32d16e3750",
+      "bytes": 491
     },
     {
       "path": "supplements/cifar100_r18_l4/results.csv",

@@ -1,0 +1,52 @@
+{
+  "dataset": "CIFAR100",
+  "backbone": "ResNet-18",
+  "L": 2,
+  "T": 4,
+  "seed": 2026100321,
+  "official_test_count": 10000,
+  "source_QCFS_top1_percent": 77.47,
+  "inputs": {
+    "source_sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36",
+    "split_sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6",
+    "teacher_sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe",
+    "thresholds_sha256": null
+  },
+  "epochs": 160,
+  "train_images_per_epoch": 50000,
+  "optimizer_updates": 7840,
+  "batch_size": 1024,
+  "precision": "BF16 training; FP32 hard official test",
+  "results": [
+    {
+      "method": "J",
+      "status": "running",
+      "endpoint_epoch": 160
+    },
+    {
+      "method": "Dspike",
+      "status": "complete",
+      "endpoint_epoch": 160,
+      "correct": 7992,
+      "test_count": 10000,
+      "endpoint_top1": 79.92,
+      "peak_epoch": 160,
+      "peak_top1": 79.92,
+      "checkpoint_sha256": "279f482599f639853f3815522959ddeee70a3ad6580bbcb747817f2b5f1ded3c",
+      "evidence": "results/cifar100_r18_l2t4_matched_20261205/dspike/test_epoch160.json"
+    },
+    {
+      "method": "AdaLi",
+      "status": "complete",
+      "endpoint_epoch": 160,
+      "correct": 8051,
+      "test_count": 10000,
+      "endpoint_top1": 80.51,
+      "peak_epoch": 160,
+      "peak_top1": 80.51,
+      "checkpoint_sha256": "045001299a784d5c370ad9165dba7b220bc1675f8ebabb0f3f034519a772a55b",
+      "evidence": "results/cifar100_r18_l2t4_matched_20261205/adali/test_epoch160.json"
+    }
+  ],
+  "trajectory_release": "https://github.com/SongFan-zju/sparse-snn/releases/tag/surrogate-capture-cifar100-l2t4-20261205-bf16"
+}

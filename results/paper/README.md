@@ -2,7 +2,7 @@
 
 `RESULTS_TABLE.csv` and `RESULTS_TABLE.json` separate QCFS source ANN, direct unsigned QCFS, direct signed ECL, triangular fine-tuning and the new gradient. Null means unavailable or not run. Each row identifies its reported epoch. The CIFAR-100 ResNet18 L=4/T=4 row uses an explicitly test-selected checkpoint. The tables retain negative and tied comparisons. Published-paper references remain separate in source comparison evidence. The standard CIFAR-100 ResNet18 and Fast-SNN's three-stage ResNet18 use separate architectures.
 
-All currently included experiment rows have their recorded final endpoints. No pending matched pair is recorded in PENDING.json.
+Completed and pending endpoints are recorded in the result tables and PENDING.json.
 
 CIFAR-100 uses the official 10,000-image test set. ImageNet-1K and Tiny-ImageNet-200 use their official labeled validation sets of 50,000 and 10,000 images, respectively. CIFAR10-DVS uses a fixed local 9,000/1,000 split and DVS128 Gesture uses the official `trials_to_train/test` split. VOC2007 uses its official 4,952-image test set and 11-point AP50. Local MOT16 tracking results use HOTA for ViStream and AO for DiMP. ViStream's truncated ResNet50 is a historical supplementary result.
 
@@ -110,6 +110,20 @@ Each backbone shares its (L=4) QCFS checkpoint, teacher, signed ECL forward, and
 ResNet-18 full J reached 80.76% at epoch 140. The table uses its 80.44% fixed-budget endpoint, which is three test images ahead of AdaLi. The supplement records each arm's highest observed checkpoint and the 160-epoch endpoint.
 
 [Endpoint and peak CSV](ablations/dspike_adali/results.csv) · [Provenance and per-epoch tests](ablations/dspike_adali/evidence.json) · [Packed raw run records](evidence_packed/cifar100_dspike_adali_20261205.jsonl)
+
+<!-- matched-r18-l2t4-start -->
+## CIFAR-100 ResNet-18 at L=2, T=4 with matched BF16 fine-tuning
+
+The runs share the QCFS checkpoint with 77.47% ANN Top-1, frozen teacher, signed ECL forward, and fixed seed. Each recipe uses BF16 CE+KD, batch size 1024, and all 50,000 training images for 160 epochs. The table reports epoch-160 accuracy on the official 10,000-image test set. The supplement records the highest measured official test checkpoints as well.
+
+| Full J (%) | Dspike (%) | AdaLi (%) |
+|---:|---:|---:|
+| Pending | 79.92 | 80.51 |
+
+The full-J run is in progress. Its final comparison is pending.
+
+[Results CSV](supplements/cifar100_r18_l2t4_matched/results.csv) · [Comparison and provenance](supplements/cifar100_r18_l2t4_matched/comparison.json) · [AdaLi and Dspike trajectory Release](https://github.com/SongFan-zju/sparse-snn/releases/tag/surrogate-capture-cifar100-l2t4-20261205-bf16)
+<!-- matched-r18-l2t4-end -->
 
 ## ATan comparison
 
