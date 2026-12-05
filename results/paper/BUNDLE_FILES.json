@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "b5fadc3c42fe48bad7ace32dfe5422bb1fa9a9137b330dc17752a33a025e3911",
-      "bytes": 1336755
+      "sha256": "bad1bd6ef76a3a6dc792ff8fe2c6e7b0edfc6ca8ac3626be9725219527ebeb04",
+      "bytes": 1401427
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "5abaa1d8362b5ba201a18a4a7078f5d8ecdecb2198ece00b9871c97ce3791575",
-      "bytes": 549057
+      "sha256": "6365da5cdc84528c71f8c0419e8c28aafd9c25764c001ed98811a74c2ff58712",
+      "bytes": 567104
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6289a434669b796022b6b0e8a76aa8d0853d7e62933dcec286418829dde01278",
-      "bytes": 16557
+      "sha256": "a1b9e78e87eb53eb285656e0c39494f557957cca45a8d0014197248e0526e274",
+      "bytes": 17659
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "47310d737cd013d6798f2bcac5e94ac62f51ce93c8ff1b21cb8aa528c24fca42",
-      "bytes": 3132
+      "sha256": "e7a3e016c532661511249386edabd77faa76f4a30aecae137aa25cbbc4923134",
+      "bytes": 3556
     },
     {
       "path": "ablations/atan/results.csv",
@@ -60,6 +60,16 @@
       "path": "ablations/column_sum/results.csv",
       "sha256": "cd71d9177000e400b520e974a5c2023f924f5a8ccc752e3c0ff66aa7e004baf8",
       "bytes": 278
+    },
+    {
+      "path": "ablations/dspike_adali/evidence.json",
+      "sha256": "81b64febd8d6c4d7436aa1213ff3740279852e36f1c5494a5f2c61bbfdc0cde6",
+      "bytes": 30095
+    },
+    {
+      "path": "ablations/dspike_adali/results.csv",
+      "sha256": "850c6ef0ce5bc550920ddc4cbad6c8fc4ad1738b0d96ec5c459ce918f19134d6",
+      "bytes": 3024
     },
     {
       "path": "ablations/temporal_credit/accuracy.csv",
@@ -90,6 +100,11 @@
       "path": "evidence_packed/cifar100_20261201.jsonl",
       "sha256": "40bfcb0f166e48216155910207855562d3157b4580a65059e39d7027896f655e",
       "bytes": 1065339
+    },
+    {
+      "path": "evidence_packed/cifar100_dspike_adali_20261205.jsonl",
+      "sha256": "b086a24b815faa4ecd0d0152eeaa487a6589266878d4e3e901120b4750f0d702",
+      "bytes": 572244
     },
     {
       "path": "evidence_packed/cifar100_r18_l4_20261201.jsonl",

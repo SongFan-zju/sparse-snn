@@ -1,16 +1,16 @@
 {
   "status": "passed",
-  "containers": 24,
-  "records": 1492,
-  "source_manifest_entries": 1546,
-  "full_epoch_histories": 154,
-  "epoch_records": 22746,
+  "containers": 25,
+  "records": 1570,
+  "source_manifest_entries": 1624,
+  "full_epoch_histories": 163,
+  "epoch_records": 24188,
   "pending_pairs": 0,
   "original_source_hashes_preserved": true,
   "training_or_GPU_work": false,
   "initial_packaging_scope": "Lossless CPU text packing, all record/content/container/raw-source hashes, complete epoch text, unchanged result tables, no model/data/log/script/symlink files",
   "initial_result_tables_byte_identical": true,
-  "scope": "Historical packing verification plus the CIFAR100 T4 pairs, 20 ATan endpoints and two ResNet18 CE+KD endpoints and DVS128 ResNet18 retraining checkpoints, ImageNet-1K paired results and CIFAR100 results completed on 2026-12-01, CIFAR100 ResNet18 L4 CE+KD paired checkpoints and official-test-selected primary result",
+  "scope": "Historical packing verification plus the CIFAR100 T4 pairs, 20 ATan endpoints and two ResNet18 CE+KD endpoints and DVS128 ResNet18 retraining checkpoints, ImageNet-1K paired results and CIFAR100 results completed on 2026-12-01, CIFAR100 ResNet18 L4 CE+KD paired checkpoints and official-test-selected primary result, and CIFAR100 L4 Dspike/AdaLi controls on three backbones",
   "cifar100_t4_supplement": {
     "checked_utc": "2026-11-27T01:40:40.322904+00:00",
     "matched_pairs": 4,
@@ -91,5 +91,16 @@
       "J_top1": 80.44,
       "triangular_top1": 80.34
     }
+  },
+  "cifar100_dspike_adali": {
+    "checked_utc": "2026-12-05T11:06:34.458469+00:00",
+    "matched_backbones": 3,
+    "training_runs": 9,
+    "official_test_images": 10000,
+    "epochs_each": 160,
+    "epochs_checked_by_unique_epoch": true,
+    "endpoint_checkpoint_hashes_verified": 9,
+    "full_J_wins_at_fixed_endpoint": 6,
+    "lossless_evidence_records": 78
   }
 }

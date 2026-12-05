@@ -97,6 +97,20 @@ Each pair uses the same QCFS source, the fixed training split of 42,000 images a
 
 [Updated results table](RESULTS_TABLE.csv) · [Configurations, checkpoint hashes, endpoint tests and epoch histories](evidence_packed/table1_completion_20261126.jsonl)
 
+## CIFAR-100 Dspike and AdaLi controls
+
+Each backbone shares its (L=4) QCFS checkpoint, teacher, signed ECL forward, and fixed seed across the three arms. All arms use CE+KD for 160 epochs on the 50,000-image training set. The primary comparison uses each arm's epoch-160 accuracy on the official 10,000-image test set.
+
+| Backbone | L | T | Full J (%) | Dspike (%) | AdaLi (%) | J − Dspike (pp) | J − AdaLi (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ResNet-18 | 4 | 4 | **80.44** | 79.89 | 80.41 | +0.55 | +0.03 |
+| ResNet-20 | 4 | 4 | **65.29** | 64.62 | 64.90 | +0.67 | +0.39 |
+| VGG-16 | 4 | 2 | **76.75** | 73.70 | 76.31 | +3.05 | +0.44 |
+
+ResNet-18 full J reached 80.76% at epoch 140. The table uses its 80.44% fixed-budget endpoint, which is three test images ahead of AdaLi. The supplement records each arm's highest observed checkpoint and the 160-epoch endpoint.
+
+[Endpoint and peak CSV](ablations/dspike_adali/results.csv) · [Provenance and per-epoch tests](ablations/dspike_adali/evidence.json) · [Packed raw run records](evidence_packed/cifar100_dspike_adali_20261205.jsonl)
+
 ## ATan comparison
 
 The ATan baseline uses the standard slope $1/(1+\pi^2 z^2)$ for the threshold-normalized margin $z$, with $\alpha=2$. It uses the same signed hard forward, QCFS source, training images, fixed seed and 160 epochs as the corresponding comparison. The CSV records the actual batch and test split. [ATan definition](https://spikingjelly.readthedocs.io/zh-cn/latest/APIs/spikingjelly.activation_based.surrogate.html#spikingjelly.activation_based.surrogate.ATan)

@@ -1,0 +1,583 @@
+{
+  "dataset": "CIFAR100",
+  "test_split": "official_test",
+  "test_count": 10000,
+  "endpoint": "epoch 160 for all primary matched comparisons",
+  "method_scope": {
+    "J": "full triangular-density mean-trajectory Jacobian",
+    "dspike": "Eq. (12) bounded tanh on signed ECL margins, temperature 1 fixed",
+    "adali": "two-sided piecewise constant slopes on signed ECL margins, log window 1.5 to 0.3"
+  },
+  "training": "160 epochs, official 50000-image training set, CE+KD, one fixed seed within each backbone",
+  "forward": "one standard signed ECL event trajectory, same QCFS source per backbone",
+  "arms": {
+    "resnet18": {
+      "J": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.0148504150390625,
+            "correct": 7423,
+            "count": 10000,
+            "top1": 74.23,
+            "checkpoint_sha256": "84a4cffec189b625077905e13cca30d0305756656cb9b63eba63ce7798655326",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch1.json",
+            "record_sha256": "f28fdca0cfab4226ed77a03ec83d74ddd442761ef524805f00a2526c5d40c03c"
+          },
+          "20": {
+            "ce": 0.8142616744995117,
+            "correct": 7945,
+            "count": 10000,
+            "top1": 79.45,
+            "checkpoint_sha256": "0f341754f1805aa4598ce8807da4893792ae708d8a72a78cf971495fe33637f5",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch20.json",
+            "record_sha256": "f771cccaaa7804633588270aab0d56e60bd978c27d4993152a8d859c72b81452"
+          },
+          "40": {
+            "ce": 0.7898894119262695,
+            "correct": 7989,
+            "count": 10000,
+            "top1": 79.89,
+            "checkpoint_sha256": "3fa62880f61b139fbc2e7a2f6bc270d118c8bfad80e0575a0ef69eeffd3baac2",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch40.json",
+            "record_sha256": "1421ac29ea5144970ac20601b9045da8b07df0169b174565acd877c4d76e8ee6"
+          },
+          "60": {
+            "ce": 0.794753434753418,
+            "correct": 7975,
+            "count": 10000,
+            "top1": 79.75,
+            "checkpoint_sha256": "f638bc5e2234a64b528e4e42001c8d55cb0c857d371619d7800f436a0e507b54",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch60.json",
+            "record_sha256": "f2d7e7209730ea183ff066f61cdf702946972a6b1f7b15955919faf87c64c869"
+          },
+          "80": {
+            "ce": 0.7739604049682617,
+            "correct": 8024,
+            "count": 10000,
+            "top1": 80.24,
+            "checkpoint_sha256": "ae57adfbdb1d935d82ee626722af57e9b3de7ac5dfd0ca7478a91f7ab15a0b64",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch80.json",
+            "record_sha256": "04ca29b873135c8c88e61765c49e840fcfe3d2ed68ae9c546d7cd7e33d4e44ca"
+          },
+          "100": {
+            "ce": 0.7657977615356445,
+            "correct": 8030,
+            "count": 10000,
+            "top1": 80.3,
+            "checkpoint_sha256": "306f1d21e8895dd48aea4dd6f34db29ddfb1390c2208f8148b2c6661a0483622",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch100.json",
+            "record_sha256": "9177aca7713c1f188efabffda25ee6b26c45699206607d33eb39dde5647454ba"
+          },
+          "120": {
+            "ce": 0.7586144195556641,
+            "correct": 8074,
+            "count": 10000,
+            "top1": 80.74,
+            "checkpoint_sha256": "705d49641eb456bdb5bc719e72954cd12bc85a1c4fb990f51222757b2c025328",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch120.json",
+            "record_sha256": "4bb0184af46fbfb6e6445f4987458d0c366039166105e4b206415bd469892777"
+          },
+          "140": {
+            "ce": 0.750420231628418,
+            "correct": 8076,
+            "count": 10000,
+            "top1": 80.76,
+            "checkpoint_sha256": "8dd737d9d8b8eaa900a87d124925a58660eda6e8137005252fd0e9dde15ce38a",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch140.json",
+            "record_sha256": "479f6922866149f34be8749d72cf361dd605e164be41bb0e6545559b6d625560"
+          },
+          "160": {
+            "ce": 0.7494681121826172,
+            "correct": 8044,
+            "count": 10000,
+            "top1": 80.44,
+            "checkpoint_sha256": "cad24fed1e9432a89c238997e95bde9f6c33f5f520e1a7573c3da46e3ddb1116",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch160.json",
+            "record_sha256": "cad81f9927ca022bd10c7eda44562666604680d64e956a86bec15cb05b03317a"
+          }
+        }
+      },
+      "dspike": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/epochs.jsonl",
+        "history_rows": 162,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.1612044738769531,
+            "correct": 7081,
+            "count": 10000,
+            "top1": 70.81,
+            "checkpoint_sha256": "a0ce899066be6a725bbfee34fdbbd29ea049ec7ead7a6719bd820e8ac8cd56b7",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch1.json",
+            "record_sha256": "6884cbd426fa79d9aa77258e1db35bfe64fcbfba990b37809db07b41c84d96d3"
+          },
+          "20": {
+            "ce": 0.911406021118164,
+            "correct": 7664,
+            "count": 10000,
+            "top1": 76.64,
+            "checkpoint_sha256": "2e0281aede908ef73f533384cbefc04e2b547d39538554c6d7be65cf9bbfa055",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch20.json",
+            "record_sha256": "433b7fda241f660f4d88e300d5f0ed7dc013511e78b13928ce296591799c0a2b"
+          },
+          "40": {
+            "ce": 0.8755725067138672,
+            "correct": 7726,
+            "count": 10000,
+            "top1": 77.26,
+            "checkpoint_sha256": "deadbb7e4c26afe65eb41f4aaca44dcaddfc31189a389f27efc67693e9a62cc8",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch40.json",
+            "record_sha256": "beccbca136ee362555f1d4c00c77dccec8b8e25213940e2e6029a92887ffde91"
+          },
+          "60": {
+            "ce": 0.8417372024536133,
+            "correct": 7865,
+            "count": 10000,
+            "top1": 78.65,
+            "checkpoint_sha256": "ce27068a89f07837723570f9bf8d333dcbfec651aadd4a13fee7f78a13e071af",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch60.json",
+            "record_sha256": "3f16d59961124923e31bb933bb226ae850fdb734ec4d241a3e06f587bf7fd99c"
+          },
+          "80": {
+            "ce": 0.824175798034668,
+            "correct": 7899,
+            "count": 10000,
+            "top1": 78.99,
+            "checkpoint_sha256": "56e2403f0abe0e5c89d8da1c188e0ffc73c219dc712d3c77236436426f655c25",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch80.json",
+            "record_sha256": "5568256fbbbada4134e5ee2784dcfa733d793660e527faea297a9d9b39520513"
+          },
+          "100": {
+            "ce": 0.8124558700561524,
+            "correct": 7904,
+            "count": 10000,
+            "top1": 79.04,
+            "checkpoint_sha256": "000248029fcb42f67782b2844f1c23fd7b29bee8f5d07dfebb9972bfb64d47d0",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch100.json",
+            "record_sha256": "a77c6b3bb9971ed3c403783ad44eebb1915d08ce0df1ef62075680e4671bb812"
+          },
+          "120": {
+            "ce": 0.7928351837158203,
+            "correct": 7952,
+            "count": 10000,
+            "top1": 79.52,
+            "checkpoint_sha256": "70931e77a5f4f85b1181e59791a3e78dd8cdb2241d74fb41e2a6764a99dbaba7",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch120.json",
+            "record_sha256": "f7926563a50be74e9d0c3bd768f7df791df3f491df5a4db13145f70c9c898453"
+          },
+          "140": {
+            "ce": 0.783092269897461,
+            "correct": 7983,
+            "count": 10000,
+            "top1": 79.83,
+            "checkpoint_sha256": "e8dd7692ec92a508218da705507be0b4112d270955c9f84a30021024acadf4ae",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch140.json",
+            "record_sha256": "1dd092f648975ea5bff87567a4c931c8a3e83ec11c902c472e414b60432822e7"
+          },
+          "160": {
+            "ce": 0.785344662475586,
+            "correct": 7989,
+            "count": 10000,
+            "top1": 79.89,
+            "checkpoint_sha256": "ccb35c14bd1ffa464166e7abf8ef761d8f2f073f4542ab402c96168cc789608c",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch160.json",
+            "record_sha256": "21c553c01fa577038580a129fa65ef5a89221937c758ec570ba747038c4b5b66"
+          }
+        }
+      },
+      "adali": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.8031629669189453,
+            "correct": 5671,
+            "count": 10000,
+            "top1": 56.71,
+            "checkpoint_sha256": "1f264a28fe8894f06aaa4d58b75bff026f9622eb61b3c419c453320a43ce2851",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch1.json",
+            "record_sha256": "311d1d343a44a3503651d2e3f95f62faff9df0cea2f4e06af3a589352aeb60b3"
+          },
+          "20": {
+            "ce": 0.8691484161376953,
+            "correct": 7721,
+            "count": 10000,
+            "top1": 77.21,
+            "checkpoint_sha256": "f80a3a7b0d949263fab1cb69dae211f6072162d7e51e638761068962e0842d07",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch20.json",
+            "record_sha256": "746528afbf575859047f0553b77c905086db02467a44969e91f9bf568a798a7b"
+          },
+          "40": {
+            "ce": 0.8459054626464844,
+            "correct": 7805,
+            "count": 10000,
+            "top1": 78.05,
+            "checkpoint_sha256": "f21a5c00754851742e7538ec0b386f61e6da48f48f7742a34b049d14a4bf36e8",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch40.json",
+            "record_sha256": "923784a7d30bd9ba1dbae938fbcc3d4d6fcc1cc58f4d4ed421d57781933aab46"
+          },
+          "60": {
+            "ce": 0.8294022537231446,
+            "correct": 7886,
+            "count": 10000,
+            "top1": 78.86,
+            "checkpoint_sha256": "8f58f51fb27a804adf0a9a5ba8e856e35ac7a181d03d8ac07ac076101cfe7862",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch60.json",
+            "record_sha256": "a5a54b31d05b0c5903311fad2a861be6aa3478490ab5fa6d5a3f15c5c341bdf4"
+          },
+          "80": {
+            "ce": 0.8051288284301757,
+            "correct": 7944,
+            "count": 10000,
+            "top1": 79.44,
+            "checkpoint_sha256": "5ec8b7b45a150b88ff14c6168b58d57d12fa566828ce7773473db32e16ed7bcc",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch80.json",
+            "record_sha256": "742da265d958c44fbff0c236e6a8c00521c31cacba89f2a3f59afd0190a0d26b"
+          },
+          "100": {
+            "ce": 0.7863577423095703,
+            "correct": 7993,
+            "count": 10000,
+            "top1": 79.93,
+            "checkpoint_sha256": "9ee5321cb7a07807fdf5e866ab0d1dcb0c944dbed5b9d3581820cf88bc3b1e10",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch100.json",
+            "record_sha256": "3d0c946e0b8286cb762b7f452fb49a51e18d52e2f790c97577b14135f3bf1a1c"
+          },
+          "120": {
+            "ce": 0.777302946472168,
+            "correct": 8013,
+            "count": 10000,
+            "top1": 80.13,
+            "checkpoint_sha256": "3a57706e27750af971de384dbd737306ca4d87315001dd3eac2d156fcee93322",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch120.json",
+            "record_sha256": "67e0272d97d9715eaa603ed1cb65d553439ec5e2ec9f2e84d4b1151c0812695a"
+          },
+          "140": {
+            "ce": 0.7644089416503906,
+            "correct": 8037,
+            "count": 10000,
+            "top1": 80.37,
+            "checkpoint_sha256": "280bcee704d6af6f66db44904673a5355bc0b35a1ca249d7703a5bdaf16f93fe",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch140.json",
+            "record_sha256": "638914c2175ea5fb000b2372a074b17520923de9a97677ea23d1bc9d859285dc"
+          },
+          "160": {
+            "ce": 0.7658143463134766,
+            "correct": 8041,
+            "count": 10000,
+            "top1": 80.41,
+            "checkpoint_sha256": "b6f8bf4da50f746ed21dcef21bc7c0c7cb14607b6fbfbd48d0f31142ddbc9434",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch160.json",
+            "record_sha256": "ae718b94e556c6a5f29c6ec945d7ee83e2e9b32f08dccfe86fe8c84dd348e705"
+          }
+        }
+      }
+    },
+    "resnet20": {
+      "J": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 15680,
+        "source_sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.495334161376953,
+            "correct": 6026,
+            "count": 10000,
+            "top1": 60.26,
+            "checkpoint_sha256": "88c640713dfe72bbc9e9c8d63bca6bfdb0fc1df322bef401b14064ab90b1656f",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch1.json",
+            "record_sha256": "e6e1b1c637833aa2b5c49859cc0194e5b8d4ac098f3407ee6857014a8350e94c"
+          },
+          "20": {
+            "ce": 1.4516212829589843,
+            "correct": 6033,
+            "count": 10000,
+            "top1": 60.33,
+            "checkpoint_sha256": "fe3dba3d9af9e48067ac681d2af89ba6514a2875c585ae6799cd3df083588e37",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch20.json",
+            "record_sha256": "0181268b4e3078ce87c884515c885659bca606be6bc1396c8936df204435eb97"
+          },
+          "80": {
+            "ce": 1.3397181732177734,
+            "correct": 6328,
+            "count": 10000,
+            "top1": 63.28,
+            "checkpoint_sha256": "9fd0be920b0d4fdd7601d6f20e8e5c1fd77653cad1b325422a7303286b0bb6e7",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch80.json",
+            "record_sha256": "2e7b95dafc9e172515b7a81bc1b6dd9caec7d633fb54c4289fad6586ed6336e4"
+          },
+          "160": {
+            "ce": 1.2460790771484376,
+            "correct": 6529,
+            "count": 10000,
+            "top1": 65.29,
+            "checkpoint_sha256": "739c191aba867e98f195e090c583f08bbfb8f6d5c5a6f4831e0d5621b9da30f2",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch160.json",
+            "record_sha256": "1e667ee84f54f2e292501d6c703b5033be7f051f54eba83d6228190d53b758a4"
+          }
+        }
+      },
+      "dspike": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 15680,
+        "source_sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.6117269744873046,
+            "correct": 5722,
+            "count": 10000,
+            "top1": 57.22,
+            "checkpoint_sha256": "f2c58f618ccb1f311442ac7de845a8c9d7250ea092d1e7dc0ccd8c1c0bda9ca0",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch1.json",
+            "record_sha256": "d79caac17afb553e16955fe1ddfc0148b9028ac27afe5a3de3eda845ca25b225"
+          },
+          "20": {
+            "ce": 1.4258878173828125,
+            "correct": 6095,
+            "count": 10000,
+            "top1": 60.95,
+            "checkpoint_sha256": "8e3c0fe09c86b1b02353b721915c8625aedb999d954135e046c9b3bd2eaf9754",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch20.json",
+            "record_sha256": "71e8636845d3c3e83e128a4285bc99f061e87fe6eab9b172c10a09e2cdba5ee7"
+          },
+          "80": {
+            "ce": 1.3612925018310547,
+            "correct": 6252,
+            "count": 10000,
+            "top1": 62.52,
+            "checkpoint_sha256": "83d7c10774b9ba748b4cc222b2447a697b0b8ce2effc35d4a97b324a52be9932",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch80.json",
+            "record_sha256": "04395ce315eb42a9f18579b97bfb36a28bfdc66fea1cee6ada67a88bdd840413"
+          },
+          "160": {
+            "ce": 1.2906522888183594,
+            "correct": 6462,
+            "count": 10000,
+            "top1": 64.62,
+            "checkpoint_sha256": "61b759c8a166bc2fd2986f0043336f5cbeb4e7cb3607f6ea25a8a78ec3b2ff2a",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch160.json",
+            "record_sha256": "23fa0355a4886909105a514073d93cf310cd28a5977ad89059e35a1caf013bf6"
+          }
+        }
+      },
+      "adali": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 15680,
+        "source_sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.9082750549316407,
+            "correct": 5020,
+            "count": 10000,
+            "top1": 50.2,
+            "checkpoint_sha256": "84d631748251295e724fd81530d5056f3852347424466c1bb65415624940b24f",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch1.json",
+            "record_sha256": "c43fb6b7b607fd7710c4d157901994cccdcf634a9f1d075280ea07484bfe84a6"
+          },
+          "20": {
+            "ce": 1.4354326904296875,
+            "correct": 6046,
+            "count": 10000,
+            "top1": 60.46,
+            "checkpoint_sha256": "56a29a39263aaf0c67251fe481b6f55a085ffe56141aff2ba18e006ad4d6c885",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch20.json",
+            "record_sha256": "deb686b4147a3868d7c0311e0cf46d0f13c277b8c1012f13d81ddb98eb0f43ac"
+          },
+          "80": {
+            "ce": 1.4211740112304687,
+            "correct": 6114,
+            "count": 10000,
+            "top1": 61.14,
+            "checkpoint_sha256": "c28072eaa9eef429561fbba8eb04b286fa6cf2f0b93c46585e8645b4cec52aae",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch80.json",
+            "record_sha256": "d2b5188016cf59b922f9aff616ddbe39141dc49687a1c37d6085b966962fcb15"
+          },
+          "160": {
+            "ce": 1.2526515930175781,
+            "correct": 6490,
+            "count": 10000,
+            "top1": 64.9,
+            "checkpoint_sha256": "250cb396c9d5da29eec6c908c8c54b59a24cd9f55c424bf7f6db30715621d7d8",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch160.json",
+            "record_sha256": "81e072faf8d3f9298f4a74c7ab1ae1325a2d622abff1d8264465663d2ce55329"
+          }
+        }
+      }
+    },
+    "vgg16": {
+      "J": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 1.2792704376220703,
+            "correct": 6899,
+            "count": 10000,
+            "top1": 68.99,
+            "checkpoint_sha256": "ed2fb0fad0e3f16ecb795762a69bbe8ba14ac68cf422360ff6bce65d6fd890af",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch1.json",
+            "record_sha256": "14ae6593e65528ca4bea2872cd275c7b1b8b37f5e439a11744d84ac928c1553d"
+          },
+          "20": {
+            "ce": 1.1674194549560546,
+            "correct": 7115,
+            "count": 10000,
+            "top1": 71.15,
+            "checkpoint_sha256": "d5b62de484f7e27499cc35531f40a9c0dfab6e84d7749ef5f86e70d25887cc86",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch20.json",
+            "record_sha256": "46681880e919d6cb0db450d5b3d1437708f7b3a0975493e5a7a63f08d62c4903"
+          },
+          "80": {
+            "ce": 1.0809944305419923,
+            "correct": 7262,
+            "count": 10000,
+            "top1": 72.62,
+            "checkpoint_sha256": "c4e27cae4bd8ce50309761e2194ab5b9df62530346f2ad0339ae5d27574b2ca9",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch80.json",
+            "record_sha256": "d62f0df8d5a6c3866c8b514dd8b27901e0a0fa47c6afd8f272c81e42a8a4ede2"
+          },
+          "160": {
+            "ce": 0.9291319152832032,
+            "correct": 7675,
+            "count": 10000,
+            "top1": 76.75,
+            "checkpoint_sha256": "37c8df3f600e785960400af58864e639b9dff76e71e227109eef93a30dccb2ba",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch160.json",
+            "record_sha256": "557adcc100b32b198c2f09583166d981e9aea41ca1e9dced06c00ee3ed1d0cdc"
+          }
+        }
+      },
+      "dspike": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 3.9072359619140626,
+            "correct": 2881,
+            "count": 10000,
+            "top1": 28.81,
+            "checkpoint_sha256": "739e3e9289463fa40a4277d7ab28dc75cda3e47d8e3f2cdbaa613d95bdfb880f",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch1.json",
+            "record_sha256": "c38e7bcde5c4107ffb43b8c21e0d783acafc22f8e9b8011e3544e74150c17155"
+          },
+          "20": {
+            "ce": 1.4098469482421876,
+            "correct": 6390,
+            "count": 10000,
+            "top1": 63.9,
+            "checkpoint_sha256": "6f4b1f75c056cc7783ecc2b341400ede509657dd788ed88117b9e44e3b3db2c6",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch20.json",
+            "record_sha256": "b2124597d72c18d4ecea36d104b080eb974697dca28c77397be17db1a7a45757"
+          },
+          "80": {
+            "ce": 1.2024812896728516,
+            "correct": 6932,
+            "count": 10000,
+            "top1": 69.32,
+            "checkpoint_sha256": "e78546dd46240cb20b9ce730f3a097c10e06690bc64ec1f9199289734c48382b",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch80.json",
+            "record_sha256": "070bbe6db9fe902321ee827c2f1b1314612c53e3e3ced922515f74504ec2c862"
+          },
+          "160": {
+            "ce": 1.0296005432128905,
+            "correct": 7370,
+            "count": 10000,
+            "top1": 73.7,
+            "checkpoint_sha256": "3d1e7264dec3e45e8d8fc18bec3f176d0fa0daf3ffc49cc37c0c5c6b1fcad2c0",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch160.json",
+            "record_sha256": "5ef496b4425d158e454f2c3d3360e76267819761f11a74f86f6becd606361d03"
+          }
+        }
+      },
+      "adali": {
+        "config_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/config.json",
+        "summary_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/summary.json",
+        "history_record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/epochs.jsonl",
+        "history_rows": 160,
+        "unique_completed_epochs": 160,
+        "optimizer_updates": 7840,
+        "source_sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57",
+        "official_test_evaluations": {
+          "1": {
+            "ce": 4.981250549316406,
+            "correct": 248,
+            "count": 10000,
+            "top1": 2.48,
+            "checkpoint_sha256": "76d5374e3194419c78f16a663523b39e548f8fc4af36ccd595168c8f78dabf39",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch1.json",
+            "record_sha256": "c46ba5c2392250e72669bdc3db50cf2bd5922fd3b1c21a95272c9088b413790b"
+          },
+          "20": {
+            "ce": 1.3652316467285157,
+            "correct": 6557,
+            "count": 10000,
+            "top1": 65.57,
+            "checkpoint_sha256": "c69e0f7bdfcdddb57cef7b41ebe3eae25f3afffc1e04cd311e5cf37e65ab7b0b",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch20.json",
+            "record_sha256": "34731b0e68d68bed9e1cf0c0e2395891601e2dbe17b753c34f73f140110d1db4"
+          },
+          "80": {
+            "ce": 1.1607347473144531,
+            "correct": 7052,
+            "count": 10000,
+            "top1": 70.52,
+            "checkpoint_sha256": "3c2b9a11432bca1a78f32f9813d8b27f018886f2d118714fa3ba39ef371f61b0",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch80.json",
+            "record_sha256": "4568a4616a3eff998161c0569ee6c1dde1b37ebf28e70fd67f3cf43246b29fc0"
+          },
+          "160": {
+            "ce": 0.9495462722778321,
+            "correct": 7631,
+            "count": 10000,
+            "top1": 76.31,
+            "checkpoint_sha256": "385156fc2ce8ef1e77b5ea26c2dc4482a8d17e64660e4596c81881d556acf0f8",
+            "record": "evidence/results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch160.json",
+            "record_sha256": "a8a0bc1546fbd1d9d141e26ea7e2f9cd9fe9881ce3d0e8eda28952c01ca98ab2"
+          }
+        }
+      }
+    }
+  },
+  "evidence_bundle": "evidence_packed/cifar100_dspike_adali_20261205.jsonl",
+  "evidence_bundle_sha256": "b086a24b815faa4ecd0d0152eeaa487a6589266878d4e3e901120b4750f0d702",
+  "observed_peak": "Maximum among the recorded official test evaluations, in a separate column",
+  "resnet18_dspike_resume": "The raw history retains repeated early epochs after a restart. The last row per epoch is authoritative."
+}

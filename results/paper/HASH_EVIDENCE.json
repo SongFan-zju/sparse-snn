@@ -12155,6 +12155,396 @@
       "evidence": "results/r18_jacobian_20261125/L4_T4/qcfs/summary.json",
       "field": "/checkpoint_sha256",
       "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "84a4cffec189b625077905e13cca30d0305756656cb9b63eba63ce7798655326"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0f341754f1805aa4598ce8807da4893792ae708d8a72a78cf971495fe33637f5"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch40.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3fa62880f61b139fbc2e7a2f6bc270d118c8bfad80e0575a0ef69eeffd3baac2"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch60.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f638bc5e2234a64b528e4e42001c8d55cb0c857d371619d7800f436a0e507b54"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ae57adfbdb1d935d82ee626722af57e9b3de7ac5dfd0ca7478a91f7ab15a0b64"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch100.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "306f1d21e8895dd48aea4dd6f34db29ddfb1390c2208f8148b2c6661a0483622"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "705d49641eb456bdb5bc719e72954cd12bc85a1c4fb990f51222757b2c025328"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch140.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "8dd737d9d8b8eaa900a87d124925a58660eda6e8137005252fd0e9dde15ce38a"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/full_j_reference/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "cad24fed1e9432a89c238997e95bde9f6c33f5f520e1a7573c3da46e3ddb1116"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "a0ce899066be6a725bbfee34fdbbd29ea049ec7ead7a6719bd820e8ac8cd56b7"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2e0281aede908ef73f533384cbefc04e2b547d39538554c6d7be65cf9bbfa055"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch40.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "deadbb7e4c26afe65eb41f4aaca44dcaddfc31189a389f27efc67693e9a62cc8"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch60.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ce27068a89f07837723570f9bf8d333dcbfec651aadd4a13fee7f78a13e071af"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "56e2403f0abe0e5c89d8da1c188e0ffc73c219dc712d3c77236436426f655c25"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch100.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "000248029fcb42f67782b2844f1c23fd7b29bee8f5d07dfebb9972bfb64d47d0"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "70931e77a5f4f85b1181e59791a3e78dd8cdb2241d74fb41e2a6764a99dbaba7"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch140.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e8dd7692ec92a508218da705507be0b4112d270955c9f84a30021024acadf4ae"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ccb35c14bd1ffa464166e7abf8ef761d8f2f073f4542ab402c96168cc789608c"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "1f264a28fe8894f06aaa4d58b75bff026f9622eb61b3c419c453320a43ce2851"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f80a3a7b0d949263fab1cb69dae211f6072162d7e51e638761068962e0842d07"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch40.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f21a5c00754851742e7538ec0b386f61e6da48f48f7742a34b049d14a4bf36e8"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch60.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "8f58f51fb27a804adf0a9a5ba8e856e35ac7a181d03d8ac07ac076101cfe7862"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5ec8b7b45a150b88ff14c6168b58d57d12fa566828ce7773473db32e16ed7bcc"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch100.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "9ee5321cb7a07807fdf5e866ab0d1dcb0c944dbed5b9d3581820cf88bc3b1e10"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3a57706e27750af971de384dbd737306ca4d87315001dd3eac2d156fcee93322"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch140.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "280bcee704d6af6f66db44904673a5355bc0b35a1ca249d7703a5bdaf16f93fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet18/adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "b6f8bf4da50f746ed21dcef21bc7c0c7cb14607b6fbfbd48d0f31142ddbc9434"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "88c640713dfe72bbc9e9c8d63bca6bfdb0fc1df322bef401b14064ab90b1656f"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "fe3dba3d9af9e48067ac681d2af89ba6514a2875c585ae6799cd3df083588e37"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "9fd0be920b0d4fdd7601d6f20e8e5c1fd77653cad1b325422a7303286b0bb6e7"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/J_reference/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "739c191aba867e98f195e090c583f08bbfb8f6d5c5a6f4831e0d5621b9da30f2"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f2c58f618ccb1f311442ac7de845a8c9d7250ea092d1e7dc0ccd8c1c0bda9ca0"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "8e3c0fe09c86b1b02353b721915c8625aedb999d954135e046c9b3bd2eaf9754"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "83d7c10774b9ba748b4cc222b2447a697b0b8ce2effc35d4a97b324a52be9932"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "61b759c8a166bc2fd2986f0043336f5cbeb4e7cb3607f6ea25a8a78ec3b2ff2a"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "84d631748251295e724fd81530d5056f3852347424466c1bb65415624940b24f"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "56a29a39263aaf0c67251fe481b6f55a085ffe56141aff2ba18e006ad4d6c885"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c28072eaa9eef429561fbba8eb04b286fa6cf2f0b93c46585e8645b4cec52aae"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/resnet20/adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "250cb396c9d5da29eec6c908c8c54b59a24cd9f55c424bf7f6db30715621d7d8"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ed2fb0fad0e3f16ecb795762a69bbe8ba14ac68cf422360ff6bce65d6fd890af"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d5b62de484f7e27499cc35531f40a9c0dfab6e84d7749ef5f86e70d25887cc86"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c4e27cae4bd8ce50309761e2194ab5b9df62530346f2ad0339ae5d27574b2ca9"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/J_reference/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "37c8df3f600e785960400af58864e639b9dff76e71e227109eef93a30dccb2ba"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "739e3e9289463fa40a4277d7ab28dc75cda3e47d8e3f2cdbaa613d95bdfb880f"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "6f4b1f75c056cc7783ecc2b341400ede509657dd788ed88117b9e44e3b3db2c6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e78546dd46240cb20b9ce730f3a097c10e06690bc64ec1f9199289734c48382b"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3d1e7264dec3e45e8d8fc18bec3f176d0fa0daf3ffc49cc37c0c5c6b1fcad2c0"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "76d5374e3194419c78f16a663523b39e548f8fc4af36ccd595168c8f78dabf39"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch20.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c69e0f7bdfcdddb57cef7b41ebe3eae25f3afffc1e04cd311e5cf37e65ab7b0b"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3c2b9a11432bca1a78f32f9813d8b27f018886f2d118714fa3ba39ef371f61b0"
+    },
+    {
+      "evidence": "results/cifar100_paper_surrogates_20261205/vgg16/adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "385156fc2ce8ef1e77b5ea26c2dc4482a8d17e64660e4596c81881d556acf0f8"
     }
   ]
 }
