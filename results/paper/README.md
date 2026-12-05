@@ -144,6 +144,23 @@ At the matched endpoint, full J − Dspike is +1.01 pp and full J − AdaLi is +
 [Results CSV](supplements/cifar100_r18_l2t4_matched/results.csv) · [Comparison and provenance](supplements/cifar100_r18_l2t4_matched/comparison.json) · [AdaLi and Dspike trajectory Release](https://github.com/SongFan-zju/sparse-snn/releases/tag/surrogate-capture-cifar100-l2t4-20261205-bf16)
 <!-- matched-r18-l2t4-end -->
 
+<!-- vgg-l4-kd-start -->
+## CIFAR-100 VGG-16 at L=4 with matched CE+KD
+
+Fine-tuning starts from the same 76.53% QCFS source and uses the same signed ECL forward, frozen ResNet-18 teacher, CE plus 0.5 distillation loss at temperature 2, and all 50,000 training images for 160 epochs. The table uses the official 10,000-image test set.
+
+| T | Direct | Triangular | ATan | Dspike | AdaLi | Full J |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 72.63 | 76.16 | — | 73.70 | 76.31 | 76.75 |
+| 4 | 76.54 | — | — | — | — | — |
+
+Dashes mark runs awaiting the 160-epoch endpoint.
+
+The T=4 Direct evaluation uses batch 512, matching the fine-tuned checkpoint evaluations. The historical direct evaluation at batch 256 is available in the evidence. The supplement records the highest measured checkpoints separately from the fixed endpoints.
+
+[Results CSV](supplements/cifar100_vgg16_l4_ce_kd/results.csv) · [Protocol and checkpoint identifiers](supplements/cifar100_vgg16_l4_ce_kd/comparison.json) · [Packed evaluations](evidence_packed/cifar100_vgg16_l4_ce_kd_20261205.jsonl)
+<!-- vgg-l4-kd-end -->
+
 ## ATan comparison
 
 The ATan baseline uses the standard slope $1/(1+\pi^2 z^2)$ for the threshold-normalized margin $z$, with $\alpha=2$. It uses the same signed hard forward, QCFS source, training images, fixed seed and 160 epochs as the corresponding comparison. The CSV records the actual batch and test split. [ATan definition](https://spikingjelly.readthedocs.io/zh-cn/latest/APIs/spikingjelly.activation_based.surrogate.html#spikingjelly.activation_based.surrogate.ATan)

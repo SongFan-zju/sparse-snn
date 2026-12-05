@@ -1,0 +1,7 @@
+T,method,status,endpoint_top1,correct,test_count,endpoint_epoch,training_batch,evaluation_batch,optimizer_updates,peak_top1,peak_epoch,checkpoint_sha256,evidence
+2,Direct,complete,72.63,7263,10000,0,,256,,,,a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57,results/cifar100_vgg16_l4_ce_kd_20261205/t2_direct/test.json
+2,Triangular BPTT,complete,76.16,7616,10000,160,1024,512,7840,76.16,160,976670c3c0a21ee7d5c86fa782444ae4bd1d0dd73243130aef734bee2afab4a6,results/cifar100_vgg16_l4_ce_kd_20261205/t2_triangular/test_epoch160.json
+2,Dspike,complete,73.7,7370,10000,160,1024,512,7840,73.7,160,3d1e7264dec3e45e8d8fc18bec3f176d0fa0daf3ffc49cc37c0c5c6b1fcad2c0,results/cifar100_vgg16_l4_ce_kd_20261205/t2_dspike/test_epoch160.json
+2,AdaLi,complete,76.31,7631,10000,160,1024,512,7840,76.31,160,385156fc2ce8ef1e77b5ea26c2dc4482a8d17e64660e4596c81881d556acf0f8,results/cifar100_vgg16_l4_ce_kd_20261205/t2_adali/test_epoch160.json
+2,Full J,complete,76.75,7675,10000,160,1024,512,7840,76.75,160,37c8df3f600e785960400af58864e639b9dff76e71e227109eef93a30dccb2ba,results/cifar100_vgg16_l4_ce_kd_20261205/t2_full_j/test_epoch160.json
+4,Direct,complete,76.54,7654,10000,0,,512,,,,a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57,results/cifar100_vgg16_l4_ce_kd_20261205/t4_direct/test.json

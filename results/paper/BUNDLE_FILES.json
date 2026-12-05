@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "d1db0faa451d4bf72c6f90b83b1ebb06bc648deaee790430f7ef2523262aae49",
-      "bytes": 1433827
+      "sha256": "056bf4ac2aade16655db6da99b1a56152ba6d3a50f6d1f513a3640ac8dd8c5e8",
+      "bytes": 1452591
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "651ae6c78973951f03bbbabab1a3d944cbe8dcf5a264320ddad70b58ec9f729d",
-      "bytes": 585881
+      "sha256": "0c6912347e74e2550e978dcf412a127bdd579c090f1082da5f86489a418eef56",
+      "bytes": 592774
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "f4f3d4b822bc2b2d05427171750b8a7d19ab3607a33d04f41ee8e6a85e8c859b",
-      "bytes": 20412
+      "sha256": "330fab28a8e7f837db28aeaf1069240ac7b7ac75ea9946e5b65e63cbfdca73af",
+      "bytes": 21514
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "46acf818513c48ecaa590327e8e955c2748e3554c2d37af8a513c1d06702c5f6",
-      "bytes": 4084
+      "sha256": "b8bbf7701b2903ea6f656002fe53878732e16103db8951307a5df9ee441b9c3a",
+      "bytes": 4276
     },
     {
       "path": "ablations/atan/results.csv",
@@ -115,6 +115,11 @@
       "path": "evidence_packed/cifar100_r18_l4_20261201.jsonl",
       "sha256": "56c1088f42c1e69dc93f6dd8414cbe575d0c9167382decf2e964cf10c8937d22",
       "bytes": 342956
+    },
+    {
+      "path": "evidence_packed/cifar100_vgg16_l4_ce_kd_20261205.jsonl",
+      "sha256": "9d049f4facf99f3851bb0eac60bc7709bb08e5d64b9d7f6a59626ecefd00a404",
+      "bytes": 42651
     },
     {
       "path": "evidence_packed/cifar10dvs_resnet_20261118.jsonl",
@@ -265,6 +270,16 @@
       "path": "supplements/cifar100_r18_l4/results.csv",
       "sha256": "93dd5618eb22dc541f8f8eb1a68360c5bbbe0fcf2b820866805e4997f992577e",
       "bytes": 1437
+    },
+    {
+      "path": "supplements/cifar100_vgg16_l4_ce_kd/comparison.json",
+      "sha256": "248cd20838119cd0a32b3d3f51abc964c58f7f7a17d799733b44b80c31e67987",
+      "bytes": 4290
+    },
+    {
+      "path": "supplements/cifar100_vgg16_l4_ce_kd/results.csv",
+      "sha256": "4325e34e5f78a66f808d82f25fe9e50da16575a877b2ccbcc6853973ae61fcd3",
+      "bytes": 1305
     },
     {
       "path": "supplements/dvs128_r18_retraining/results.csv",

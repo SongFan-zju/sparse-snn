@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 27,
-  "records": 1609,
-  "source_manifest_entries": 1663,
+  "containers": 28,
+  "records": 1633,
+  "source_manifest_entries": 1687,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 0,
@@ -118,5 +118,12 @@
     "evidence_records": 21,
     "original_main_table_retained": true,
     "stopped_run_reported_at_last_verified_checkpoint": true
+  },
+  "cifar100_vgg16_l4_ce_kd_20261205": {
+    "validated_official_test_rows": 6,
+    "trained_arms": 4,
+    "final_epoch": 160,
+    "official_test_count": 10000,
+    "exported_records": 24
   }
 }
