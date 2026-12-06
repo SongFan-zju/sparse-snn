@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 28,
-  "records": 1638,
-  "source_manifest_entries": 1692,
+  "containers": 29,
+  "records": 1745,
+  "source_manifest_entries": 1799,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 0,
@@ -125,5 +125,14 @@
     "final_epoch": 160,
     "official_test_count": 10000,
     "exported_records": 29
+  },
+  "cifar100_full_j_grid_50k_20261206": {
+    "cells": 18,
+    "official_test_images": 10000,
+    "images_per_epoch": 50000,
+    "epoch": 160,
+    "reused_complete": 9,
+    "verified_endpoint_and_peak_checkpoint_sha256": true,
+    "exported_records": 107
   }
 }

@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "c2b503d65627730245a163b839370683f44968bdbbb40c67d2d9d941890536ba",
-      "bytes": 1456497
+      "sha256": "5704ff8dc8d083bf08e693522df4eb633ed3a88738e411e2daed46638fe21ff2",
+      "bytes": 1541442
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "157ccd9ae3662043d3757f7e8814d1a2a639c79d8e0ed125dabd933f53907fcd",
-      "bytes": 594326
+      "sha256": "c27f7079ebd38f65c90c362e45994fdce4ccc6fed6c1432d2552ce7d1269bdf5",
+      "bytes": 627132
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "b2e25ca22f84f8e16994ebc00d22ef3ff0256e926560bd3d5fac25cc7dd517dd",
-      "bytes": 21524
+      "sha256": "348b7626454e3b1af54f757d4db245289bb8bc10042285e2ee3924e1809e0560",
+      "bytes": 22500
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -43,8 +43,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "9fab8cd96015fdbd0898c4a62f7240d3ee34d66c854becbb15e99740896725c1",
-      "bytes": 4276
+      "sha256": "4c73a7fdf2699d1284199269f12e6a12eac5692daba3ca1a3abe0e58e3214fb3",
+      "bytes": 4535
     },
     {
       "path": "ablations/atan/results.csv",
@@ -105,6 +105,11 @@
       "path": "evidence_packed/cifar100_dspike_adali_20261205.jsonl",
       "sha256": "b086a24b815faa4ecd0d0152eeaa487a6589266878d4e3e901120b4750f0d702",
       "bytes": 572244
+    },
+    {
+      "path": "evidence_packed/cifar100_full_j_50k_20261206.jsonl",
+      "sha256": "bfabb2d1a2dca6090a7f05c69b5e181cf6b7d06521bf5f3b14ca3c479a960f1d",
+      "bytes": 164075
     },
     {
       "path": "evidence_packed/cifar100_r18_l2t4_matched_20261205.jsonl",
@@ -255,6 +260,16 @@
       "path": "splits/tiny_imagenet_metadata.json",
       "sha256": "ebf9b415f77cd36e3bc9551c16db9af6fd09da13bd1d82c8b9d46a31e161edd6",
       "bytes": 8260
+    },
+    {
+      "path": "supplements/cifar100_full_j_50k/comparison.json",
+      "sha256": "cdffe7e6f72490733b47295f82babb21b6db850278a3ededbcb44e5edb5bd433",
+      "bytes": 35842
+    },
+    {
+      "path": "supplements/cifar100_full_j_50k/results.csv",
+      "sha256": "e9f260758769c3cd0ad6ec45829e92a1e035911a86ea96b0c5fb45f922aa5efe",
+      "bytes": 6744
     },
     {
       "path": "supplements/cifar100_r18_l2t4_matched/comparison.json",

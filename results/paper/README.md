@@ -161,6 +161,26 @@ The T=4 Direct evaluation uses batch 512, matching the fine-tuned checkpoint eva
 [Results CSV](supplements/cifar100_vgg16_l4_ce_kd/results.csv) · [Protocol and checkpoint identifiers](supplements/cifar100_vgg16_l4_ce_kd/comparison.json) · [Packed evaluations](evidence_packed/cifar100_vgg16_l4_ce_kd_20261205.jsonl)
 <!-- vgg-l4-kd-end -->
 
+<!-- cifar-full-j-50k-start -->
+## CIFAR-100 Full J with the complete training split
+
+The table reports epoch-160 Top-1 on the official 10,000-image test set. Every cell uses 50,000 training images per epoch, a fixed seed, CE+KD and a single signed-ECL forward. The supplement records the source, teacher, batch size, precision and peak measured checkpoint for each run.
+
+| Backbone | L | T=2 (%) | T=4 (%) |
+|---|---:|---:|---:|
+| ResNet-18 | 2 | 78.55 | 80.93 |
+| ResNet-18 | 4 | 78.71 | 80.44 |
+| ResNet-20 | 2 | 59.54 | 64.05 |
+| ResNet-20 | 4 | 59.87 | 65.29 |
+| ResNet-20 | 8 | 60.12 | 65.70 |
+| ResNet-34 | 2 | 79.57 | 81.84 |
+| ResNet-34 | 4 | 79.06 | 81.57 |
+| VGG-16 | 2 | 76.93 | 79.02 |
+| VGG-16 | 4 | 76.75 | 78.87 |
+
+[Results CSV](supplements/cifar100_full_j_50k/results.csv) · [Recipes and provenance](supplements/cifar100_full_j_50k/comparison.json) · [Official evaluations](evidence_packed/cifar100_full_j_50k_20261206.jsonl)
+<!-- cifar-full-j-50k-end -->
+
 ## ATan comparison
 
 The ATan baseline uses the standard slope $1/(1+\pi^2 z^2)$ for the threshold-normalized margin $z$, with $\alpha=2$. It uses the same signed hard forward, QCFS source, training images, fixed seed and 160 epochs as the corresponding comparison. The CSV records the actual batch and test split. [ATan definition](https://spikingjelly.readthedocs.io/zh-cn/latest/APIs/spikingjelly.activation_based.surrogate.html#spikingjelly.activation_based.surrogate.ATan)
