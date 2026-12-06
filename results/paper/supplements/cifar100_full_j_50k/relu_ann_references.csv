@@ -1,0 +1,3 @@
+backbone,activation,top1,correct,count,role,checkpoint_sha256,official_evaluation
+ResNet-18,ReLU,80.43,8043,10000,actual_initialization_for_L2_and_L4_QCFS,7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe,results/resnet18_strong_source_hmt_official_20261024/ann.json
+ResNet-20,ReLU,68.83,6883,10000,standalone_public_ReLU_reference,97cbc16fc1d2b7009c0d918139544f020d46dca17220600d35aff117a89d13bc,artifacts/public_cifar100_r20_20261116/verification.json

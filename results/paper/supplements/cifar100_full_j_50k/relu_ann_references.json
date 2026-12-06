@@ -1,0 +1,82 @@
+{
+  "dataset": "CIFAR-100",
+  "official_test_images": 10000,
+  "rows": [
+    {
+      "backbone": "ResNet-18",
+      "activation": "ReLU",
+      "top1": 80.43,
+      "correct": 8043,
+      "count": 10000,
+      "role": "actual_initialization_for_L2_and_L4_QCFS",
+      "checkpoint_sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe",
+      "checkpoint": "results/resnet18_strong_source_20261024/ann_fixed400.pt",
+      "official_evaluation": "results/resnet18_strong_source_hmt_official_20261024/ann.json",
+      "metrics": {
+        "ce": 0.7525712203025818,
+        "correct": 8043,
+        "count": 10000,
+        "cuda_seconds": 0.9581554880142212,
+        "top1": 80.43
+      },
+      "qcfs": {
+        "2": {
+          "config": "results/r18_jacobian_20261125/L2_T4/qcfs/config.json",
+          "source_sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe",
+          "metrics": {
+            "ce": 0.9155618637084961,
+            "correct": 7747,
+            "count": 10000,
+            "top1": 77.47
+          }
+        },
+        "4": {
+          "config": "results/r18_jacobian_20261125/L4_T4/qcfs/config.json",
+          "source_sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe",
+          "metrics": {
+            "ce": 0.8402801727294922,
+            "correct": 7892,
+            "count": 10000,
+            "top1": 78.92
+          }
+        }
+      }
+    },
+    {
+      "backbone": "ResNet-20",
+      "activation": "ReLU",
+      "top1": 68.83,
+      "correct": 6883,
+      "count": 10000,
+      "role": "standalone_public_ReLU_reference",
+      "checkpoint_sha256": "97cbc16fc1d2b7009c0d918139544f020d46dca17220600d35aff117a89d13bc",
+      "upstream_checkpoint_sha256": "23dac2f1bc53fd65b9fd0bd30a46f91ab39fa16505430cc7999662237598209d",
+      "checkpoint": "checkpoints/cifar100_public/resnet20_relu_chenyaofo_23dac2f1.pt",
+      "official_evaluation": "artifacts/public_cifar100_r20_20261116/verification.json",
+      "metrics": {
+        "top1": 68.83,
+        "correct": 6883,
+        "count": 10000,
+        "ce": 1.2253021869659424
+      },
+      "qcfs": {
+        "2": {
+          "initial_stage": "QCFS trained from random initialization",
+          "config": "results/r20_l2_l4_20261116/L2/r20-qcfs-l2/config.json",
+          "source_sha256": null
+        },
+        "4": {
+          "initial_stage": "QCFS trained from random initialization",
+          "config": "results/r20_l2_l4_20261116/L4/r20-qcfs-l4/config.json",
+          "source_sha256": null
+        },
+        "8": {
+          "initial_stage": "QCFS grid refit from the earlier L4 quantized source",
+          "config": "results/cifar100_r20_l8_20261201/r20_l8_source/config.json",
+          "source_sha256": "ae19ba222e6d7a0a63d61850f1fff532e62e18668bbbe3023e4faa0007215298"
+        }
+      }
+    }
+  ],
+  "evaluation": "Original float activations before QCFS or independent ReLU reference, single pass."
+}

@@ -181,6 +181,19 @@ The table reports epoch-160 Top-1 on the official 10,000-image test set. Every c
 [Results CSV](supplements/cifar100_full_j_50k/results.csv) · [Recipes and provenance](supplements/cifar100_full_j_50k/comparison.json) · [Official evaluations](evidence_packed/cifar100_full_j_50k_20261206.jsonl)
 <!-- cifar-full-j-50k-end -->
 
+<!-- cifar-original-ann-start -->
+### Original ReLU ANN references
+
+| Backbone | Official test Top-1 (%) | Role in the reported conversion pipeline |
+|---|---:|---|
+| ResNet-18 | 80.43 | Actual initializer for the L=2 and L=4 QCFS sources |
+| ResNet-20 | 68.83 | Independent public ReLU checkpoint |
+
+The ResNet-20 L=2 and L=4 source chains begin with direct QCFS training from random initialization. The L=8 QCFS source starts from the earlier quantized L=4 weights.
+
+[ANN reference CSV](supplements/cifar100_full_j_50k/relu_ann_references.csv) · [ANN evaluation and source provenance](supplements/cifar100_full_j_50k/relu_ann_references.json)
+<!-- cifar-original-ann-end -->
+
 ## ATan comparison
 
 The ATan baseline uses the standard slope $1/(1+\pi^2 z^2)$ for the threshold-normalized margin $z$, with $\alpha=2$. It uses the same signed hard forward, QCFS source, training images, fixed seed and 160 epochs as the corresponding comparison. The CSV records the actual batch and test split. [ATan definition](https://spikingjelly.readthedocs.io/zh-cn/latest/APIs/spikingjelly.activation_based.surrogate.html#spikingjelly.activation_based.surrogate.ATan)
