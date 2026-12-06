@@ -279,3 +279,5 @@ The CIFAR-100 diagonal M run fell to 2.10% at epoch 20 and reached 1.00% at the 
 The weight-direction probe uses one early and one late convolution in each of the two final CIFAR10-DVS checkpoints. It fixes the downstream gradient and measures the hard-forward cross-entropy on the held-out split after each normalized one-layer update. Complete training results are reported above.
 
 [Accuracy and checkpoint hashes](ablations/temporal_credit/accuracy.csv) · [Weight-gradient alignment](ablations/temporal_credit/gradient_alignment.csv) · [Single-update results](ablations/temporal_credit/weight_updates.csv) · [Evaluation evidence](ablations/temporal_credit/evidence.json)
+
+[CIFAR-100 surrogate gradient controls](supplements/cifar100_surrogate_controls_50k/README.md)

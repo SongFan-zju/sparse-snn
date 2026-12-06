@@ -1,0 +1,5 @@
+# CIFAR-100 surrogate gradient controls
+
+Each row pairs Full J with a completed ATan, DSpike, or AdaLi run. Both methods use the same QCFS source, CE+KD teacher, and seed, with 50,000 training images per epoch for 160 epochs. Accuracy is from the official 10,000-image test set at epoch 160. The CSV records the batch size and checkpoint SHA-256 for each side.
+
+[Completed comparisons](results.csv)
