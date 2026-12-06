@@ -318,8 +318,8 @@
     },
     {
       "path": "supplements/cifar100_surrogate_controls_50k/results.csv",
-      "sha256": "10cf7dd4e9edf74d68b702c1dd3f40c6b8b7d704126f32eb4a6eb8934b584924",
-      "bytes": 17620
+      "sha256": "a1710d52b435cc161390c0c331177ab4f94d4e454dbc0314db0705ccc82b47d9",
+      "bytes": 18032
     },
     {
       "path": "supplements/cifar100_vgg16_l4_ce_kd/comparison.json",
