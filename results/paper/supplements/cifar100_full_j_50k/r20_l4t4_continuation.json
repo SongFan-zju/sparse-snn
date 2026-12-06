@@ -1,0 +1,127 @@
+{
+  "dataset": "CIFAR-100",
+  "architecture": "resnet20",
+  "L": 4,
+  "T": 4,
+  "official_test_images": 10000,
+  "images_per_epoch": 50000,
+  "continuation": {
+    "inputs": {
+      "continuation_parent_sha256": "739c191aba867e98f195e090c583f08bbfb8f6d5c5a6f4831e0d5621b9da30f2",
+      "source_sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40",
+      "split_sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6",
+      "teacher_sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e",
+      "thresholds_sha256": null
+    },
+    "recipe": {
+      "architecture": "resnet20",
+      "augmentation": "crop_flip",
+      "base_width": 16,
+      "batch_size": 512,
+      "dataset": "cifar100",
+      "ema_epoch_decay": 0.8,
+      "epochs": 40,
+      "eval_epochs": [],
+      "experiment": "resnet20_l4_t4_j_tail40",
+      "gradient_clip": 5.0,
+      "kd_weight": 0.35,
+      "lr": 0.0003,
+      "max_count": 1,
+      "method": "phase_triangular_density",
+      "min_lr": 3e-05,
+      "momentum": 0.9,
+      "official_test_epochs": [
+        20,
+        40
+      ],
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "seed": 2026100321,
+      "stage": "snn",
+      "teacher_architecture": "resnet34",
+      "teacher_base_width": 64,
+      "teacher_chunk": 256,
+      "temperature": 4.0,
+      "timesteps": 4,
+      "training_examples": 50000,
+      "use_full_cifar100_training_set": true,
+      "warmup_epochs": 2,
+      "weight_decay": 0.0005
+    },
+    "runtime": {
+      "device": "cuda:0",
+      "training_examples": 50000
+    }
+  },
+  "results": [
+    {
+      "method": "Triangular BPTT",
+      "weights": "raw",
+      "total_epoch": 160,
+      "top1": 65.47,
+      "correct": 6547,
+      "test_count": 10000,
+      "checkpoint_sha256": "0cb4a92bf8a75b84dbfa77f5b240d2f153809a2910cef84ec20278576284d562"
+    },
+    {
+      "method": "Full J",
+      "weights": "raw",
+      "total_epoch": 160,
+      "top1": 65.29,
+      "correct": 6529,
+      "test_count": 10000,
+      "checkpoint_sha256": "739c191aba867e98f195e090c583f08bbfb8f6d5c5a6f4831e0d5621b9da30f2"
+    },
+    {
+      "method": "Full J continuation",
+      "weights": "raw",
+      "total_epoch": 180,
+      "top1": 65.82,
+      "correct": 6582,
+      "test_count": 10000,
+      "checkpoint_sha256": "65335c7eddac58a4178c6c1c5a0c3f4d66ebd2917d19f585b4a8867b7f6a7750"
+    },
+    {
+      "method": "Full J continuation",
+      "weights": "ema",
+      "total_epoch": 180,
+      "top1": 65.47,
+      "correct": 6547,
+      "test_count": 10000,
+      "checkpoint_sha256": "4908c4a57d46f245e5af2814f46b3229bb496b08d859e3df3ed6cd6d414a1ecd"
+    },
+    {
+      "method": "Full J continuation",
+      "weights": "raw",
+      "total_epoch": 200,
+      "top1": 65.17,
+      "correct": 6517,
+      "test_count": 10000,
+      "checkpoint_sha256": "5c8acca5119fea0fe721675523b7295dd31ee953abe887f13ca5fa64042d1861"
+    },
+    {
+      "method": "Full J continuation",
+      "weights": "ema",
+      "total_epoch": 200,
+      "top1": 65.09,
+      "correct": 6509,
+      "test_count": 10000,
+      "checkpoint_sha256": "473181443bb78256eb0d8f7ee78784c04365b47d7069b7953ea544a80ddfdbec"
+    }
+  ],
+  "best_continuation": {
+    "method": "Full J continuation",
+    "weights": "raw",
+    "total_epoch": 180,
+    "top1": 65.82,
+    "correct": 6582,
+    "test_count": 10000,
+    "checkpoint_sha256": "65335c7eddac58a4178c6c1c5a0c3f4d66ebd2917d19f585b4a8867b7f6a7750"
+  },
+  "best_minus_triangular_pp": 0.35,
+  "paired_fixed_epoch": 160,
+  "measured_checkpoint_epochs": [
+    180,
+    200
+  ]
+}

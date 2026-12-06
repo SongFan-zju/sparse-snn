@@ -194,6 +194,14 @@ The ResNet-20 L=2 and L=4 source chains begin with direct QCFS training from ran
 [ANN reference CSV](supplements/cifar100_full_j_50k/relu_ann_references.csv) · [ANN evaluation and source provenance](supplements/cifar100_full_j_50k/relu_ann_references.json)
 <!-- cifar-original-ann-end -->
 
+<!-- r20-l4t4-tail-start -->
+### ResNet-20 L=4, T=4 Full J continuation
+
+The matched epoch-160 results remain 65.29% for Full J and 65.47% for Triangular BPTT. A 40-epoch continuation from the Full J checkpoint uses the same 50,000 training examples per epoch, teacher and CE+KD loss, with a lower LR. Its best measured checkpoint scores 65.82% at total epoch 180 (raw weights, +0.35 pp versus the original triangular endpoint).
+
+[Continuation results](supplements/cifar100_full_j_50k/r20_l4t4_continuation.csv) · [Continuation recipe and checkpoint identifiers](supplements/cifar100_full_j_50k/r20_l4t4_continuation.json)
+<!-- r20-l4t4-tail-end -->
+
 ## ATan comparison
 
 The ATan baseline uses the standard slope $1/(1+\pi^2 z^2)$ for the threshold-normalized margin $z$, with $\alpha=2$. It uses the same signed hard forward, QCFS source, training images, fixed seed and 160 epochs as the corresponding comparison. The CSV records the actual batch and test split. [ATan definition](https://spikingjelly.readthedocs.io/zh-cn/latest/APIs/spikingjelly.activation_based.surrogate.html#spikingjelly.activation_based.surrogate.ATan)

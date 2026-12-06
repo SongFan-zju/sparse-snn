@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "376ef78b17ebe686a6ce7d60b8d9e180e67c899f5d9d25899de63c13502d3419",
-      "bytes": 23179
+      "sha256": "9e21bc0cc2d422749a1bce7268e9f17d4b3d383e02cf11b372c7dd74d7b0d395",
+      "bytes": 23831
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -265,6 +265,16 @@
       "path": "supplements/cifar100_full_j_50k/comparison.json",
       "sha256": "cdffe7e6f72490733b47295f82babb21b6db850278a3ededbcb44e5edb5bd433",
       "bytes": 35842
+    },
+    {
+      "path": "supplements/cifar100_full_j_50k/r20_l4t4_continuation.csv",
+      "sha256": "966106b7b14e9a604e65f114d24d4052559631e4f17f0ef0235869cc3dd55824",
+      "bytes": 712
+    },
+    {
+      "path": "supplements/cifar100_full_j_50k/r20_l4t4_continuation.json",
+      "sha256": "3db4e69f32f14840705202a30e9574b6e7b37e338526b241695cadde7a1e1009",
+      "bytes": 3608
     },
     {
       "path": "supplements/cifar100_full_j_50k/relu_ann_references.csv",
