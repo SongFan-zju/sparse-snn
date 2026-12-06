@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 29,
-  "records": 1745,
-  "source_manifest_entries": 1799,
+  "containers": 30,
+  "records": 1754,
+  "source_manifest_entries": 1808,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 0,
@@ -134,5 +134,14 @@
     "reused_complete": 9,
     "verified_endpoint_and_peak_checkpoint_sha256": true,
     "exported_records": 107
+  },
+  "imagenet_vgg16_l4t2_j_20261205": {
+    "official_validation_images": 50000,
+    "final_epoch": 10,
+    "images_per_epoch": 1281167,
+    "checked_checkpoint_hashes": [
+      10
+    ],
+    "exported_records": 9
   }
 }

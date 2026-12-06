@@ -66,6 +66,14 @@ The four-phase grouped SNN uses initial threshold fractions 0.125, 0.375, 0.625 
 
 [Normalized follow-up data](supplements/imagenet_r34_l4_followup/results.csv) · [Protocols and checkpoint identifiers](supplements/imagenet_r34_l4_followup/comparison.json) · [Packed official evaluations](evidence_packed/imagenet_r34_l4_followup_20261205.jsonl)
 
+<!-- imagenet-vgg-l4t2-start -->
+## ImageNet-1K VGG-16 at L=4, T=2 with Full J and CE+KD
+
+The 224px signed ECL model starts from the same 73.448% QCFS source. Direct conversion scored 59.810% Top-1 and Full J with CE+KD scored 71.180% at epoch 10 on the official 50,000-image validation set. The best measured checkpoint scored 71.180% at epoch 10. This run uses a frozen ResNet-34 teacher. The existing paired ImageNet runs use cross-entropy.
+
+[Results CSV](supplements/imagenet_vgg16_l4t2_j/results.csv) · [Protocol and checkpoint identifiers](supplements/imagenet_vgg16_l4t2_j/comparison.json) · [Packed evaluations](evidence_packed/imagenet_vgg16_l4t2_j_20261205.jsonl)
+<!-- imagenet-vgg-l4t2-end -->
+
 ## CIFAR-100 results updated 2026-12-01
 
 Top-1 accuracy (%) on the official 10,000-image test set. Each ResNet20 pair shares the QCFS checkpoint, full 50,000-image training set and CE+KD loss for 160 epochs. The previous L=4 CE-only pairs remain in the evidence. The VGG16 and ResNet18 CE+KD runs are compared here with published numbers under their respective protocols.

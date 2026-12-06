@@ -13835,6 +13835,61 @@
       "evidence": "results/cifar100_full_j_50k_grid_20261205/vgg16_l4_t4_j/test_epoch80.json",
       "field": "/checkpoint_sha256",
       "sha256": "6d9bc77a2f61bb65f42a6150c45448a2933936949bb4c8bc3bd31454584b0ea2"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/training_config.json",
+      "field": "/manifest_sha256",
+      "sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/training_config.json",
+      "field": "/teacher_sha256",
+      "sha256": "d2a68bb64f7dd695bd18eb601d5926395243b744103079198e67f0432b25713c"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/training_config.json",
+      "field": "/teacher_profile_sha256",
+      "sha256": "49f46dd8d4958e6bb047739b1eedd850de8cb15e4e607610de49618693d48e26"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/training_config.json",
+      "field": "/source_sha256",
+      "sha256": "e23a98117930862af3a0bd2c3a1f59960efc5e542817b82aa86cc22fc62e4762"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/source_summary.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e23a98117930862af3a0bd2c3a1f59960efc5e542817b82aa86cc22fc62e4762"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7fb51cd5b84b8d11b901ab4efcc8e7fe439dee69104124b2da946934e6603b7b"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch2.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "90a0a2adde5fb82000341256c5b2277a4e7b46d90abdfdc780be7e81f0722014"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch4.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "6c61c8a9ef3be0762e8829295bb183c7301dadf4fbddf0d1adf4c1e3977547ca"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch6.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7e31295b1171ee91bf6cf1522cc6d87167f3c1a5fd84635df657ca82892d789f"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch8.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "38b1d350c7a08ecdd216b92d47b551ab8b68b3a1c2f865e50247ea234f9e3e9f"
+    },
+    {
+      "evidence": "results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch10.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "51f7b09cc0ffbe756298cb96734097a6f4a2c3377abe1ad0a02f6ecfb9f2c9f9"
     }
   ]
 }

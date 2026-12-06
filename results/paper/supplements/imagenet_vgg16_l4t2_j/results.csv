@@ -1,0 +1,4 @@
+method,count,correct,top1,top5,epoch,evidence
+QCFS source,50000,36724,73.448,91.522,,results/imagenet1k_vgg16_l4t2_j_20261205/source_summary.json
+Direct ECL,50000,29905,59.81,82.852,,results/imagenet1k_vgg16_l4t2_j_20261205/source_summary.json
+Full J + CE+KD,50000,35590,71.18,90.45,10,results/imagenet1k_vgg16_l4t2_j_20261205/test_epoch10.json
