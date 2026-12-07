@@ -289,3 +289,5 @@ The weight-direction probe uses one early and one late convolution in each of th
 [Accuracy and checkpoint hashes](ablations/temporal_credit/accuracy.csv) · [Weight-gradient alignment](ablations/temporal_credit/gradient_alignment.csv) · [Single-update results](ablations/temporal_credit/weight_updates.csv) · [Evaluation evidence](ablations/temporal_credit/evidence.json)
 
 [CIFAR-100 surrogate gradient controls](supplements/cifar100_surrogate_controls_50k/README.md)
+
+[Completed CIFAR-100 table](supplements/cifar100_completed_table/README.md)

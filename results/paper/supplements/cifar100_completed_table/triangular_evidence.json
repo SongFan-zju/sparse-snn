@@ -1,0 +1,123 @@
+{
+  "resnet20_l2_t2": {
+    "top1": 58.04,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "3930421ab5bf2d1f60d87ae647b7d67964f5162745edb29d9db72de89e59e8f9",
+    "source_sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799",
+    "evidence": "resnet20_l2_t2_test.json"
+  },
+  "resnet20_l2_t4": {
+    "top1": 62.46,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "7427c830e6cefcd594ec3b070255f7d37009543ca88cbdca84490eae34728675",
+    "source_sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799",
+    "evidence": "resnet20_l2_t4_test.json"
+  },
+  "resnet34_l2_t2": {
+    "top1": 76.74,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "5f68c393b3a30a92e93349c454a7021c466525f715b1380e6ba71511f682623a",
+    "source_sha256": "4d12a8141b5c808ec629439013cc602ce738624a2b29a68428c88d926830dec9",
+    "evidence": "resnet34_l2_t2_test.json"
+  },
+  "resnet34_l4_t2": {
+    "top1": 76.43,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "1e7524dccafbae48e54d047a58499c4bc262f1420a831584496f131f13d1f3d2",
+    "source_sha256": "89170e9f588cf2eea692b438311c569aa73714a74eece95bcaa94e983549195a",
+    "evidence": "resnet34_l4_t2_test.json"
+  },
+  "vgg16_l2_t2": {
+    "top1": 75.18,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "3b07266f9962b21908cd45af461f5926be9cbc4c762c1aa897a148db6552e193",
+    "source_sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634",
+    "evidence": "vgg16_l2_t2_test.json"
+  },
+  "resnet34_l2_t4": {
+    "top1": 79.23,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "f56147a6f77b2bdd90187b234edf97d80085b0fc8c0f6276b6bb3414d0902b78",
+    "source_sha256": "4d12a8141b5c808ec629439013cc602ce738624a2b29a68428c88d926830dec9",
+    "evidence": "resnet34_l2_t4_test.json"
+  },
+  "resnet34_l4_t4": {
+    "top1": 79.05,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "27de70e9f3d346ef41f7481285d9efe7006077d6a7d1c8adf0d428edb5597d38",
+    "source_sha256": "89170e9f588cf2eea692b438311c569aa73714a74eece95bcaa94e983549195a",
+    "evidence": "resnet34_l4_t4_test.json"
+  },
+  "vgg16_l2_t4": {
+    "top1": 76.33,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "a56aa4fd138338af948cdbe83bd11da9e67cb439ceba5fb02bfb55951c9c071a",
+    "source_sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634",
+    "evidence": "vgg16_l2_t4_test.json"
+  },
+  "vgg16_l4_t4": {
+    "top1": 76.63,
+    "phase": "historical",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 42000,
+    "kd_weight": 0.0,
+    "checkpoint_sha256": "19be2904edbc253e2d2fa02e007f4b2a252830ddc9db8f6f35bb35f63cf30524",
+    "source_sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57",
+    "evidence": "vgg16_l4_t4_test.json"
+  },
+  "resnet18_l2_t2": {
+    "top1": 78.04,
+    "phase": "matched",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 50000,
+    "kd_weight": 0.5,
+    "checkpoint_sha256": "4798bc20ca71997be2e9f2f0a3090b78760a32ea7487b93be22b67600a7b4f1c",
+    "source_sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36",
+    "evidence": "resnet18_l2_t2_test.json"
+  },
+  "resnet18_l2_t4": {
+    "top1": 80.51,
+    "phase": "matched",
+    "test_images": 10000,
+    "epochs": 160,
+    "training_images_per_epoch": 50000,
+    "kd_weight": 0.5,
+    "checkpoint_sha256": "f43d811c9477a7ed73582a41808b6340a02f2746c70ff3a9beaa0bfe5b550f83",
+    "source_sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36",
+    "evidence": "resnet18_l2_t4_test.json"
+  }
+}

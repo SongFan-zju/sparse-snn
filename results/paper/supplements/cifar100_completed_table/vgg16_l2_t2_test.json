@@ -1,0 +1,47 @@
+{
+  "batch_size": 512,
+  "checkpoint_sha256": "3b07266f9962b21908cd45af461f5926be9cbc4c762c1aa897a148db6552e193",
+  "config": {
+    "architecture": "vgg16",
+    "base_width": 64,
+    "batch_size": 2048,
+    "dataset": "cifar100",
+    "epochs": 160,
+    "eval_epochs": [
+      80,
+      160
+    ],
+    "experiment": "vgg16-l2-t2-triangular",
+    "gradient_clip": 5.0,
+    "kd_weight": 0.0,
+    "lr": 0.05,
+    "max_count": 1,
+    "method": "triangular",
+    "min_lr": 0.0001,
+    "momentum": 0.9,
+    "official_test_epochs": [
+      80,
+      160
+    ],
+    "qcfs_levels": 2,
+    "seed": 2026100321,
+    "stage": "snn",
+    "teacher_chunk": 1024,
+    "temperature": 1.0,
+    "timesteps": 2,
+    "training_examples": 42000,
+    "warmup_epochs": 5,
+    "weight_decay": 0.0005
+  },
+  "device": "cuda:0",
+  "evaluated_epoch": 160,
+  "experiment": "vgg16-l2-t2-triangular",
+  "metrics": {
+    "ce": 1.0046708465576173,
+    "correct": 7518,
+    "count": 10000,
+    "top1": 75.18
+  },
+  "split": "test",
+  "unadapted": false
+}

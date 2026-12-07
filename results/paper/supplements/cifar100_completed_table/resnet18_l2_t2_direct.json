@@ -1,0 +1,24 @@
+{
+  "L": 2,
+  "T": 2,
+  "architecture": "resnet18",
+  "batch_size": 512,
+  "checkpoint": null,
+  "method": "direct_signed_ecl",
+  "metrics": {
+    "ce": 1.016829815673828,
+    "correct": 7505,
+    "count": 10000,
+    "top1": 75.05
+  },
+  "physical_gpu": 0,
+  "precision": "fp32",
+  "qcfs_metrics": {
+    "ce": 0.9155618637084961,
+    "correct": 7747,
+    "count": 10000,
+    "top1": 77.47
+  },
+  "source_sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36",
+  "split": "test"
+}

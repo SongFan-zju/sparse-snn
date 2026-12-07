@@ -1,0 +1,43 @@
+{
+  "batch_size": 512,
+  "checkpoint_sha256": "7427c830e6cefcd594ec3b070255f7d37009543ca88cbdca84490eae34728675",
+  "config": {
+    "architecture": "resnet20",
+    "base_width": 16,
+    "batch_size": 1024,
+    "dataset": "cifar100",
+    "epochs": 160,
+    "eval_epochs": [
+      80,
+      160
+    ],
+    "experiment": "r20-l2-triangular-t4",
+    "gradient_clip": 5.0,
+    "kd_weight": 0.0,
+    "lr": 0.05,
+    "max_count": 1,
+    "method": "triangular",
+    "min_lr": 0.0001,
+    "momentum": 0.9,
+    "qcfs_levels": 2,
+    "seed": 2026100321,
+    "stage": "snn",
+    "teacher_chunk": 1024,
+    "temperature": 1.0,
+    "timesteps": 4,
+    "training_examples": 42000,
+    "warmup_epochs": 5,
+    "weight_decay": 0.0005
+  },
+  "device": "cuda:1",
+  "experiment": "r20-l2-triangular-t4",
+  "metrics": {
+    "ce": 1.382435403442383,
+    "correct": 6246,
+    "count": 10000,
+    "top1": 62.46
+  },
+  "seconds": 2.230906032025814,
+  "split": "test",
+  "unadapted": false
+}
