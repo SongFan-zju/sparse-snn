@@ -240,6 +240,27 @@ In the rerun, unaveraged J reached 92.36% at epoch 80 versus 91.67% for ATan at 
 
 [Endpoint and intermediate results](supplements/dvs128_r18_retraining/results.csv) · [Training histories and checkpoint re-evaluations](evidence_packed/dvs128_r18_retraining_20261127.jsonl)
 
+## DVS Full J follow-up at L=4
+
+CIFAR10-DVS uses the SeAl-KD seed-42 split with 9,000 training samples and 1,000 held-out samples. Both backbones start from random weights for source training. DVS128 Gesture uses the official 1,176/288 split. The T=2 and T=4 inputs use identical sample membership within each dataset. All rows use 48-pixel inputs, a single signed ECL SNN forward per sample, and Full J fine-tuning with CE+KD. These follow-up runs use their own recipes and checkpoints.
+
+| Dataset | Backbone | T | Starting SNN (%) | Best accuracy | Best epoch | Final accuracy | Final epoch |
+|---|---|---:|---:|---:|---:|---:|---:|
+| CIFAR10-DVS | ResNet-18 | 2 | 76.80 | **84.80%** (848/1000) | 140 | 84.80% | 160 |
+| CIFAR10-DVS | ResNet-18 | 4 | 80.70 | **84.50%** (845/1000) | 160 | 84.50% | 160 |
+| CIFAR10-DVS | VGG-16 | 2 | 72.30 | 83.30% (833/1000) | 80 | 83.00% | 160 |
+| CIFAR10-DVS | VGG-16 | 4 | 82.40 | **84.60%** (846/1000) | 140 | 83.70% | 160 |
+| DVS128 Gesture | ResNet-18 | 2 | 89.93 | 91.32% (263/288) | 60 | 90.97% | 80 |
+| DVS128 Gesture | ResNet-18 | 4 | 92.36 | 92.71% (267/288) | 40 | 92.01% | 100 |
+| DVS128 Gesture | VGG-16 | 2 | 83.33 | 90.97% (262/288) | 80 | 89.58% | 120 |
+| DVS128 Gesture | VGG-16 | 4 | 88.89 | 92.01% (265/288) | 120 | 92.01% | 120 |
+
+The starting score for Gesture ResNet-18 is a loaded Full J checkpoint. The other starting scores are direct signed ECL conversion. Best scores are selected from measured test checkpoints. On CIFAR10-DVS, ResNet-18 exceeds 84.20% at both fixed endpoints. VGG-16 exceeds 84.20% at its saved T=4 epoch-140 checkpoint. Its epoch-160 endpoint is 83.70%.
+
+A separate Gesture ResNet-18 T=4 experiment averaged seven Full J checkpoints and refreshed BN statistics on the 1,176 training samples. The resulting single model scored **93.06% (268/288)**. Strictly exceeding 93.75% requires 271 correct predictions.
+
+[Results and checkpoint hashes](supplements/dvs_full_j_targets/results.csv) · [Evaluation and configuration evidence](evidence_packed/dvs_full_j_targets_20261207.jsonl) · [Seed-42 split membership](splits/cifar10dvs_seal_seed42_membership.csv)
+
 ## ResNet18 CE+KD on CIFAR100
 
 Both stages use full J and standard signed ECL at L=2 and T=2, with a frozen ReLU teacher during training and updated student BN statistics. The original 42k CE recipe reached 77.23%. The first CE+KD recipe also changed the training batch and BN policy. The second stage continued from the first stage's SNN weights on all 50,000 official training images with a fresh optimizer.

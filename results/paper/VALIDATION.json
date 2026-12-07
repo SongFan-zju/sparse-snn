@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 30,
-  "records": 1754,
-  "source_manifest_entries": 1808,
+  "containers": 31,
+  "records": 1854,
+  "source_manifest_entries": 1908,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 0,
@@ -143,5 +143,22 @@
       10
     ],
     "exported_records": 9
+  },
+  "dvs_full_j_targets_20261207": {
+    "primary_configurations": 8,
+    "completed_training_runs": 11,
+    "new_evaluation_and_config_records": 100,
+    "confirmed_t2_t4_split_membership": true,
+    "tested_sample_counts": [
+      1000,
+      288
+    ],
+    "saved_best_and_final_checkpoints_rehashed": 19,
+    "independently_re_evaluated_resnet18_cifar10dvs_t2_epochs": [
+      120,
+      160
+    ],
+    "checkpoint_averaging_calibration_training_samples": 1176,
+    "no_model_or_dataset_bytes_committed": true
   }
 }
