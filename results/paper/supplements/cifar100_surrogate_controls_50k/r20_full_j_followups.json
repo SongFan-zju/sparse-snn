@@ -1,0 +1,362 @@
+{
+  "resnet20_l2_t4_j_followup": {
+    "config": {
+      "inputs": {
+        "continuation_parent_sha256": "17cf60bde4352a59c0d6d1db49c4c220728e770fecf58ff470bbf4ecf16f1744",
+        "source_sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799",
+        "split_sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6",
+        "teacher_sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e",
+        "thresholds_sha256": null
+      },
+      "recipe": {
+        "architecture": "resnet20",
+        "augmentation": "crop_flip",
+        "base_width": 16,
+        "batch_size": 512,
+        "dataset": "cifar100",
+        "ema_epoch_decay": 0.8,
+        "epochs": 20,
+        "eval_epochs": [],
+        "experiment": "resnet20_l2_t4_j_followup",
+        "gradient_clip": 5.0,
+        "kd_weight": 0.35,
+        "lr": 0.0003,
+        "max_count": 1,
+        "method": "phase_triangular_density",
+        "min_lr": 3e-05,
+        "momentum": 0.9,
+        "official_test_epochs": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "qcfs_levels": 2,
+        "schedule": "warmup_cosine",
+        "seed": 2026100321,
+        "stage": "snn",
+        "teacher_architecture": "resnet34",
+        "teacher_base_width": 64,
+        "teacher_chunk": 256,
+        "temperature": 4.0,
+        "timesteps": 4,
+        "training_examples": 50000,
+        "use_full_cifar100_training_set": true,
+        "warmup_epochs": 2,
+        "weight_decay": 0.0005
+      },
+      "runtime": {
+        "device": "cuda:0",
+        "teacher_target_cache_key": "d906d9f33eb7b2e92a3a2230a8d5bc6074bbbdf11415a1c409aed69d5c822c00",
+        "training_examples": 50000
+      },
+      "target_correct": 6415
+    },
+    "comparators": {
+      "atan": {
+        "top1": 63.56,
+        "correct": 6356,
+        "epoch": 160,
+        "checkpoint_sha256": "d30e7721900a1379ea53549fa8ff72d2d76c6059e5c997fa69e9512b3716f657"
+      },
+      "dspike": {
+        "top1": 63.62,
+        "correct": 6362,
+        "epoch": 160,
+        "checkpoint_sha256": "80a8f77959f88cb16ae6192e7ae9d69a5c03b69f3d702ce6d8042169bb0f99b6"
+      },
+      "adali": {
+        "top1": 64.15,
+        "correct": 6415,
+        "epoch": 160,
+        "checkpoint_sha256": "e911ab3b4bb0f2c216dc830fd11db32ce35a50cf6601ed1b0a94ec07065bb58c"
+      }
+    },
+    "summary": {
+      "best_margin_pp": 0.36,
+      "best_measured": {
+        "checkpoint_sha256": "a3f96df5aa73f551794c96ddad9e8efeb874eb7e19bde23faf0f083bef7ca8ba",
+        "config": {
+          "architecture": "resnet20",
+          "augmentation": "crop_flip",
+          "base_width": 16,
+          "batch_size": 512,
+          "dataset": "cifar100",
+          "ema_epoch_decay": 0.8,
+          "epochs": 20,
+          "eval_epochs": [],
+          "experiment": "resnet20_l2_t4_j_followup",
+          "gradient_clip": 5.0,
+          "kd_weight": 0.35,
+          "lr": 0.0003,
+          "max_count": 1,
+          "method": "phase_triangular_density",
+          "min_lr": 3e-05,
+          "momentum": 0.9,
+          "official_test_epochs": [
+            5,
+            10,
+            15,
+            20
+          ],
+          "qcfs_levels": 2,
+          "schedule": "warmup_cosine",
+          "seed": 2026100321,
+          "stage": "snn",
+          "teacher_architecture": "resnet34",
+          "teacher_base_width": 64,
+          "teacher_chunk": 256,
+          "temperature": 4.0,
+          "timesteps": 4,
+          "training_examples": 50000,
+          "use_full_cifar100_training_set": true,
+          "warmup_epochs": 2,
+          "weight_decay": 0.0005
+        },
+        "evaluated_epoch": 20,
+        "metrics": {
+          "ce": 1.2831481048583984,
+          "correct": 6451,
+          "count": 10000,
+          "top1": 64.51
+        },
+        "split": "test",
+        "total_epoch": 180,
+        "variant": "ema"
+      },
+      "config": {
+        "architecture": "resnet20",
+        "augmentation": "crop_flip",
+        "base_width": 16,
+        "batch_size": 512,
+        "dataset": "cifar100",
+        "ema_epoch_decay": 0.8,
+        "epochs": 20,
+        "eval_epochs": [],
+        "experiment": "resnet20_l2_t4_j_followup",
+        "gradient_clip": 5.0,
+        "kd_weight": 0.35,
+        "lr": 0.0003,
+        "max_count": 1,
+        "method": "phase_triangular_density",
+        "min_lr": 3e-05,
+        "momentum": 0.9,
+        "official_test_epochs": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "qcfs_levels": 2,
+        "schedule": "warmup_cosine",
+        "seed": 2026100321,
+        "stage": "snn",
+        "teacher_architecture": "resnet34",
+        "teacher_base_width": 64,
+        "teacher_chunk": 256,
+        "temperature": 4.0,
+        "timesteps": 4,
+        "training_examples": 50000,
+        "use_full_cifar100_training_set": true,
+        "warmup_epochs": 2,
+        "weight_decay": 0.0005
+      },
+      "final": {
+        "epoch": 20,
+        "official_test": {
+          "ce": 1.2831481048583984,
+          "correct": 6451,
+          "count": 10000,
+          "top1": 64.51
+        },
+        "steps": 1960,
+        "total_epoch": 180,
+        "training_examples": 50000
+      },
+      "original_j_top1": 64.05,
+      "reference_top1": 64.15,
+      "status": "complete",
+      "target_reached": true
+    }
+  },
+  "resnet20_l4_t2_j_followup": {
+    "config": {
+      "inputs": {
+        "continuation_parent_sha256": "4cd3e9b78f6b1f637547eb73551f99abe5ad0b12f1313f2f3c055628fdd20627",
+        "source_sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40",
+        "split_sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6",
+        "teacher_sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e",
+        "thresholds_sha256": null
+      },
+      "recipe": {
+        "architecture": "resnet20",
+        "augmentation": "crop_flip",
+        "base_width": 16,
+        "batch_size": 512,
+        "dataset": "cifar100",
+        "ema_epoch_decay": 0.8,
+        "epochs": 20,
+        "eval_epochs": [],
+        "experiment": "resnet20_l4_t2_j_followup",
+        "gradient_clip": 5.0,
+        "kd_weight": 0.35,
+        "lr": 0.0003,
+        "max_count": 1,
+        "method": "phase_triangular_density",
+        "min_lr": 3e-05,
+        "momentum": 0.9,
+        "official_test_epochs": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "qcfs_levels": 4,
+        "schedule": "warmup_cosine",
+        "seed": 2026100321,
+        "stage": "snn",
+        "teacher_architecture": "resnet34",
+        "teacher_base_width": 64,
+        "teacher_chunk": 256,
+        "temperature": 4.0,
+        "timesteps": 2,
+        "training_examples": 50000,
+        "use_full_cifar100_training_set": true,
+        "warmup_epochs": 2,
+        "weight_decay": 0.0005
+      },
+      "runtime": {
+        "device": "cuda:0",
+        "teacher_target_cache_key": "d906d9f33eb7b2e92a3a2230a8d5bc6074bbbdf11415a1c409aed69d5c822c00",
+        "training_examples": 50000
+      },
+      "target_correct": 5995
+    },
+    "comparators": {
+      "atan": {
+        "top1": 59.04,
+        "correct": 5904,
+        "epoch": 160,
+        "checkpoint_sha256": "44991b31cbe8831a4e519f9a87b2ba19e7fbb253be59561fcfbb482b7855e45c"
+      },
+      "dspike": {
+        "top1": 58.86,
+        "correct": 5886,
+        "epoch": 160,
+        "checkpoint_sha256": "f9b916c9f3ebd19e468cd5489976c8fb1634a2ad04807a8859409d68f23bfa6f"
+      },
+      "adali": {
+        "top1": 59.95,
+        "correct": 5995,
+        "epoch": 160,
+        "checkpoint_sha256": "e296d4bff49711c606ab4bb13b2b2001f918dbc6508479b4fe3ca16a816cd5f6"
+      }
+    },
+    "summary": {
+      "best_margin_pp": 0.65,
+      "best_measured": {
+        "checkpoint_sha256": "c1177e8ef61ff9a0ecfbfca65d0f988a5936621e06f9a465781b9ed39a39acf2",
+        "config": {
+          "architecture": "resnet20",
+          "augmentation": "crop_flip",
+          "base_width": 16,
+          "batch_size": 512,
+          "dataset": "cifar100",
+          "ema_epoch_decay": 0.8,
+          "epochs": 20,
+          "eval_epochs": [],
+          "experiment": "resnet20_l4_t2_j_followup",
+          "gradient_clip": 5.0,
+          "kd_weight": 0.35,
+          "lr": 0.0003,
+          "max_count": 1,
+          "method": "phase_triangular_density",
+          "min_lr": 3e-05,
+          "momentum": 0.9,
+          "official_test_epochs": [
+            5,
+            10,
+            15,
+            20
+          ],
+          "qcfs_levels": 4,
+          "schedule": "warmup_cosine",
+          "seed": 2026100321,
+          "stage": "snn",
+          "teacher_architecture": "resnet34",
+          "teacher_base_width": 64,
+          "teacher_chunk": 256,
+          "temperature": 4.0,
+          "timesteps": 2,
+          "training_examples": 50000,
+          "use_full_cifar100_training_set": true,
+          "warmup_epochs": 2,
+          "weight_decay": 0.0005
+        },
+        "evaluated_epoch": 15,
+        "metrics": {
+          "ce": 1.439591342163086,
+          "correct": 6060,
+          "count": 10000,
+          "top1": 60.6
+        },
+        "split": "test",
+        "total_epoch": 175,
+        "variant": "raw"
+      },
+      "config": {
+        "architecture": "resnet20",
+        "augmentation": "crop_flip",
+        "base_width": 16,
+        "batch_size": 512,
+        "dataset": "cifar100",
+        "ema_epoch_decay": 0.8,
+        "epochs": 20,
+        "eval_epochs": [],
+        "experiment": "resnet20_l4_t2_j_followup",
+        "gradient_clip": 5.0,
+        "kd_weight": 0.35,
+        "lr": 0.0003,
+        "max_count": 1,
+        "method": "phase_triangular_density",
+        "min_lr": 3e-05,
+        "momentum": 0.9,
+        "official_test_epochs": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "qcfs_levels": 4,
+        "schedule": "warmup_cosine",
+        "seed": 2026100321,
+        "stage": "snn",
+        "teacher_architecture": "resnet34",
+        "teacher_base_width": 64,
+        "teacher_chunk": 256,
+        "temperature": 4.0,
+        "timesteps": 2,
+        "training_examples": 50000,
+        "use_full_cifar100_training_set": true,
+        "warmup_epochs": 2,
+        "weight_decay": 0.0005
+      },
+      "final": {
+        "epoch": 20,
+        "official_test": {
+          "ce": 1.4432370483398438,
+          "correct": 6039,
+          "count": 10000,
+          "top1": 60.39
+        },
+        "steps": 1960,
+        "total_epoch": 180,
+        "training_examples": 50000
+      },
+      "original_j_top1": 59.87,
+      "reference_top1": 59.95,
+      "status": "complete",
+      "target_reached": true
+    }
+  }
+}

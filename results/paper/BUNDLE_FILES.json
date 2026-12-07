@@ -313,8 +313,18 @@
     },
     {
       "path": "supplements/cifar100_surrogate_controls_50k/README.md",
-      "sha256": "b94ad18b21d48574f14ddc6a8af469907cba61b7edf126e745eacc47a0849911",
-      "bytes": 399
+      "sha256": "970e3c450257c2083c8df201e58a8f35d94235be896560eddf035e99faebf528",
+      "bytes": 625
+    },
+    {
+      "path": "supplements/cifar100_surrogate_controls_50k/r20_full_j_followups.csv",
+      "sha256": "23f7b709c0a79f22bf928e6ba68431cc5ca0e4406b3317159c35c4d3633f181c",
+      "bytes": 2193
+    },
+    {
+      "path": "supplements/cifar100_surrogate_controls_50k/r20_full_j_followups.json",
+      "sha256": "7ab2cfc85efd2c660eaa5b6fa35a32a2c5a44df7a3c20d566578076f15c42aef",
+      "bytes": 10693
     },
     {
       "path": "supplements/cifar100_surrogate_controls_50k/results.csv",
