@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 31,
-  "records": 1854,
-  "source_manifest_entries": 1908,
+  "containers": 32,
+  "records": 1890,
+  "source_manifest_entries": 1944,
   "full_epoch_histories": 163,
   "epoch_records": 24188,
   "pending_pairs": 0,
@@ -160,5 +160,13 @@
     ],
     "checkpoint_averaging_calibration_training_samples": 1176,
     "no_model_or_dataset_bytes_committed": true
+  },
+  "imagenet_full_j_r34_vgg16_20261211": {
+    "configurations": 12,
+    "reported_rows": 20,
+    "official_validation_images": 50000,
+    "checkpoint_files_rehashed": 14,
+    "archived_checkpoint_digests_bound_to_receipt": 3,
+    "exported_records": 36
   }
 }

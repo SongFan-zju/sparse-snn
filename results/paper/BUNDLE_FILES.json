@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "7281ab5af8941fbbf8f597d0a663afee8c2f3d8f977b804616b14818987b356f",
-      "bytes": 1628820
+      "sha256": "5bc4c61390faf70545ea0361135308781a7c2b586923d2c66ee6de876f5d4084",
+      "bytes": 1659228
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "cd18a7a9875096ca149962200fb8e038dbae73ca3fe55b5b7f5ffcb72e804b91",
-      "bytes": 639300
+      "sha256": "b88df2c10722bc31c9fec2e7bc05cc074f7f90b4ff48c4095d91df2248bbaefa",
+      "bytes": 658961
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "b83d937a98648e24903cef2d338f314cf3a2f470f210ef1acc84b3eccbdfefb2",
-      "bytes": 26851
+      "sha256": "5965a9c219bb8994980bdb4f950ae69d392e3bd9685f86deb9425fb5471d201a",
+      "bytes": 29047
     },
     {
       "path": "RESULTS_TABLE.csv",
@@ -38,13 +38,13 @@
     },
     {
       "path": "SCOPE_AND_GAPS.json",
-      "sha256": "6e97a9390fe489f0a16e89fcc4998ed88677932f30a671c8938fbb16c9760a75",
-      "bytes": 1643
+      "sha256": "4e57d3e767c35a18964cf55e7bf7b6026fa565cd5c8fccf045ce530ae0df005f",
+      "bytes": 1724
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "05fdfe35974363e68d6b05dd4f598dac470cba600cbfd479d0069bcd7d611c3d",
-      "bytes": 5269
+      "sha256": "36a1f58d6388c9a1f073e06f702074951ebdd09d86c1e1ced7ced5361f4fc546",
+      "bytes": 5527
     },
     {
       "path": "ablations/atan/results.csv",
@@ -165,6 +165,11 @@
       "path": "evidence_packed/imagenet1k_20261201.jsonl",
       "sha256": "38a3659c0a99fa44f19c6766ec04077928ca14533d43359bc2c424c326e59834",
       "bytes": 265376
+    },
+    {
+      "path": "evidence_packed/imagenet_full_j_r34_vgg16_20261211.jsonl",
+      "sha256": "285216574dc435ba4a667bd1c7181ee0b5fe50d46f15a76ce99598a9312abb9d",
+      "bytes": 71197
     },
     {
       "path": "evidence_packed/imagenet_r34_l4_followup_20261205.jsonl",
@@ -440,6 +445,16 @@
       "path": "supplements/dvs_full_j_targets/results.csv",
       "sha256": "214e4e3c9567f76ba004068e1a5bb5bf9515f0a18765fd47b625149777395e9c",
       "bytes": 4596
+    },
+    {
+      "path": "supplements/imagenet_full_j_r34_vgg16/comparison.json",
+      "sha256": "cd13e12e36a9148adeb2b50165d11883949b200fc09ca5c5843f254fdff56090",
+      "bytes": 28533
+    },
+    {
+      "path": "supplements/imagenet_full_j_r34_vgg16/results.csv",
+      "sha256": "97e6b7f91d936a9b1a96d703cc00f1e20889a9e9ea133c44755cefb665bdb6ec",
+      "bytes": 14269
     },
     {
       "path": "supplements/imagenet_r34_l4_followup/comparison.json",

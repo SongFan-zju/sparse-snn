@@ -23,6 +23,7 @@
     "validation_images": 50000,
     "direct_only_cells": 4,
     "ATan": "Fused backend timing only. No ImageNet-1K ATan accuracy endpoint.",
-    "data_provenance": "results/imagenet1k_r34_vgg16_20261128/plan.json"
+    "data_provenance": "results/imagenet1k_r34_vgg16_20261128/plan.json",
+    "full_j_r34_vgg16": "supplements/imagenet_full_j_r34_vgg16/comparison.json"
   }
 }

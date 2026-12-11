@@ -47,9 +47,32 @@ The ResNet34 triangular runs declined during fine-tuning. Relative to direct ECL
 
 [All eight configurations](supplements/results_20261201/imagenet1k.csv) · [Configurations, histories, endpoint tests and timing](evidence_packed/imagenet1k_20261201.jsonl)
 
+## ImageNet-1K Full J summary for ResNet-34 and VGG-16
+
+Top-1 accuracy (%) at 224×224 on all 50,000 official validation images. The table uses one membrane state per activation and one inference pass per image. Direct ECL and Full J share the QCFS source within each row. A dash marks an unrecorded same-source direct result. Historical L=8, T=4 rows used earlier QCFS sources.
+
+| Backbone | L | T | QCFS ANN | Direct ECL | Full J | Δ vs. direct (pp) | Endpoint |
+|---|---:|---:|---:|---:|---:|---:|---|
+| ResNet-34 | 2 | 2 | 67.158 | 56.152 | 65.494 | +9.342 | Fixed epoch 10 |
+| ResNet-34 | 4 | 2 | 72.102 | 10.874 | 60.384 | +49.510 | Epoch 12, warm-started from T=4 |
+| ResNet-34 | 4 | 4 | 72.102 | 62.136 | 72.550 | +10.414 | Epoch 4 of EMA continuation |
+| ResNet-34 | 8 | 2 | 74.598 | 6.834 | 61.802 | +54.968 | Epoch 12 before stop |
+| ResNet-34 | 8 | 4 | 74.598 | 59.986 | 72.460 | +12.474 | Epoch 20 before stop |
+| ResNet-34 | 8 | 8 | 75.364 | 72.192 | 75.770 | +3.578 | Weight average and classifier-bias calibration |
+| VGG-16 | 2 | 2 | 71.628 | 69.566 | 71.404 | +1.838 | Fixed epoch 10 |
+| VGG-16 | 4 | 2 | 73.448 | 59.810 | 71.180 | +11.370 | Best evaluated epoch 10 |
+| VGG-16 | 4 | 4 | 73.448 | 73.026 | 73.494 | +0.468 | Fixed epoch 10 |
+| VGG-16 | 8 | 2 | 73.518 | — | 71.332 | — | Epoch 4 before stop |
+| VGG-16 | 8 | 4 | 73.518 | — | 73.122 | — | Epoch 4 before stop |
+| VGG-16 | 8 | 8 | 74.022 | 74.048 | 74.188 | +0.140 | Epoch 2, classifier-only |
+
+At L=8 and T=8, the original CE+KD runs reached 75.520% for ResNet-34 after four epochs and 73.292% for VGG-16 after one epoch. The ResNet-34 weight average scored 75.720% before class-frequency bias calibration. The VGG-16 74.188% result used top-1 margin and KD with frozen convolutional features. The CSV also records grouped ResNet-34 results and the 288-pixel evaluation.
+
+[Results CSV](supplements/imagenet_full_j_r34_vgg16/results.csv) · [Checkpoint and evaluation provenance](supplements/imagenet_full_j_r34_vgg16/comparison.json) · [Packed validation records](evidence_packed/imagenet_full_j_r34_vgg16_20261211.jsonl)
+
 ## ImageNet-1K ResNet-34 follow-up at L=4
 
-All rows in this follow-up use the 50,000-image official validation set. The selected channel-wise QCFS source reached 73.398% Top-1. The single-state and grouped neurons use one shared-backbone inference per image.
+All rows in this follow-up use the 50,000-image official validation set. The grouped runs use the 73.398% channel-wise QCFS source. The single-state EMA and resolution follow-ups use the 72.102% source listed above. The single-state and grouped neurons use one shared-backbone inference per image.
 
 | Configuration | T | Validation crop | Membrane states | Top-1 (%) | Stage |
 |---|---:|---:|---:|---:|---|
