@@ -1,0 +1,28 @@
+arm,method,L,T,epoch,fixed_endpoint,accuracy,correct,total,checkpoint_sha256,evidence
+relu,ReLU ANN,,,20,False,63.541666666666664,183,288,,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch20.json
+relu,ReLU ANN,,,40,False,77.43055555555556,223,288,,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch40.json
+relu,ReLU ANN,,,60,False,82.29166666666667,237,288,,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch60.json
+relu,ReLU ANN,,,80,False,86.80555555555556,250,288,,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch80.json
+relu,ReLU ANN,,,100,False,86.11111111111111,248,288,,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch100.json
+relu,ReLU ANN,,,120,True,86.11111111111111,248,288,b1edd2fbaa253a2e826f36b8324a3579d27c22407820ca162b7454c4741e4bef,results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch120.json
+qcfs_ann,QCFS ANN,4,,20,False,81.25,234,288,,results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch20.json
+qcfs_ann,QCFS ANN,4,,40,False,85.06944444444444,245,288,,results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch40.json
+qcfs_ann,QCFS ANN,4,,60,False,85.06944444444444,245,288,,results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch60.json
+qcfs_ann,QCFS ANN,4,,80,True,84.375,243,288,ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e,results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch80.json
+full_j,Full J,4,4,20,False,83.33333333333333,240,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch20.json
+full_j,Full J,4,4,40,False,83.68055555555556,241,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch40.json
+full_j,Full J,4,4,60,False,86.11111111111111,248,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch60.json
+full_j,Full J,4,4,80,False,88.19444444444444,254,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch80.json
+full_j,Full J,4,4,100,False,87.84722222222223,253,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch100.json
+full_j,Full J,4,4,120,False,87.15277777777777,251,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch120.json
+full_j,Full J,4,4,140,False,88.19444444444444,254,288,,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch140.json
+full_j,Full J,4,4,160,True,88.19444444444444,254,288,1e2e25da2a26b1d22723029854e425ef4b9872139e57d5e7f7fd5c18953c2136,results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch160.json
+triangular,Triangular BPTT,4,4,20,False,84.02777777777777,242,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch20.json
+triangular,Triangular BPTT,4,4,40,False,84.375,243,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch40.json
+triangular,Triangular BPTT,4,4,60,False,86.80555555555556,250,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch60.json
+triangular,Triangular BPTT,4,4,80,False,88.54166666666667,255,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch80.json
+triangular,Triangular BPTT,4,4,100,False,87.5,252,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch100.json
+triangular,Triangular BPTT,4,4,120,False,88.88888888888889,256,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch120.json
+triangular,Triangular BPTT,4,4,140,False,89.23611111111111,257,288,,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch140.json
+triangular,Triangular BPTT,4,4,160,True,88.88888888888889,256,288,b5cb445e08338cb59668e3c632d73d8c5067ef7f64c706a26078207fef01cee9,results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch160.json
+direct_ecl,Direct signed ECL,4,4,0,True,83.33333333333333,240,288,ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e,results/dvs128_vgg11_full_j_20261211/source/direct_ecl.json

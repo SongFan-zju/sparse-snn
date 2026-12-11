@@ -1,10 +1,10 @@
 {
   "status": "passed",
-  "containers": 33,
-  "records": 1919,
-  "source_manifest_entries": 1973,
-  "full_epoch_histories": 167,
-  "epoch_records": 24198,
+  "containers": 34,
+  "records": 1968,
+  "source_manifest_entries": 2022,
+  "full_epoch_histories": 171,
+  "epoch_records": 24718,
   "pending_pairs": 0,
   "original_source_hashes_preserved": true,
   "training_or_GPU_work": false,
@@ -180,5 +180,14 @@
     ],
     "exported_records": 29,
     "exported_epoch_records": 10
+  },
+  "dvs128_gesture_vgg11_20261211": {
+    "test_count": 288,
+    "exported_records": 49,
+    "official_evaluations": 27,
+    "exported_epoch_rows": 520,
+    "checkpoint_hashes_recomputed": 5,
+    "same_source_and_training_images": true,
+    "full_j_hard_forward_retested": true
   }
 }

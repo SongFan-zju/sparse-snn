@@ -254,6 +254,18 @@
       "implementation_evidence": "results/dvs128_resnet_20261118/snapshot/src/conversion/triangular_density_horizon.py"
     },
     {
+      "dataset": "DVS128 Gesture",
+      "architecture": "vgg11",
+      "L": 4,
+      "T": 4,
+      "actual_new_gradient_method": "density",
+      "implementation_variant": "triangular_density_horizon_origin_recurrence",
+      "forward_definition": "standard signed binary ECL; positive >theta; negative <=-0.001 only when cumulative_count>0; q0=0.5; one signed event per tick",
+      "implementation_code": "src/conversion/triangular_density_horizon.py",
+      "implementation_sha256": "e7621de6721afeca2a36ea61b884f9aec8eb691322f248e2ad6311eb31e18fe1",
+      "implementation_evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/src/conversion/triangular_density_horizon.py"
+    },
+    {
       "dataset": "MOT16 GT-initialized local SOT",
       "architecture": "DiMP18",
       "L": 4,

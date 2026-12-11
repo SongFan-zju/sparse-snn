@@ -298,6 +298,22 @@ A separate Gesture ResNet-18 T=4 experiment averaged seven Full J checkpoints an
 
 [Results and checkpoint hashes](supplements/dvs_full_j_targets/results.csv) · [Evaluation and configuration evidence](evidence_packed/dvs_full_j_targets_20261207.jsonl) · [Seed-42 split membership](splits/cifar10dvs_seal_seed42_membership.csv)
 
+## DVS128 Gesture VGG-11 at L=4, T=4
+
+The VGG-11 follows the published SLTT Gesture backbone layout. This run uses 64×64 event frames, 1,176 official training clips and all 288 official test clips. The ReLU ANN was trained from random initialization for 120 epochs, followed by 80 epochs of QCFS fitting. The two SNNs share that QCFS checkpoint and the same temporal ResNet-18 teacher, CE+KD recipe and 160-epoch budget.
+
+| Stage or method | Accuracy (%) | Correct |
+|---|---:|---:|
+| ReLU ANN | 86.11 | 248/288 |
+| QCFS ANN | 84.38 | 243/288 |
+| Direct signed ECL | 83.33 | 240/288 |
+| Triangular BPTT | 88.89 | 256/288 |
+| Full J | 88.19 | 254/288 |
+
+Full J gained 4.86 percentage points over direct signed ECL and finished 0.69 percentage points below triangular BPTT. An independent hard ECL evaluation of the saved epoch-160 Full J weights reproduced 254/288 in a single four-step inference pass per clip.
+
+[Official test curves](supplements/dvs128_gesture_vgg11/results.csv) · [Protocol and checkpoint evidence](supplements/dvs128_gesture_vgg11/comparison.json) · [Packed epoch histories and test records](evidence_packed/dvs128_gesture_vgg11_20261211.jsonl)
+
 ## ResNet18 CE+KD on CIFAR100
 
 Both stages use full J and standard signed ECL at L=2 and T=2, with a frozen ReLU teacher during training and updated student BN statistics. The original 42k CE recipe reached 77.23%. The first CE+KD recipe also changed the training batch and BN policy. The second stage continued from the first stage's SNN weights on all 50,000 official training images with a fresh optimizer.

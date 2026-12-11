@@ -26,5 +26,11 @@
     "data_provenance": "results/imagenet1k_r34_vgg16_20261128/plan.json",
     "full_j_r34_vgg16": "supplements/imagenet_full_j_r34_vgg16/comparison.json",
     "r34_l8_followup": "supplements/imagenet_r34_l8_followup/comparison.json"
+  },
+  "DVS128_Gesture_VGG11": {
+    "L": 4,
+    "T": 4,
+    "test_count": 288,
+    "comparison": "supplements/dvs128_gesture_vgg11/comparison.json"
   }
 }

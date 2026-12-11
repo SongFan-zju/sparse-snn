@@ -14735,6 +14735,81 @@
       "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/test_epoch2.json",
       "field": "/checkpoint_sha256",
       "sha256": "f70dd5c04ef7d2bc439029d9a9980e03cae77bc93e20c71e36252635ead824ff"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+      "field": "/relu/checkpoint_sha256",
+      "sha256": "b1edd2fbaa253a2e826f36b8324a3579d27c22407820ca162b7454c4741e4bef"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+      "field": "/qcfs_ann/checkpoint_sha256",
+      "sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+      "field": "/full_j/checkpoint_sha256",
+      "sha256": "1e2e25da2a26b1d22723029854e425ef4b9872139e57d5e7f7fd5c18953c2136"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+      "field": "/triangular/checkpoint_sha256",
+      "sha256": "b5cb445e08338cb59668e3c632d73d8c5067ef7f64c706a26078207fef01cee9"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+      "field": "/manifest_sha256",
+      "sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/config.json",
+      "field": "/sha256/manifest",
+      "sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/config.json",
+      "field": "/sha256/source",
+      "sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/config.json",
+      "field": "/sha256/teacher",
+      "sha256": "d8e77c375e2b0a8061f783d5990e4f60b0e59ca89b29fc8d350ef991c15620eb"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/config.json",
+      "field": "/sha256/manifest",
+      "sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/config.json",
+      "field": "/sha256/manifest",
+      "sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/config.json",
+      "field": "/sha256/source",
+      "sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/config.json",
+      "field": "/sha256/teacher",
+      "sha256": "d8e77c375e2b0a8061f783d5990e4f60b0e59ca89b29fc8d350ef991c15620eb"
+    },
+    {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/verify_full_j_final.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "1e2e25da2a26b1d22723029854e425ef4b9872139e57d5e7f7fd5c18953c2136"
+    },
+    {
+      "evidence": "results/dvs_full_j_targets_20261207/gesture_r18_teacher/config.json",
+      "field": "/sha256/manifest",
+      "sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+    },
+    {
+      "evidence": "results/dvs_full_j_targets_20261207/gesture_r18_teacher/config.json",
+      "field": "/sha256/source",
+      "sha256": "0936d7d279302cebd813ee2728ccd0daa9f7a8d11994d5b447ab51f0840d0ef3"
     }
   ]
 }

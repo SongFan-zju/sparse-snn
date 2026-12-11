@@ -1,0 +1,512 @@
+{
+  "result": {
+    "status": "complete",
+    "dataset": "DVS128 Gesture",
+    "architecture": "VGG-11 (SLTT convolutional layout)",
+    "reference_commit": "0758ecd1b7ba965769c9f1e8b1801ef26cc147b1",
+    "L": 4,
+    "T": 4,
+    "size": 64,
+    "seed": 2026100321,
+    "scope": "official test",
+    "training_images": 1176,
+    "test_images": 288,
+    "target_correct": 245,
+    "target_met": true,
+    "relu": {
+      "status": "complete",
+      "epochs": 120,
+      "steps": 1200,
+      "training_examples": 141120,
+      "test": {
+        "correct": 248,
+        "total": 288,
+        "accuracy": 86.11111111111111,
+        "ce": 0.39833955963452655,
+        "split": "DVS128 Gesture official test",
+        "official_split": true,
+        "batch_size": 64
+      },
+      "checkpoint_sha256": "b1edd2fbaa253a2e826f36b8324a3579d27c22407820ca162b7454c4741e4bef"
+    },
+    "qcfs_ann": {
+      "status": "complete",
+      "epochs": 80,
+      "steps": 800,
+      "training_examples": 94080,
+      "test": {
+        "correct": 243,
+        "total": 288,
+        "accuracy": 84.375,
+        "ce": 0.4954453839196099,
+        "split": "DVS128 Gesture official test",
+        "official_split": true,
+        "batch_size": 64
+      },
+      "checkpoint_sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e"
+    },
+    "direct_ecl": {
+      "correct": 240,
+      "total": 288,
+      "accuracy": 83.33333333333333,
+      "ce": 0.4997228185335795,
+      "split": "DVS128 Gesture official test",
+      "official_split": true,
+      "batch_size": 64
+    },
+    "full_j": {
+      "status": "complete",
+      "epochs": 160,
+      "steps": 1600,
+      "training_examples": 188160,
+      "test": {
+        "correct": 254,
+        "total": 288,
+        "accuracy": 88.19444444444444,
+        "ce": 0.3251650366518233,
+        "split": "DVS128 Gesture official test",
+        "official_split": true,
+        "batch_size": 64
+      },
+      "checkpoint_sha256": "1e2e25da2a26b1d22723029854e425ef4b9872139e57d5e7f7fd5c18953c2136"
+    },
+    "triangular": {
+      "status": "complete",
+      "epochs": 160,
+      "steps": 1600,
+      "training_examples": 188160,
+      "test": {
+        "correct": 256,
+        "total": 288,
+        "accuracy": 88.88888888888889,
+        "ce": 0.3159077962239583,
+        "split": "DVS128 Gesture official test",
+        "official_split": true,
+        "batch_size": 64
+      },
+      "checkpoint_sha256": "b5cb445e08338cb59668e3c632d73d8c5067ef7f64c706a26078207fef01cee9"
+    },
+    "teacher": {
+      "correct": 259,
+      "total": 288,
+      "accuracy": 89.93055555555556,
+      "ce": 0.30322980880737305,
+      "split": "DVS128 Gesture official test",
+      "official_split": true,
+      "batch_size": 96
+    },
+    "manifest_sha256": "74b61f78fdf63050b2aab734b56f138270149621df3a01b7e32c09b27cfda093"
+  },
+  "one_pass_inference": true,
+  "backbone_reference": "https://github.com/qymeng94/SLTT/blob/0758ecd1b7ba965769c9f1e8b1801ef26cc147b1/models/spiking_vgg_bn.py",
+  "model_note": "Eight convolutions in five average-pooled stages and one classifier as in SLTT Gesture VGG-11. This local run uses 64px event frames and signed ECL neurons.",
+  "delta_vs_triangular_pp": -0.69444444,
+  "delta_vs_direct_pp": 4.86111111,
+  "runs": {
+    "relu": {
+      "config": "results/dvs128_vgg11_full_j_20261211/source/config.json",
+      "summary": "results/dvs128_vgg11_full_j_20261211/source/relu/summary.json",
+      "history": "results/dvs128_vgg11_full_j_20261211/source/relu/epochs.jsonl"
+    },
+    "qcfs_ann": {
+      "config": "results/dvs128_vgg11_full_j_20261211/source/config.json",
+      "summary": "results/dvs128_vgg11_full_j_20261211/source/qat/summary.json",
+      "history": "results/dvs128_vgg11_full_j_20261211/source/qat/epochs.jsonl"
+    },
+    "full_j": {
+      "config": "results/dvs128_vgg11_full_j_20261211/full_j/config.json",
+      "summary": "results/dvs128_vgg11_full_j_20261211/full_j/density/summary.json",
+      "history": "results/dvs128_vgg11_full_j_20261211/full_j/density/epochs.jsonl"
+    },
+    "triangular": {
+      "config": "results/dvs128_vgg11_full_j_20261211/triangular/config.json",
+      "summary": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/summary.json",
+      "history": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/epochs.jsonl"
+    }
+  },
+  "full_j_final_retest": "results/dvs128_vgg11_full_j_20261211/verify_full_j_final.json",
+  "teacher_evidence": {
+    "config": "results/dvs_full_j_targets_20261207/gesture_r18_teacher/config.json",
+    "summary": "results/dvs_full_j_targets_20261207/gesture_r18_teacher/teacher/summary.json"
+  },
+  "direct_initialization": {
+    "full_j": "results/dvs128_vgg11_full_j_20261211/full_j/starting_test.json",
+    "triangular": "results/dvs128_vgg11_full_j_20261211/triangular/starting_test.json"
+  },
+  "comparison_evidence": "results/dvs128_vgg11_full_j_20261211/comparison.json",
+  "implementation": {
+    "src/models/vgg11_dvs.py": {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/src/models/vgg11_dvs.py",
+      "sha256": "381aaed2976ad59d811b229d9da40048606e5cb627fe869ed890a0901f157a40"
+    },
+    "src/dvs_classification.py": {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/src/dvs_classification.py",
+      "sha256": "82dfb2ef293f5687922a5ea28c9468776eb0e8fab42412c04bb700f58804416f"
+    },
+    "scripts/train_dvs_target.py": {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/scripts/train_dvs_target.py",
+      "sha256": "741abed12588e5eb38a2564d74290ea8bb2293811beaa4c509f47d169742adb0"
+    },
+    "scripts/train_dvs.py": {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/scripts/train_dvs.py",
+      "sha256": "81c92ffd80868b00164b54fe215f3f92dda24601b111b607f52b98dd9abdfdca"
+    },
+    "src/conversion/triangular_density_horizon.py": {
+      "evidence": "results/dvs128_vgg11_full_j_20261211/snapshot/src/conversion/triangular_density_horizon.py",
+      "sha256": "e7621de6721afeca2a36ea61b884f9aec8eb691322f248e2ad6311eb31e18fe1"
+    }
+  },
+  "rows": [
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 20,
+      "fixed_endpoint": false,
+      "accuracy": 63.541666666666664,
+      "correct": 183,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch20.json"
+    },
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 40,
+      "fixed_endpoint": false,
+      "accuracy": 77.43055555555556,
+      "correct": 223,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch40.json"
+    },
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 60,
+      "fixed_endpoint": false,
+      "accuracy": 82.29166666666667,
+      "correct": 237,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch60.json"
+    },
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 80,
+      "fixed_endpoint": false,
+      "accuracy": 86.80555555555556,
+      "correct": 250,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch80.json"
+    },
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 100,
+      "fixed_endpoint": false,
+      "accuracy": 86.11111111111111,
+      "correct": 248,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch100.json"
+    },
+    {
+      "arm": "relu",
+      "method": "ReLU ANN",
+      "L": null,
+      "T": null,
+      "epoch": 120,
+      "fixed_endpoint": true,
+      "accuracy": 86.11111111111111,
+      "correct": 248,
+      "total": 288,
+      "checkpoint_sha256": "b1edd2fbaa253a2e826f36b8324a3579d27c22407820ca162b7454c4741e4bef",
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/relu/test_epoch120.json"
+    },
+    {
+      "arm": "qcfs_ann",
+      "method": "QCFS ANN",
+      "L": 4,
+      "T": null,
+      "epoch": 20,
+      "fixed_endpoint": false,
+      "accuracy": 81.25,
+      "correct": 234,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch20.json"
+    },
+    {
+      "arm": "qcfs_ann",
+      "method": "QCFS ANN",
+      "L": 4,
+      "T": null,
+      "epoch": 40,
+      "fixed_endpoint": false,
+      "accuracy": 85.06944444444444,
+      "correct": 245,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch40.json"
+    },
+    {
+      "arm": "qcfs_ann",
+      "method": "QCFS ANN",
+      "L": 4,
+      "T": null,
+      "epoch": 60,
+      "fixed_endpoint": false,
+      "accuracy": 85.06944444444444,
+      "correct": 245,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch60.json"
+    },
+    {
+      "arm": "qcfs_ann",
+      "method": "QCFS ANN",
+      "L": 4,
+      "T": null,
+      "epoch": 80,
+      "fixed_endpoint": true,
+      "accuracy": 84.375,
+      "correct": 243,
+      "total": 288,
+      "checkpoint_sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e",
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/qat/test_epoch80.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 20,
+      "fixed_endpoint": false,
+      "accuracy": 83.33333333333333,
+      "correct": 240,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch20.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 40,
+      "fixed_endpoint": false,
+      "accuracy": 83.68055555555556,
+      "correct": 241,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch40.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 60,
+      "fixed_endpoint": false,
+      "accuracy": 86.11111111111111,
+      "correct": 248,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch60.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 80,
+      "fixed_endpoint": false,
+      "accuracy": 88.19444444444444,
+      "correct": 254,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch80.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 100,
+      "fixed_endpoint": false,
+      "accuracy": 87.84722222222223,
+      "correct": 253,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch100.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 120,
+      "fixed_endpoint": false,
+      "accuracy": 87.15277777777777,
+      "correct": 251,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch120.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 140,
+      "fixed_endpoint": false,
+      "accuracy": 88.19444444444444,
+      "correct": 254,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch140.json"
+    },
+    {
+      "arm": "full_j",
+      "method": "Full J",
+      "L": 4,
+      "T": 4,
+      "epoch": 160,
+      "fixed_endpoint": true,
+      "accuracy": 88.19444444444444,
+      "correct": 254,
+      "total": 288,
+      "checkpoint_sha256": "1e2e25da2a26b1d22723029854e425ef4b9872139e57d5e7f7fd5c18953c2136",
+      "evidence": "results/dvs128_vgg11_full_j_20261211/full_j/density/test_epoch160.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 20,
+      "fixed_endpoint": false,
+      "accuracy": 84.02777777777777,
+      "correct": 242,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch20.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 40,
+      "fixed_endpoint": false,
+      "accuracy": 84.375,
+      "correct": 243,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch40.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 60,
+      "fixed_endpoint": false,
+      "accuracy": 86.80555555555556,
+      "correct": 250,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch60.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 80,
+      "fixed_endpoint": false,
+      "accuracy": 88.54166666666667,
+      "correct": 255,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch80.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 100,
+      "fixed_endpoint": false,
+      "accuracy": 87.5,
+      "correct": 252,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch100.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 120,
+      "fixed_endpoint": false,
+      "accuracy": 88.88888888888889,
+      "correct": 256,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch120.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 140,
+      "fixed_endpoint": false,
+      "accuracy": 89.23611111111111,
+      "correct": 257,
+      "total": 288,
+      "checkpoint_sha256": null,
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch140.json"
+    },
+    {
+      "arm": "triangular",
+      "method": "Triangular BPTT",
+      "L": 4,
+      "T": 4,
+      "epoch": 160,
+      "fixed_endpoint": true,
+      "accuracy": 88.88888888888889,
+      "correct": 256,
+      "total": 288,
+      "checkpoint_sha256": "b5cb445e08338cb59668e3c632d73d8c5067ef7f64c706a26078207fef01cee9",
+      "evidence": "results/dvs128_vgg11_full_j_20261211/triangular/triangular/test_epoch160.json"
+    },
+    {
+      "arm": "direct_ecl",
+      "method": "Direct signed ECL",
+      "L": 4,
+      "T": 4,
+      "epoch": 0,
+      "fixed_endpoint": true,
+      "accuracy": 83.33333333333333,
+      "correct": 240,
+      "total": 288,
+      "checkpoint_sha256": "ef2ec1c8e2a2298e7a2ec0c17e70223b1ede850f86235cdd0b45cb5cb2ccf80e",
+      "evidence": "results/dvs128_vgg11_full_j_20261211/source/direct_ecl.json"
+    }
+  ]
+}
