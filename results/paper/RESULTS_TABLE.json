@@ -1336,6 +1336,35 @@
       "implementation_code": "src/conversion/triangular_density_horizon.py",
       "implementation_sha256": "9e6c8220856aab22513a2fc3f0d5e14aa4b315b9998db9d1f0b2a4d345e9ef97",
       "implementation_evidence": "results/cifar100_r18_l4_20261201/snapshot/src/conversion/triangular_density_horizon.py"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 4,
+      "metric": "top1_percent",
+      "evaluation_split": "official_validation",
+      "evaluation_count": 50000,
+      "seed": 2026100321,
+      "status": "complete",
+      "source_ANN": 75.364,
+      "QCFS_direct": null,
+      "ECL_direct": 57.442,
+      "triangular": null,
+      "new_gradient": 72.472,
+      "delta_vs_triangular": null,
+      "delta_vs_direct_ECL": 15.03,
+      "epochs": 4,
+      "endpoint": "fixed_final_epoch",
+      "source_sha256": "5a281c833515001a8b3c52c012ff5227f2ac65745fc0a0ebb2dc5452d8fdc0c0",
+      "evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/test_epoch4.json",
+      "notes": "Four full CE+KD epochs (5,124,668 image presentations). See the L=8 follow-up for the epoch history and the separate T=8 continuation.",
+      "actual_new_gradient_method": "density",
+      "implementation_variant": "triangular_density_horizon_origin_recurrence",
+      "forward_definition": "standard signed binary ECL; positive >theta; negative <=-0.001 only when cumulative_count>0; q0=0.5; one signed event per tick",
+      "implementation_code": "src/conversion/triangular_density_horizon.py",
+      "implementation_sha256": "fe658c5d576e340954bb12448f67460e22e9cf2dfdd6ea30b150dff0c4e1624e",
+      "implementation_evidence": "results/imagenet1k_l8_t8_first_20261207/snapshot/src/conversion/triangular_density_horizon.py"
     }
   ]
 }

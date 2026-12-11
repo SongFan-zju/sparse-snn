@@ -1,0 +1,321 @@
+{
+  "dataset": "ImageNet-1K",
+  "architecture": "resnet34",
+  "L": 8,
+  "validation_crop": 224,
+  "official_validation_images": 50000,
+  "training_images_per_epoch": 1281167,
+  "seed": 2026100321,
+  "manifest_sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899",
+  "one_inference_pass_per_image": true,
+  "QCFS_ANN": {
+    "count": 50000,
+    "correct": 37682,
+    "top1": 75.364,
+    "top5": 92.41,
+    "ce": 1.05472180727005,
+    "checkpoint_sha256": "5a281c833515001a8b3c52c012ff5227f2ac65745fc0a0ebb2dc5452d8fdc0c0",
+    "evaluated_epoch": 1
+  },
+  "direct_signed_ECL": {
+    "4": {
+      "count": 50000,
+      "correct": 28721,
+      "top1": 57.442,
+      "top5": 81.616,
+      "ce": 2.0259810944366454
+    },
+    "8": {
+      "count": 50000,
+      "correct": 36096,
+      "top1": 72.192,
+      "top5": 90.886,
+      "ce": 1.2123430504798889
+    }
+  },
+  "T8_starting_checkpoint": {
+    "count": 50000,
+    "correct": 37885,
+    "top1": 75.77,
+    "top5": 92.652,
+    "ce": 1.0299417022705077,
+    "checkpoint_sha256": "5b7bf21ad9560fcd667ffb845b4bfa46d4291a5c2efa871510915fcb988497e5",
+    "evaluated_epoch": 10,
+    "inference_passes_per_image": 1,
+    "source_sha256": "5a281c833515001a8b3c52c012ff5227f2ac65745fc0a0ebb2dc5452d8fdc0c0",
+    "L": 8,
+    "T": 8,
+    "manifest_sha256": "d6fbaa88367e196034c55cddf18804a5fda51ba458f9c1129477ba0806c8f899"
+  },
+  "source_evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_qcfs_ann_priority_ce_weighted_r101/test_epoch1.json",
+  "direct_evidence": {
+    "4": "results/imagenet1k_l8_t8_first_20261207/direct_diagnostics/resnet34_L8_qcfs_ann_priority_ce_weighted_r101_epoch1_T4/test.json",
+    "8": "results/imagenet1k_l8_t8_first_20261207/direct_diagnostics/resnet34_L8_qcfs_ann_priority_ce_weighted_r101_epoch1_T8/test.json"
+  },
+  "T8_starting_evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_l8_t8_class_prior/test_epoch10.json",
+  "implementation": {
+    "full_j": "results/imagenet1k_l8_t8_first_20261207/snapshot/src/conversion/triangular_density_horizon.py",
+    "full_j_sha256": "fe658c5d576e340954bb12448f67460e22e9cf2dfdd6ea30b150dff0c4e1624e",
+    "residual_timing": "results/imagenet1k_r34_t8_residual_timing_20261211/snapshot/src/conversion/residual_timing_supervision.py",
+    "residual_timing_sha256": "011da43447660a32419a959ad90508898e0eb34f87c4c7e59a0ec2c8b3604446"
+  },
+  "methods": {
+    "from_qcfs": "Full J from QCFS with CE and KD",
+    "control": "Full J control with CE and KD",
+    "prefix": "Full J with prefix spike-count supervision",
+    "prefix_transport": "Full J with prefix supervision and zero-sum current redistribution"
+  },
+  "run_evidence": {
+    "from_qcfs": {
+      "config": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/config.json",
+      "summary": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/summary.json",
+      "epoch_history": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/epochs.jsonl",
+      "initial_snn": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/initial_snn.json"
+    },
+    "control": {
+      "config": "results/imagenet1k_r34_t8_residual_timing_20261211/control/config.json",
+      "summary": "results/imagenet1k_r34_t8_residual_timing_20261211/control/summary.json",
+      "epoch_history": "results/imagenet1k_r34_t8_residual_timing_20261211/control/epochs.jsonl",
+      "initial_snn": "results/imagenet1k_r34_t8_residual_timing_20261211/control/initial_snn.json"
+    },
+    "prefix": {
+      "config": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/config.json",
+      "summary": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/summary.json",
+      "epoch_history": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/epochs.jsonl",
+      "initial_snn": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/initial_snn.json"
+    },
+    "prefix_transport": {
+      "config": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/config.json",
+      "summary": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/summary.json",
+      "epoch_history": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/epochs.jsonl",
+      "initial_snn": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/initial_snn.json"
+    }
+  },
+  "T8_same_epoch": [
+    {
+      "epoch": 1,
+      "scores": {
+        "control": 75.384,
+        "prefix": 75.338,
+        "prefix_transport": 75.296
+      },
+      "delta_vs_control_pp": {
+        "prefix": -0.046,
+        "prefix_transport": -0.088
+      },
+      "delta_vs_initial_pp": {
+        "control": -0.386,
+        "prefix": -0.432,
+        "prefix_transport": -0.474
+      }
+    },
+    {
+      "epoch": 2,
+      "scores": {
+        "control": 75.572,
+        "prefix": 75.48,
+        "prefix_transport": 75.348
+      },
+      "delta_vs_control_pp": {
+        "prefix": -0.092,
+        "prefix_transport": -0.224
+      },
+      "delta_vs_initial_pp": {
+        "control": -0.198,
+        "prefix": -0.29,
+        "prefix_transport": -0.422
+      }
+    }
+  ],
+  "rows": [
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 4,
+      "arm": "from_qcfs",
+      "method": "Full J from QCFS with CE and KD",
+      "epoch": 1,
+      "fixed_endpoint": false,
+      "training_image_visits": 1281167,
+      "optimizer_updates": 2225,
+      "validation_images": 50000,
+      "correct": 35704,
+      "top1": 71.408,
+      "top5": 90.36,
+      "starting_snn_top1": 57.442,
+      "delta_vs_start_pp": 13.966,
+      "delta_vs_control_pp": null,
+      "checkpoint_sha256": "8e552e01abf4b9129ad4d2072789c951c330dc99e368124fb3a5d1196490064c",
+      "evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/test_epoch1.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 4,
+      "arm": "from_qcfs",
+      "method": "Full J from QCFS with CE and KD",
+      "epoch": 2,
+      "fixed_endpoint": false,
+      "training_image_visits": 2562334,
+      "optimizer_updates": 4450,
+      "validation_images": 50000,
+      "correct": 35775,
+      "top1": 71.55,
+      "top5": 90.38,
+      "starting_snn_top1": 57.442,
+      "delta_vs_start_pp": 14.108,
+      "delta_vs_control_pp": null,
+      "checkpoint_sha256": "972c6121560637f3d241c63ac1f4b15fc8904f905516ecd10449d871e7f3da02",
+      "evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/test_epoch2.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 4,
+      "arm": "from_qcfs",
+      "method": "Full J from QCFS with CE and KD",
+      "epoch": 4,
+      "fixed_endpoint": true,
+      "training_image_visits": 5124668,
+      "optimizer_updates": 8900,
+      "validation_images": 50000,
+      "correct": 36236,
+      "top1": 72.472,
+      "top5": 91.068,
+      "starting_snn_top1": 57.442,
+      "delta_vs_start_pp": 15.03,
+      "delta_vs_control_pp": null,
+      "checkpoint_sha256": "dd6b40bfa6d732224b0b98f71f0e7a9495f3b2db9c1bf55d9504fabfacd51a13",
+      "evidence": "results/imagenet1k_l8_t8_first_20261207/resnet34_L8_T4_full_j_same_source_20261211/test_epoch4.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "control",
+      "method": "Full J control with CE and KD",
+      "epoch": 1,
+      "fixed_endpoint": false,
+      "training_image_visits": 1281167,
+      "optimizer_updates": 10010,
+      "validation_images": 50000,
+      "correct": 37692,
+      "top1": 75.384,
+      "top5": 92.552,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.386,
+      "delta_vs_control_pp": 0.0,
+      "checkpoint_sha256": "cadf33c07728d6a5cd0a9401aaf92637dfd79e41cb8388490cae6e2ff5d05b16",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/control/test_epoch1.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "control",
+      "method": "Full J control with CE and KD",
+      "epoch": 2,
+      "fixed_endpoint": true,
+      "training_image_visits": 2562334,
+      "optimizer_updates": 20020,
+      "validation_images": 50000,
+      "correct": 37786,
+      "top1": 75.572,
+      "top5": 92.556,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.198,
+      "delta_vs_control_pp": 0.0,
+      "checkpoint_sha256": "df19d8d98c26d1c8e01c659f5fb5c2c33c329cee8271ac214f2d3482718120be",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/control/test_epoch2.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "prefix",
+      "method": "Full J with prefix spike-count supervision",
+      "epoch": 1,
+      "fixed_endpoint": false,
+      "training_image_visits": 1281167,
+      "optimizer_updates": 10010,
+      "validation_images": 50000,
+      "correct": 37669,
+      "top1": 75.338,
+      "top5": 92.504,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.432,
+      "delta_vs_control_pp": -0.046,
+      "checkpoint_sha256": "8f8e2634736bd87c439044742122efd80c36e3b826d2d6d9853b7994d0c37b17",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/test_epoch1.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "prefix",
+      "method": "Full J with prefix spike-count supervision",
+      "epoch": 2,
+      "fixed_endpoint": true,
+      "training_image_visits": 2562334,
+      "optimizer_updates": 20020,
+      "validation_images": 50000,
+      "correct": 37740,
+      "top1": 75.48,
+      "top5": 92.51,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.29,
+      "delta_vs_control_pp": -0.092,
+      "checkpoint_sha256": "d9ee3c416e9ef2ca25ea6f7b32066958208d990554970128e3de2a7187c5cad7",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix/test_epoch2.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "prefix_transport",
+      "method": "Full J with prefix supervision and zero-sum current redistribution",
+      "epoch": 1,
+      "fixed_endpoint": false,
+      "training_image_visits": 1281167,
+      "optimizer_updates": 10010,
+      "validation_images": 50000,
+      "correct": 37648,
+      "top1": 75.296,
+      "top5": 92.47,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.474,
+      "delta_vs_control_pp": -0.088,
+      "checkpoint_sha256": "e8a019bde03d01bf1edc77a94c8b238ef9457b348c5e9531eee7d792a742744f",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/test_epoch1.json"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 8,
+      "arm": "prefix_transport",
+      "method": "Full J with prefix supervision and zero-sum current redistribution",
+      "epoch": 2,
+      "fixed_endpoint": true,
+      "training_image_visits": 2562334,
+      "optimizer_updates": 20020,
+      "validation_images": 50000,
+      "correct": 37674,
+      "top1": 75.348,
+      "top5": 92.568,
+      "starting_snn_top1": 75.77,
+      "delta_vs_start_pp": -0.422,
+      "delta_vs_control_pp": -0.224,
+      "checkpoint_sha256": "f70dd5c04ef7d2bc439029d9a9980e03cae77bc93e20c71e36252635ead824ff",
+      "evidence": "results/imagenet1k_r34_t8_residual_timing_20261211/prefix_transport/test_epoch2.json"
+    }
+  ]
+}

@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "FILE_MANIFEST.json",
-      "sha256": "5bc4c61390faf70545ea0361135308781a7c2b586923d2c66ee6de876f5d4084",
-      "bytes": 1659228
+      "sha256": "89a5f536310d0952a4eb436169bb5b6231471239d0b2becab87142f7d10a6e67",
+      "bytes": 1683392
     },
     {
       "path": "HASH_EVIDENCE.json",
-      "sha256": "b88df2c10722bc31c9fec2e7bc05cc074f7f90b4ff48c4095d91df2248bbaefa",
-      "bytes": 658961
+      "sha256": "b68d095d70acdca3ee42b568680a7421a4ef1c76789c718eeadd2d0b07e7435e",
+      "bytes": 669353
     },
     {
       "path": "IMPLEMENTATION_VARIANTS.json",
-      "sha256": "4fa32ebf0f9e1bab11b878b22e4f65c58c6ea07ca11afd588d41e124fad31519",
-      "bytes": 32426
+      "sha256": "a5298e6757c0cc9b20818b1d793953d91edc2cc8d7bd5562c837270f32934b2b",
+      "bytes": 33123
     },
     {
       "path": "PENDING.json",
@@ -23,28 +23,28 @@
     },
     {
       "path": "README.md",
-      "sha256": "5965a9c219bb8994980bdb4f950ae69d392e3bd9685f86deb9425fb5471d201a",
-      "bytes": 29047
+      "sha256": "8276ca2d421d7fd78421dc453922488260fffe8178bc4a5e87d6d11662326afe",
+      "bytes": 30421
     },
     {
       "path": "RESULTS_TABLE.csv",
-      "sha256": "d048a65d77e23249cab98b4fcd2f80766d85f5c6221a0ad6b5041da55c419d46",
-      "bytes": 36103
+      "sha256": "1b9b0c1f11eb2bcd15bc9b71840d523b017a8722dd4d3fab383a4a1936f6ae60",
+      "bytes": 36924
     },
     {
       "path": "RESULTS_TABLE.json",
-      "sha256": "bd19da18f1636233aaa3afff068937c23424e22946c864e819afe1bb918e2d4b",
-      "bytes": 67144
+      "sha256": "9b96866dd4c77661d3c4876eed379749c765cd0653621655c5f8905ae56411c4",
+      "bytes": 68642
     },
     {
       "path": "SCOPE_AND_GAPS.json",
-      "sha256": "4e57d3e767c35a18964cf55e7bf7b6026fa565cd5c8fccf045ce530ae0df005f",
-      "bytes": 1724
+      "sha256": "788609d2df226ddc4cee72a7aef7d697e66ae0400d2998205523cb43ab392add",
+      "bytes": 1803
     },
     {
       "path": "VALIDATION.json",
-      "sha256": "36a1f58d6388c9a1f073e06f702074951ebdd09d86c1e1ced7ced5361f4fc546",
-      "bytes": 5527
+      "sha256": "2664808c3f86da48b856fed8b4dddafcb7120ced3fd1c1eff4f5f87b04dc9938",
+      "bytes": 5840
     },
     {
       "path": "ablations/atan/results.csv",
@@ -175,6 +175,11 @@
       "path": "evidence_packed/imagenet_r34_l4_followup_20261205.jsonl",
       "sha256": "92ed4f10c7ea7293e8b4e98218f1dc95280d76492cbe89c98cadeb9d1f2a74be",
       "bytes": 38200
+    },
+    {
+      "path": "evidence_packed/imagenet_r34_l8_followup_20261211.jsonl",
+      "sha256": "d04af88fa50ade8ac84ba77738ee7c2b95ceb54cbafea39cc2b231b5f02a1556",
+      "bytes": 77579
     },
     {
       "path": "evidence_packed/imagenet_vgg16_l4t2_j_20261205.jsonl",
@@ -448,13 +453,13 @@
     },
     {
       "path": "supplements/imagenet_full_j_r34_vgg16/comparison.json",
-      "sha256": "cd13e12e36a9148adeb2b50165d11883949b200fc09ca5c5843f254fdff56090",
-      "bytes": 28533
+      "sha256": "1993e1efd0a22ad5f15a80a313193cfb540ed44ec8e1d7140e72a8f30b3a6cca",
+      "bytes": 30069
     },
     {
       "path": "supplements/imagenet_full_j_r34_vgg16/results.csv",
-      "sha256": "97e6b7f91d936a9b1a96d703cc00f1e20889a9e9ea133c44755cefb665bdb6ec",
-      "bytes": 14269
+      "sha256": "cce8f03d8505a3755e03dab0a8e59e15593721ea4c50e9cf94737365f47047eb",
+      "bytes": 15126
     },
     {
       "path": "supplements/imagenet_r34_l4_followup/comparison.json",
@@ -465,6 +470,16 @@
       "path": "supplements/imagenet_r34_l4_followup/results.csv",
       "sha256": "86437b942ecb5ae3414c49622f9e094e60b07235c673786a3fcde2f6d389c3db",
       "bytes": 4099
+    },
+    {
+      "path": "supplements/imagenet_r34_l8_followup/comparison.json",
+      "sha256": "0dade2cdd31531ad45470c2e5281cd23c02db771caac7052f51b9204caca1db9",
+      "bytes": 11733
+    },
+    {
+      "path": "supplements/imagenet_r34_l8_followup/results.csv",
+      "sha256": "ebb04700e645cd870e720a280190229c264351e847bcdbd47fa8907869275eaf",
+      "bytes": 2844
     },
     {
       "path": "supplements/imagenet_vgg16_l4t2_j/comparison.json",

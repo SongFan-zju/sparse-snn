@@ -49,7 +49,7 @@ The ResNet34 triangular runs declined during fine-tuning. Relative to direct ECL
 
 ## ImageNet-1K Full J summary for ResNet-34 and VGG-16
 
-Top-1 accuracy (%) at 224×224 on all 50,000 official validation images. The table uses one membrane state per activation and one inference pass per image. Direct ECL and Full J share the QCFS source within each row. A dash marks an unrecorded same-source direct result. Historical L=8, T=4 rows used earlier QCFS sources.
+Top-1 accuracy (%) at 224×224 on all 50,000 official validation images. The table uses one membrane state per activation and one inference pass per image. Direct ECL and Full J share the QCFS source within each row. A dash marks an unrecorded same-source direct result. The CSV also retains historical L=8, T=4 runs from earlier QCFS sources.
 
 | Backbone | L | T | QCFS ANN | Direct ECL | Full J | Δ vs. direct (pp) | Endpoint |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -57,7 +57,7 @@ Top-1 accuracy (%) at 224×224 on all 50,000 official validation images. The tab
 | ResNet-34 | 4 | 2 | 72.102 | 10.874 | 60.384 | +49.510 | Epoch 12, warm-started from T=4 |
 | ResNet-34 | 4 | 4 | 72.102 | 62.136 | 72.550 | +10.414 | Epoch 4 of EMA continuation |
 | ResNet-34 | 8 | 2 | 74.598 | 6.834 | 61.802 | +54.968 | Epoch 12 before stop |
-| ResNet-34 | 8 | 4 | 74.598 | 59.986 | 72.460 | +12.474 | Epoch 20 before stop |
+| ResNet-34 | 8 | 4 | 75.364 | 57.442 | 72.472 | +15.030 | Fixed epoch 4, CE+KD |
 | ResNet-34 | 8 | 8 | 75.364 | 72.192 | 75.770 | +3.578 | Weight average and classifier-bias calibration |
 | VGG-16 | 2 | 2 | 71.628 | 69.566 | 71.404 | +1.838 | Fixed epoch 10 |
 | VGG-16 | 4 | 2 | 73.448 | 59.810 | 71.180 | +11.370 | Best evaluated epoch 10 |
@@ -69,6 +69,20 @@ Top-1 accuracy (%) at 224×224 on all 50,000 official validation images. The tab
 At L=8 and T=8, the original CE+KD runs reached 75.520% for ResNet-34 after four epochs and 73.292% for VGG-16 after one epoch. The ResNet-34 weight average scored 75.720% before class-frequency bias calibration. The VGG-16 74.188% result used top-1 margin and KD with frozen convolutional features. The CSV also records grouped ResNet-34 results and the 288-pixel evaluation.
 
 [Results CSV](supplements/imagenet_full_j_r34_vgg16/results.csv) · [Checkpoint and evaluation provenance](supplements/imagenet_full_j_r34_vgg16/comparison.json) · [Packed validation records](evidence_packed/imagenet_full_j_r34_vgg16_20261211.jsonl)
+
+## ImageNet-1K ResNet-34 follow-up at L=8
+
+At T=4, Full J with CE+KD reached **72.472%** after four full epochs. The same QCFS source scored 75.364% as an ANN and 57.442% under direct signed ECL. Official validation scored 71.408% at epoch 1, 71.550% at epoch 2 and 72.472% at epoch 4.
+
+The three T=8 arms started from the same **75.770%** SNN checkpoint and each processed 2,562,334 training image presentations over two epochs. Training image order hashes and optimizer update counts match across the arms. The original Full J control led at both official evaluations. Both training-only variants applied their losses after the last residual additions of stages 3 and 4. All scores use one 224×224 inference on each of the 50,000 official validation images.
+
+| T=8 continuation | Epoch 1 Top-1 (%) | Epoch 2 Top-1 (%) | Final Δ vs. control (pp) |
+|---|---:|---:|---:|
+| Full J control | 75.384 | **75.572** | 0.000 |
+| Prefix spike-count supervision | 75.338 | 75.480 | −0.092 |
+| Prefix supervision and zero-sum current redistribution | 75.296 | 75.348 | −0.224 |
+
+[All nine official evaluations](supplements/imagenet_r34_l8_followup/results.csv) · [Protocols and comparison data](supplements/imagenet_r34_l8_followup/comparison.json) · [Packed evidence and complete epoch histories](evidence_packed/imagenet_r34_l8_followup_20261211.jsonl)
 
 ## ImageNet-1K ResNet-34 follow-up at L=4
 

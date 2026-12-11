@@ -552,6 +552,18 @@
       "implementation_code": "src/conversion/triangular_density_horizon.py",
       "implementation_sha256": "9e6c8220856aab22513a2fc3f0d5e14aa4b315b9998db9d1f0b2a4d345e9ef97",
       "implementation_evidence": "results/cifar100_r18_l4_20261201/snapshot/src/conversion/triangular_density_horizon.py"
+    },
+    {
+      "dataset": "ImageNet-1K",
+      "architecture": "resnet34",
+      "L": 8,
+      "T": 4,
+      "actual_new_gradient_method": "density",
+      "implementation_variant": "triangular_density_horizon_origin_recurrence",
+      "forward_definition": "standard signed binary ECL; positive >theta; negative <=-0.001 only when cumulative_count>0; q0=0.5; one signed event per tick",
+      "implementation_code": "src/conversion/triangular_density_horizon.py",
+      "implementation_sha256": "fe658c5d576e340954bb12448f67460e22e9cf2dfdd6ea30b150dff0c4e1624e",
+      "implementation_evidence": "results/imagenet1k_l8_t8_first_20261207/snapshot/src/conversion/triangular_density_horizon.py"
     }
   ]
 }
