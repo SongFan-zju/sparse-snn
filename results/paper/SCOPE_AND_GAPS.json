@@ -32,5 +32,13 @@
     "T": 4,
     "test_count": 288,
     "comparison": "supplements/dvs128_gesture_vgg11/comparison.json"
+  },
+  "CIFAR100_GN_and_ECL_scratch": {
+    "overview": "supplements/cifar100_gn_ecl/README.md",
+    "gn": "supplements/cifar100_gn_ecl/gn_160.csv",
+    "gn_timeseries": "supplements/cifar100_gn_ecl/gn_epochs.csv",
+    "ecl_scratch": "supplements/cifar100_gn_ecl/ecl_scratch.csv",
+    "curvature": "supplements/cifar100_gn_ecl/curvature.csv",
+    "official_evaluations": "supplements/cifar100_gn_ecl/evaluations.csv"
   }
 }

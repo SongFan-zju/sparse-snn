@@ -14,6 +14,12 @@ To retrieve a file, find its entry in `FILE_MANIFEST.json`, read the JSONL conta
 
 `VALIDATION.json` records the CPU packing checks. `BUNDLE_FILES.json` records hashes of all public files except itself. This handoff contains result evidence and does not require the original workstation directory to read.
 
+## CIFAR-100 Group Neuron and signed ECL from random initialization
+
+[Experiment summary](supplements/cifar100_gn_ecl/README.md) · [GN at epoch 160](supplements/cifar100_gn_ecl/gn_160.csv) · [ResNet-20 continuation](supplements/cifar100_gn_ecl/gn_r20_l2_t4.csv) · [ECL training curve](supplements/cifar100_gn_ecl/ecl_scratch.csv) · [Curvature comparisons](supplements/cifar100_gn_ecl/curvature.csv)
+
+The randomly initialized four-step signed ECL ResNet-18 reached 78.58% at epoch 200 and peaked at 78.66% at epoch 190. In the separate GN fine-tuning study, ResNet-20 at L=2, T=4 reached 66.30% with Full J at epoch 240. DSpike and AdaLi tied at 66.56%. These supplemental experiments have their own initialization and forward rules.
+
 ## CIFAR-100 ResNet18 at L=4
 
 All four arms fine-tuned for 160 epochs with CE+KD on the same 50,000 training images and evaluated on the official 10,000-image test set. The shared QCFS ANN reached 78.92%. At T=4, the primary result uses epoch 140, selected after training as full J's highest observed official test accuracy. Its triangular comparison uses the same epoch. The fixed-budget comparison at epoch 160 is included for both arms.

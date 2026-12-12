@@ -14810,6 +14810,1801 @@
       "evidence": "results/dvs_full_j_targets_20261207/gesture_r18_teacher/config.json",
       "field": "/sha256/source",
       "sha256": "0936d7d279302cebd813ee2728ccd0daa9f7a8d11994d5b447ab51f0840d0ef3"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/ecl_scratch/config.json",
+      "field": "/inputs/restart_parent/sha256",
+      "sha256": "596cd29a04d53690c51af1889f98da323274b162b27dc94d2cd5c1a3958a4156"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/ecl_scratch/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/ecl_scratch/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/ecl_scratch/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "1e687d198beefd7c3db3b8f6600fde33377805f5b20fbdde45fd488b109152be"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/ecl_scratch/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3b298ce0dea6eaeb3583369f79476ebb5fa156fa572fa7341faab39b0d83ab9a"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "bc3c2a81d75bc331bbb175121c8a137e670c11b4dbf88460f9aaec8e7f62bcd1"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/restart_parent/sha256",
+      "sha256": "923026af0c23f12931dda3f9b4120a3eac4bec4552230079473414275e7b8b12"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/test_epoch230.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2f4261792be7fcbc7a0623b75376dc8a3cc193358f9109679cd581700b7c46b8"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_adali/test_epoch240.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d48b2aa5a84396f82798b7fec050f864fc8d36c5bd19a1cfaf01a218969d10e2"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "61a180eba26109fa674ab07144e7a1720d6a13149282f70e8877724dbc272046"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/restart_parent/sha256",
+      "sha256": "32167da47ae49aa34e8d6173b93b6f3215a5e72ba8634019520959361e62dbfa"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/test_epoch220.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f5e3b766c80b13cf65d0fa717f76b3ed9759da2aa204899a08c178095bf9d4e7"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_dspike/test_epoch240.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "a030af50687b38ecf9eadfe7f357277aa629193bc2bf6a76c72cb78895af31cb"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "2fc1f5b69df873985e77cec98d1ec12b189dd278ac32ada4195bb74c5f8184de"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/restart_parent/sha256",
+      "sha256": "f03d3f9974883e60fb152cd9f5c1f1aac4084ab53686d6f13ccd638b3203fcd2"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/test_epoch210.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e8625f347bbc970da6d3fd101be3ac27313b5ab44ca814fac8ee1ba0283bab5e"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_full_j/test_epoch240.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0f23446b8c4b33ecd400b77452e81ecb403547586e59ed1ee32d1899e122d1ae"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "794f3cfcd7ae40bb967943d4d3fb2dd0aa1586ce781fbaf3de1acb536ec6c889"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/restart_parent/sha256",
+      "sha256": "04371e413ac08aececa8cbc1de5ace9499ed33139a9ea4259b5a020ee00a2c60"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_ecl_gn_continue_20261212/resnet20_l2_t4_gn_sigmoid/test_epoch240.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "04749d0f33a8b75245ff08eea24536a174ffa9674b366ebd2e37859558e4e0f0"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "51795b2dbf1d1c4eb77adb5aacd35ac3b70c9df4a5790449235c63632436bada"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "429c8ee26fd2c9980b79c95eed7f5c3b6bb758334549ee63f6f2d54e6fdfb0b8"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "35ddcf8f1e88bf2ae603b1c477884258ec95f4c163af09d9b70262424ff9b36c"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l2_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "9d8a19e95def144c8d31c426ed3907912945354d41f60a7468e4827ae37ce97e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d140aed74b2cc5c57ea3c8444a9ad070ff438df06c078ce0ec7271897961a3c5"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet18_l4_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "198ee3917bbc8721717c804edaff2cf80ef79873baae59c8b6779c7b8c045d28"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "6a761fc40fc2edc2503f04e8089287bbd879ce3b2ec5eb016a0697434732bcf3"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "241bc3225d2c3c9fabd5ea6d59b6c66c7b16c8e8c97e9a31d6ad3228b5f9c570"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "bc3c2a81d75bc331bbb175121c8a137e670c11b4dbf88460f9aaec8e7f62bcd1"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l2_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "61a180eba26109fa674ab07144e7a1720d6a13149282f70e8877724dbc272046"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "cbd020481d1de4c15e3247833c8be892b45b08224df8e25003c7a899448ce8a7"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/resnet20_l4_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7e11fc3391acde97eeb869c609da32b8835bdd3bcfaaca02538bcc43076d2ba7"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "bc3c2a81d75bc331bbb175121c8a137e670c11b4dbf88460f9aaec8e7f62bcd1"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "94b1164693a02edd9beac1dae398528c70c5c11015a5f84f2f29a864293d75ce"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_adali/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "923026af0c23f12931dda3f9b4120a3eac4bec4552230079473414275e7b8b12"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "61a180eba26109fa674ab07144e7a1720d6a13149282f70e8877724dbc272046"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/test_epoch180.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "da36ea6151f3c41e6c52eb216279a22b458baeb9c2117a60b10a8814fec909bf"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_dspike/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "32167da47ae49aa34e8d6173b93b6f3215a5e72ba8634019520959361e62dbfa"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "2fc1f5b69df873985e77cec98d1ec12b189dd278ac32ada4195bb74c5f8184de"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "cf7415fce87b8226f44c9f87362ad563b36d601fc6415f9c402052a68b91b343"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_full_j/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "f03d3f9974883e60fb152cd9f5c1f1aac4084ab53686d6f13ccd638b3203fcd2"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "794f3cfcd7ae40bb967943d4d3fb2dd0aa1586ce781fbaf3de1acb536ec6c889"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/tail40/resnet20_l2_t4_gn_sigmoid/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "04371e413ac08aececa8cbc1de5ace9499ed33139a9ea4259b5a020ee00a2c60"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "090774169deb96154d1cdab47844c82ccafe2deb32ecc804220c1f3d59302f10"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d4a5d1e4ee242aa804e78796d658c2c01cd22f678017fb222dc02dc38d1f3080"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "424c06ac982eb8aa5f65b6ebc3debb958f0be31aff51de9cf8ab9212998e8ae6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l2_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "03d5bc57d62751c5615a94a217b7b3ea1ae5d14215b4b591a76661c2687f469a"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "286936123fb99626e561a0f980e36050f066dea1de704f2e240dcad7dc0cfc9f"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_gn_dspike_adali_grid_20261212/vgg16_l4_t2_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "1d5a8fc402b6d83e7d36b996571d731906909dd5e61b5727ccaf159aa458e1e1"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7c3571298bc2c4d2edcebf1faf1bd8248b830badce6bc15e54c6bd2c4f5bce41"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "963d6817a2921ec22b93a63ceb67a6efc5668507a5aedcb087f95cee650ae1e3"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "85d6e4eebcc80e561bec565885feef06cc2fb318011b8df4f48a9240934370f3"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "4f2a8237ae3c84ef20de490955cbccfc109763718066f09e6bd87a101ac1fe36"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_sigmoid/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ef54775abd0f90cf0c6c4758cdce8e5c5247d7ce9bbaa1757b19e63dcd52d2f0"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l2_t4_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "8cbfad74e928e315232e31d63a5051cf77f2c9e1108748a49ec0efe1948661cd"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "629c6b16e387ca8e0b93895469c280a2ed8c063b85144c282ca1ed641b5d014c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_sigmoid/test_epoch10.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "3d84840c9a9072acdb531137eb260129fb6e8d723aa231f00f6bebfff5e733c0"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet18_l4_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d478f3a5f9dc9a4495598eb669b1bfa82fa92b96af8a7e5ed13a316bf2556f83"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "a823520c96a633b3a46186c68116a2783f20c3ec1998c5cf740bd4e575bb326e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_sigmoid/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7fc2e7295fbcd41ca6ec785e96c0848476896a5f17c56249cdf380859d8394d1"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "eac9f67c46acc887682c05e14e976021628f16ae8a9868a41e16ef1dd04af543"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2fc1f5b69df873985e77cec98d1ec12b189dd278ac32ada4195bb74c5f8184de"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "dd5d12a3993c68c58850705db9154351291c659a079f713b13e78a9f0b26a799"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l2_t4_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "794f3cfcd7ae40bb967943d4d3fb2dd0aa1586ce781fbaf3de1acb536ec6c889"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_full_j/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "ce78b0d1a777822204ec80d16e37c8bf96aa14de78e0536827d207e67e31c501"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2a5b823c472b8cc9b68b7846fe9ab8739d5feac98846feb4f78a92d6bc148cb5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_sigmoid/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "23f2b2943fd8ceb863244de5747e4d22261977956b46c933225b082f5a58ccbd"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c60c59ad2f258c63da3d6031de1139cf0112816a08ae10f7d53fd0772f889390"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_full_j/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e834cb55b197944e0389aa81535ca2e5ea8891724f23cc4f27db21fcc0c7cc46"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "594b46cbaa90d2022ca2750415a6d115fec05e780ee21991f4db1b5e57f8dcfc"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_sigmoid/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "0d898c2d80c4ac6cb7382a69c5a9020125df306d3c4fa5dce4953aebeffe0da5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/resnet20_l4_t4_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "1c1a38a22a144cb6898367f6497c7e2b62e6da4a254fc7046ec5eb7a553e0ab0"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "adccbb6646b2e7572e117f4a2de513c606b0e06f9ff5c2c5cfbb4db500a3dee2"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e8ea784f83567f9ef9b7ed032c8c5e862d3a1717dca00fd301619b35dcf690ba"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t2_gn_sigmoid/test_epoch80.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7867faeab23fdc1f92576759b3a3ca5b3180ee61bc68ab35fce2f60527cd770c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "4148683190745481fe4d342c48be15c8953e875f8b6bcfa484c40504ec9f6ea1"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "cee1de56b51cf92037480bdeb346dc593fb90f448e681d3d1471e97e691b3634"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l2_t4_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "fd4f3bc8392d2e63d504adcac21abba0ce3ed7e12bd808c984419382fc339b76"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "cde7d0d5946951918ec879f092fc24442d9b114af954f4883b6b2d0b85a6755c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "aeb5ed4040b0a3f56c469a1c98612383070512ea21e563327e26115b78248920"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t2_gn_sigmoid/test_epoch5.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5556bd108fac2c0fae787d718ed8949c2983a9cb57ed850d8f754977e3a2ae95"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d6fcf4eb4df75173d7f43e74a577042f52aaf3cb961f8f3c583835af1ea531af"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "8bc253250035bab1e2563e0f27e3181257e3d9f583d6b7063d56f207543ad81d"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_backbones_20261211/vgg16_l4_t4_gn_sigmoid/test_epoch40.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c21bc413ea2f681d01c2c8f2040cfe8bb9f19b843c75931f64e876939e3ae671"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "89950bc47a4d36531b3b60d8f5857bed5011971b25724ef08f9982da2e4d4e86"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_atan/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_atan/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_atan/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_atan/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7d8892e0414fa6ae4f56a96218dc41801fa876fd5ff3df37eead40bb5ada1385"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "30cb0b53974ce3bf35e881927665ac555871b9f75ea0120a7b483f07d8228cf0"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet18_l4_t4_gn_triangular/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "bc279b79b984a4c59282e40240d892a4614692e8b07d60150b93698131856439"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_adali/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "11463b08fe24a2eb4971ff5257fbe8b086c84ae548c469be4b616f4ceb3c8426"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "d896fabb9f772c8cbf9709fd41868f3448967dbded2fab889e99479c872ba4a5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_atan/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_atan/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_atan/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_atan/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "cdfb6929162bab6539f144ef614cf78c21f3c118bf75d0093b4e075deca9ce82"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_atan/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2141b391050decd69c02063d63c12e6a129bee1ab74be284a66314530efa294c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "10c118561252a47134f6018a2f94052cdcf14ea63dcb41eb6ec26bff0d6bbbbe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_triangular/test_epoch1.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "de1d11d0c3877188aeff3632b86ad235b9c2ea5134b70010c4312934db8a98d9"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/resnet20_l4_t4_gn_triangular/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "9d64363a2d97b6f15e059f26d1568aaaaa671082701c5478845a959401ba47cd"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_adali/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "4b595edeffb5ee7cf693719f3245cd02ac4617f9c870b4e9e6b6aac12da743cd"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_atan/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_atan/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_atan/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_atan/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "92b7376424ed1e6ba5d00e5b2ae3a341bbb3fc755162c9fb97b2c919a73df272"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_dspike/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "7a3339f4e1124f03c78c197cf5e8748bf61e9ba699d1999eb97da175bfbfa021"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_triangular/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_controls_20261211/vgg16_l4_t4_gn_triangular/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5b2d451fab3da71cdae0c70992e0b3e321aeddbe2bbf22e0198a3caa7f82ba2d"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "89950bc47a4d36531b3b60d8f5857bed5011971b25724ef08f9982da2e4d4e86"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/test_epoch180.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5da3c6025bfdf786f3576f659c7c2b469381f7863fc1b41aefe89996f64c9550"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_adali/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "b8c898d396066d832e0314c73d76cad134de58ac6a6dd85a5e3a3d16064e9b3a"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "30cb0b53974ce3bf35e881927665ac555871b9f75ea0120a7b483f07d8228cf0"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_dspike/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "512535e4a0af2a6136d148b62e56f320faf0018de0dddd139216be7ebc6d0a9d"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "5e83eefa538900a0dd8c922bd50cd8fe31ac1a996ec5364ee2fa2777e95247ef"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "6adb510ed3108b7f01e05dfc7a218851c8de8afc2ef692641a8369223ecdf428"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet18_l4_t4_gn_full_j/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "9cc6a1d2964a1d7415853194dca4909ba3a1fc14889d3f7627d17b4a1a257dda"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "d896fabb9f772c8cbf9709fd41868f3448967dbded2fab889e99479c872ba4a5"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/test_epoch180.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2de270e3b0d0ec2a2ea9bd2d857da078ef2f89d732eba098ee92501871db6dd6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_adali/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "85ab981f5d13d09a488b9b511a16be7bae3df84217c91a2d2d7b71d4c4a8365c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "10c118561252a47134f6018a2f94052cdcf14ea63dcb41eb6ec26bff0d6bbbbe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/test_epoch180.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c86d1cec6baa31b8a986cb5bba611e98952fa692015e96572668075bd7960bbf"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_dspike/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "bda7ebb0b1a01eeb8fb4dd55575615d876803139f31318f741d44d5ef9cea711"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "594b46cbaa90d2022ca2750415a6d115fec05e780ee21991f4db1b5e57f8dcfc"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "8432882a9c21f0ff48f5d8975c9dd566f336adf7987d52845f0989f07a5bbc40"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "6c289529717391309146c2ba0b28e425cbb1f8586c8c93c40499405d8ee72f1e"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "490af1fa7effa382029b65dd62c5ca1c486ab9860da5f4a98858ffa0cd3c297c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/resnet20_l4_t4_gn_full_j/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "06c7fc144a9fdd692998791fc5c17fc65e629010826e58451491b726f84e480d"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "4b595edeffb5ee7cf693719f3245cd02ac4617f9c870b4e9e6b6aac12da743cd"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_adali/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_adali/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "fa76b1f4e0e73941dacbe3abb50163b991ab3eae2bd66b6a8d5726c896aa1698"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "7a3339f4e1124f03c78c197cf5e8748bf61e9ba699d1999eb97da175bfbfa021"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/test_epoch170.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "11a29ff058aba85727aa1d9938d82974e71317c00f75ef1cc43e96726a220959"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_dspike/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "6f1c266fc792977c80a2be915ca86211d054b1b2a839c2c1047af705cab82e8c"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "d6fcf4eb4df75173d7f43e74a577042f52aaf3cb961f8f3c583835af1ea531af"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "a23cbde15a4086af163d8b726c77fd80a157af36706e704fed8d2ce8357bbb57"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/test_epoch190.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2ef7b21a118e8a9d57ffe2dca720b98960f71702dffabafbc8a1f8ba3ebc8adf"
+    },
+    {
+      "evidence": "results/cifar100_group_neuron_tail40_20261212/vgg16_l4_t4_gn_full_j/test_epoch200.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e3bcdf34149397d89d6febf13298709224d42072ea44af7af28928d414eb0961"
+    },
+    {
+      "evidence": "results/cifar100_r18_ecl_full_j_random_20261212/ecl_scratch/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_ecl_full_j_random_20261212/ecl_scratch/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_ecl_full_j_random_20261212/ecl_scratch/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "596cd29a04d53690c51af1889f98da323274b162b27dc94d2cd5c1a3958a4156"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_curvature_from_qcfs_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_curvature_from_qcfs_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_curvature_from_qcfs_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_curvature_from_qcfs_20261212/diagonal_curvature/test_epoch150.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c3378dd8abcf995c6ef9810c632cc202797c5c491a8f1e0c9a1a8bb0f9d0d882"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_curvature_from_qcfs_20261212/diagonal_curvature/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "c635f0b0d7e5bb9eb3b96b4435a9c17f57b4498dd543748ae547676c1cc87be2"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "5e83eefa538900a0dd8c922bd50cd8fe31ac1a996ec5364ee2fa2777e95247ef"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/curvature_trial_parent/sha256",
+      "sha256": "9cc6a1d2964a1d7415853194dca4909ba3a1fc14889d3f7627d17b4a1a257dda"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/test_epoch201.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "91499ea8d1f741f4599c28783342d2935348fba9042d75ac356823444de076df"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/diagonal_curvature/test_epoch220.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "b8ae2e38c55135f9c57c80e6b258e324601509ea00ec4947eb55e1e7ed759e77"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/config.json",
+      "field": "/inputs/continuation_parent/sha256",
+      "sha256": "5e83eefa538900a0dd8c922bd50cd8fe31ac1a996ec5364ee2fa2777e95247ef"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/config.json",
+      "field": "/inputs/curvature_trial_parent/sha256",
+      "sha256": "9cc6a1d2964a1d7415853194dca4909ba3a1fc14889d3f7627d17b4a1a257dda"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/test_epoch201.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "2b999e1814e41955d71fc4cfedda9ad0b5177ab0b99a13c4114350bad8f25bdd"
+    },
+    {
+      "evidence": "results/cifar100_r18_gn_diagonal_curvature_20261212/full_j/test_epoch220.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "eaa242d708f8364610830b4ddc2542ea95958ce1bbbfefc3a8e76960e72be78a"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_full_j/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_full_j/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_full_j/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_full_j/test_epoch120.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5e0197b6e2e5d704f4cf6c789a395ba7122297896dcb70ab47b462857dbd957b"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_full_j/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "5e83eefa538900a0dd8c922bd50cd8fe31ac1a996ec5364ee2fa2777e95247ef"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_sigmoid/config.json",
+      "field": "/inputs/source_sha256",
+      "sha256": "76160ed4e4bdb2083f656f874f3944dc816ca8907df4d418226cf1332f2fa2b5"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_sigmoid/config.json",
+      "field": "/inputs/split_sha256",
+      "sha256": "b5d698b1f76d601f95444f3f972813957776ef3543ca9b4235573cc57ae57ba6"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_sigmoid/config.json",
+      "field": "/inputs/teacher_sha256",
+      "sha256": "7bd716f9db1ed59c8dae012aaa91135b0e51a68a084d63a39865429cd96962fe"
+    },
+    {
+      "evidence": "results/cifar100_r18_group_neuron_20261211/gn_sigmoid/test_epoch160.json",
+      "field": "/checkpoint_sha256",
+      "sha256": "e9ea2287de6ff2cf6d548aff1924d95bf6b3984b23054e406a9c14051e28a143"
     }
   ]
 }

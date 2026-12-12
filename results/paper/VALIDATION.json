@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "containers": 34,
-  "records": 1968,
-  "source_manifest_entries": 2022,
+  "containers": 35,
+  "records": 2227,
+  "source_manifest_entries": 2281,
   "full_epoch_histories": 171,
   "epoch_records": 24718,
   "pending_pairs": 0,
@@ -189,5 +189,14 @@
     "checkpoint_hashes_recomputed": 5,
     "same_source_and_training_images": true,
     "full_j_hard_forward_retested": true
+  },
+  "cifar100_gn_ecl_20261212": {
+    "test_count": 10000,
+    "training_images_per_epoch": 50000,
+    "gn_configurations_at_160": 12,
+    "completed_stages": 76,
+    "official_evaluations": 548,
+    "exported_records": 259,
+    "endpoint_and_peak_checkpoint_hashes_recomputed": 107
   }
 }
