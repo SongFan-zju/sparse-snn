@@ -12,6 +12,7 @@ def main():
     p.add_argument('--data', required=True, help='Extracted CIFAR directory or its parent')
     p.add_argument('--source', help='ReLU ANN for QAT; QCFS ANN for SNN adaptation')
     p.add_argument('--teacher', help='Frozen ReLU ANN for KD recipes')
+    p.add_argument('--teacher-target-cache', type=Path, help='Share exact CIFAR-100 KD targets across matched runs')
     p.add_argument('--thresholds', help='Optional saved channel thresholds for QAT initialization')
     p.add_argument('--output', required=True, help='New experiment directory')
     p.add_argument('--batch-size', type=int, help='Override the paper batch size for available memory')

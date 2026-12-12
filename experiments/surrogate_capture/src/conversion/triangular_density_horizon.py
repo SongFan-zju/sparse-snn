@@ -199,12 +199,13 @@ class _TriangularDensityHorizonEvent(torch.autograd.Function):
 
 class _CompactBF16DensityEvent(torch.autograd.Function):
     @staticmethod
-    def forward(ctx, currents, threshold):
+    def forward(ctx, currents, threshold, output_bf16):
         from .ecl_triangular_triton import hard_sequence_cuda
 
         ctx.save_for_backward(currents, threshold)
-        # The fused recurrence promotes its inputs to FP32 and emits FP32 charge.
-        return hard_sequence_cuda(currents, threshold, output_dtype=torch.float32)
+        # Compute the recurrence in FP32 and round the charge only when the next convolution needs BF16.
+        dtype = torch.bfloat16 if output_bf16 else torch.float32
+        return hard_sequence_cuda(currents, threshold, output_dtype=dtype)
 
     @staticmethod
     @once_differentiable
@@ -213,7 +214,43 @@ class _CompactBF16DensityEvent(torch.autograd.Function):
 
         currents, threshold = ctx.saved_tensors
         # The FP32 VJP is rounded once when stored in the original current dtype.
-        return triton_density_vjp(currents, threshold, gradient), None
+        return triton_density_vjp(currents, threshold, gradient), None, None
+
+
+class _RepeatedT2DensityEvent(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, current, threshold, output_bf16):
+        from .ecl_triangular_triton import hard_repeated_t2_cuda
+
+        ctx.save_for_backward(current, threshold)
+        dtype = torch.bfloat16 if output_bf16 else torch.float32
+        return hard_repeated_t2_cuda(current, threshold, dtype)
+
+    @staticmethod
+    @once_differentiable
+    def backward(ctx, gradient):
+        from .triangular_density_triton import triton_density_repeated_t2_vjp
+
+        current, threshold = ctx.saved_tensors
+        return triton_density_repeated_t2_vjp(current, threshold, gradient), None, None
+
+
+class _ResidualDensityEvent(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, residual, skip, threshold):
+        from .ecl_triangular_triton import hard_residual_cuda
+
+        ctx.save_for_backward(residual, skip, threshold)
+        return hard_residual_cuda(residual, skip, threshold)
+
+    @staticmethod
+    @once_differentiable
+    def backward(ctx, gradient):
+        from .triangular_density_triton import triton_density_residual_vjp
+
+        residual, skip, threshold = ctx.saved_tensors
+        residual_grad, skip_grad = triton_density_residual_vjp(residual, skip, threshold, gradient)
+        return residual_grad, skip_grad, None
 
 
 class TriangularDensityHorizonSequence(DualThresholdSequence):
@@ -225,22 +262,61 @@ class TriangularDensityHorizonSequence(DualThresholdSequence):
         self.max_future_steps = max_future_steps
         self.fused_events = fused_events
         self.compact_bf16_currents = compact_bf16_currents
+        self.channels_last_currents = False
+        self.conv_consumes_charge = False
+        self.fuse_residual_add = False
 
-    def forward(self, x):
+    def forward(self, x, *, output_bf16=False):
         if not torch.is_grad_enabled():
             return super().forward(x)
+        if self.conv_consumes_charge and torch.is_autocast_enabled():
+            output_bf16 = output_bf16 or torch.get_autocast_dtype('cuda') == torch.bfloat16
+        if self.channels_last_currents and x.ndim == 4 and self.threshold.numel() == 1:
+            # The scalar time recurrence has no dependence on the spatial layout.
+            packed = x.permute(0, 2, 3, 1).contiguous()
+            return self._surrogate(packed, output_bf16).permute(0, 3, 1, 2)
+        return self._surrogate(x, output_bf16)
+
+    def _compact_supported(self, x):
+        if not (self.compact_bf16_currents and x.dtype == torch.bfloat16 and self.fused_events
+                and x.is_cuda and x.is_contiguous() and x.numel() and self.timesteps in (2, 4)
+                and self.threshold.dtype == torch.float32 and self.threshold.numel() == 1
+                and not self.threshold.requires_grad and not self.remove_negative_cross_time
+                and self.max_future_steps is None):
+            return False
+        try:
+            import triton
+        except ImportError:
+            return False
+        return True
+
+    def forward_repeated(self, current, *, output_bf16=False):
+        if self.timesteps == 2 and torch.is_grad_enabled() and self._compact_supported(current):
+            output = _RepeatedT2DensityEvent.apply(current, self.threshold, output_bf16)
+            return output.flatten(0, 1)
+        packed = current.unsqueeze(0).expand(self.timesteps, *current.shape).flatten(0, 1)
+        return self(packed, output_bf16=output_bf16)
+
+    def forward_residual(self, residual, skip):
+        if (torch.is_grad_enabled() and residual.ndim == 4 and residual.shape == skip.shape
+                and residual.is_contiguous(memory_format=torch.channels_last)
+                and skip.is_contiguous(memory_format=torch.channels_last)
+                and skip.dtype == torch.float32):
+            packed = residual.permute(0, 2, 3, 1)
+            if self._compact_supported(packed):
+                other = skip.permute(0, 2, 3, 1)
+                output = _ResidualDensityEvent.apply(
+                    packed.unflatten(0, (self.timesteps, -1)),
+                    other.unflatten(0, (self.timesteps, -1)), self.threshold)
+                return output.flatten(0, 1).permute(0, 3, 1, 2)
+        return self(residual + skip)
+
+    def _surrogate(self, x, output_bf16):
+        if self._compact_supported(x):
+            currents = x.unflatten(0, (self.timesteps, -1))
+            output = _CompactBF16DensityEvent.apply(currents, self.threshold, output_bf16)
+            return output.flatten(0, 1)
         if self.compact_bf16_currents and x.dtype == torch.bfloat16:
-            if (self.fused_events and x.is_cuda and x.is_contiguous() and x.numel()
-                    and self.timesteps in (2, 4) and self.threshold.dtype == torch.float32
-                    and self.threshold.numel() == 1 and not self.threshold.requires_grad
-                    and not self.remove_negative_cross_time and self.max_future_steps is None):
-                try:
-                    import triton
-                except ImportError:
-                    pass
-                else:
-                    currents = x.unflatten(0, (self.timesteps, -1))
-                    return _CompactBF16DensityEvent.apply(currents, self.threshold).flatten(0, 1)
             x = x.float()
         currents = x.unflatten(0, (self.timesteps, -1))
         return _TriangularDensityHorizonEvent.apply(

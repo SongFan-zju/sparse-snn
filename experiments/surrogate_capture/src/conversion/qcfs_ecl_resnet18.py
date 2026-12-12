@@ -40,6 +40,12 @@ def install_qcfs(source, levels=2):
     return source
 
 
+def channel_threshold_layout(x, threshold):
+    """Check that a threshold broadcasts on the channel axis of contiguous NCHW."""
+    return (x.ndim == 4 and threshold.is_contiguous()
+            and threshold.shape in ((x.shape[1], 1, 1), (1, x.shape[1], 1, 1)))
+
+
 class DualThresholdSequence(nn.Module):
     """ECL Eq4/5: strict positive event, negative event after a positive count."""
     def __init__(self, threshold, timesteps=2, signed=True):
@@ -87,9 +93,12 @@ class ECLResNet18(nn.Module):
                     DualThresholdSequence(previous.thresh, timesteps, signed))
         self.eval().requires_grad_(False)
 
+    def _pack_images(self, images):
+        return images.unsqueeze(0).expand(self.timesteps, *images.shape).flatten(0, 1)
+
     def forward(self, images, *, return_prefix_logits=False):
         net = self.source
-        x = images.unsqueeze(0).expand(self.timesteps, *images.shape).flatten(0, 1)
+        x = self._pack_images(images)
         x = net.relu(net.bn1(net.conv1(x)))
         x = net.layer4(net.layer3(net.layer2(net.layer1(x))))
         features = net.avgpool(x).flatten(1).unflatten(0, (self.timesteps, len(images)))

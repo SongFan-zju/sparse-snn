@@ -2,11 +2,12 @@
 from __future__ import annotations
 
 import math
+import os
 
 import torch
 from torch.autograd.function import once_differentiable
 
-from .qcfs_ecl_resnet18 import DualThresholdSequence
+from .qcfs_ecl_resnet18 import DualThresholdSequence, channel_threshold_layout
 
 
 PAPER_SURROGATES = ('dspike', 'adali')
@@ -79,6 +80,25 @@ class _SignedPaperEvent(torch.autograd.Function):
 
 class _SignedPaperSequence(DualThresholdSequence):
     trace_observer = None
+    fused_events = os.environ.get('SPARSE_SNN_PAPER_SG_TRITON') == '1'
+    fused_channel_events = os.environ.get('SPARSE_SNN_PER_CHANNEL_SG_TRITON') == '1'
+
+    def forward(self, x):
+        if (self.fused_events and self.trace_observer is None and torch.is_grad_enabled()
+                and x.is_cuda and x.device == self.threshold.device and x.is_contiguous() and x.numel()
+                and x.dtype in (torch.float32, torch.bfloat16)
+                and self.threshold.dtype == torch.float32
+                and (self.threshold.numel() == 1 or self.fused_channel_events
+                     and channel_threshold_layout(x, self.threshold))
+                and self.timesteps in (2, 4) and x.shape[0] % self.timesteps == 0):
+            try:
+                from .paper_surrogates_triton import signed_events_cuda
+            except ImportError:
+                pass
+            else:
+                return signed_events_cuda(
+                    x, self.threshold, self.timesteps, self.method_name, self.parameters_for_slope)
+        return super().forward(x)
 
     def advance(self, current, state=None):
         if not torch.is_grad_enabled():
@@ -105,6 +125,7 @@ class _SignedPaperSequence(DualThresholdSequence):
 class DSpikeSequence(_SignedPaperSequence):
     """Fixed-temperature Dspike shape with ECL's positive and negative events."""
 
+    method_name = 'dspike'
     slope = staticmethod(dspike_slope)
 
     def __init__(self, threshold, timesteps, *, temperature=1.0):
@@ -115,6 +136,7 @@ class DSpikeSequence(_SignedPaperSequence):
 class AdaLiSequence(_SignedPaperSequence):
     """AdaLi gradient with the authored logarithmic shrinkage by default."""
 
+    method_name = 'adali'
     slope = staticmethod(adali_slope)
 
     def __init__(self, threshold, timesteps, *, schedule='log'):

@@ -19,25 +19,32 @@ _GENERATOR_VERSION = 2
 
 
 def _generated_unrolled_source(steps, *, remove_negative_cross_time=False,
-                               max_future_steps=None, channelwise=False):
+                               max_future_steps=None, channelwise=False, repeated=False, residual=False):
     if steps not in (2, 3, 4, 7, 15):
         raise ValueError('Only T2, T3, T4, T7 and T15 are generated')
     channel_args = ', CHANNELS: tl.constexpr, SPATIAL: tl.constexpr' if channelwise else ''
+    skip_arg = ', SKIP, RES_GRAD' if residual else ''
     load_threshold = ('tl.load(TH + (j // SPATIAL) % CHANNELS, active, other=1.)'
                       if channelwise else 'tl.load(TH)')
     lines = ['import triton', 'import triton.language as tl', '', '@triton.jit',
-             f'def kernel(X, TH, G, Y, N, BLOCK: tl.constexpr{channel_args}):',
+             f'def kernel(X, TH, G, Y, N{skip_arg}, BLOCK: tl.constexpr{channel_args}):',
              '    j = tl.program_id(0) * BLOCK + tl.arange(0, BLOCK)',
              '    active = j < N', f'    theta = {load_threshold}',
              '    prefix = tl.full((BLOCK,), 0., tl.float32)']
     redistribute = remove_negative_cross_time or max_future_steps is not None
     for s in range(steps):
         lines.append(f'    out_{s} = tl.full((BLOCK,), 0., tl.float32)')
-        lines.append(f'    g_{s} = tl.load(G + {s} * N + j, active, other=0.)')
+        lines.append(f'    g_{s} = tl.load(G + {s} * N + j, active, other=0.).to(tl.float32)')
         if redistribute:
             lines.append(f'    previous_{s} = tl.full((BLOCK,), 0., tl.float32)')
     for t in range(steps):
-        lines.append(f'    prefix = prefix + tl.load(X + {t} * N + j, active, other=0.)')
+        input_index = 'j' if repeated else f'{t} * N + j'
+        if residual:
+            lines.append(f'    x = tl.load(X + {input_index}, active, other=0.).to(tl.float32)')
+            lines.append(f'    skip = tl.load(SKIP + {input_index}, active, other=0.)')
+            lines.append('    prefix = prefix + (x + skip)')
+        else:
+            lines.append(f'    prefix = prefix + tl.load(X + {input_index}, active, other=0.)')
         if not redistribute:
             lines.append(f'    adj_{t} = g_{t} - g_{t+1}' if t+1 < steps else f'    adj_{t} = g_{t}')
         weight = '' if redistribute else f' * adj_{t}'
@@ -81,8 +88,16 @@ def _generated_unrolled_source(steps, *, remove_negative_cross_time=False,
                 lines.append(f'    previous_{s} = sensitivity_{s}')
             else:
                 lines.append(f'    out_{s} = out_{s} + (' + ' + '.join(terms) + ')')
-    for s in range(steps):
-        lines.append(f'    tl.store(Y + {s} * N + j, out_{s}, active)')
+    if repeated:
+        # The explicit expand path rounds each temporal VJP to BF16 before sum(dim=0).
+        lines.append('    a = out_0.to(tl.bfloat16).to(tl.float32)')
+        lines.append('    b = out_1.to(tl.bfloat16).to(tl.float32)')
+        lines.append('    tl.store(Y + j, a + b, active)')
+    else:
+        for s in range(steps):
+            lines.append(f'    tl.store(Y + {s} * N + j, out_{s}, active)')
+            if residual:
+                lines.append(f'    tl.store(RES_GRAD + {s} * N + j, out_{s}, active)')
     return '\n'.join(lines)+'\n'
 
 
@@ -141,14 +156,16 @@ def generated_source(steps):
     return _generated_loop_source(steps) if steps==15 else _generated_unrolled_source(steps)
 
 
-def _kernel(steps, *, remove_negative_cross_time=False, max_future_steps=None, channelwise=False):
-    key = (steps, remove_negative_cross_time, max_future_steps, channelwise)
+def _kernel(steps, *, remove_negative_cross_time=False, max_future_steps=None,
+            channelwise=False, repeated=False, residual=False):
+    key = (steps, remove_negative_cross_time, max_future_steps, channelwise, repeated, residual)
     if key in _KERNELS:
         return _KERNELS[key]
     import triton
-    if remove_negative_cross_time or max_future_steps is not None or channelwise:
+    if remove_negative_cross_time or max_future_steps is not None or channelwise or repeated or residual:
         source = _generated_unrolled_source(steps, remove_negative_cross_time=remove_negative_cross_time,
-                                            max_future_steps=max_future_steps, channelwise=channelwise)
+                                            max_future_steps=max_future_steps, channelwise=channelwise,
+                                            repeated=repeated, residual=residual)
     else:
         source = generated_source(steps)
     fingerprint=hashlib.sha256(source.encode()).hexdigest()[:16]
@@ -213,3 +230,28 @@ def triton_density_vjp(currents, threshold, output_gradient, *, remove_negative_
             x, theta, g, output, neurons, 128, *spatial_args, num_warps=4,
             enable_fp_fusion=False)
     return output
+
+
+def triton_density_repeated_t2_vjp(current, threshold, gradient):
+    import triton
+
+    gradient = gradient.contiguous()
+    output = torch.empty_like(current)
+    neurons = current.numel()
+    _kernel(2, repeated=True)[(triton.cdiv(neurons, 128),)](
+        current, threshold, gradient, output, neurons, 128, num_warps=4, enable_fp_fusion=False)
+    return output
+
+
+def triton_density_residual_vjp(residual, skip, threshold, gradient):
+    import triton
+
+    gradient = gradient.contiguous()
+    skip_gradient = torch.empty_like(skip)
+    residual_gradient = torch.empty_like(residual)
+    steps = len(residual)
+    neurons = residual.numel() // steps
+    _kernel(steps, residual=True)[(triton.cdiv(neurons, 128),)](
+        residual, threshold, gradient, skip_gradient, neurons, skip, residual_gradient,
+        128, num_warps=4, enable_fp_fusion=False)
+    return residual_gradient, skip_gradient

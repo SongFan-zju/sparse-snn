@@ -1,0 +1,128 @@
+{
+  "defaults": {
+    "architecture": "vgg16",
+    "base_width": 64,
+    "batch_size": 768,
+    "dataset": "cifar100",
+    "epochs": 160,
+    "eval_epochs": [],
+    "gradient_clip": 5.0,
+    "kd_weight": 0.5,
+    "lr": 0.008,
+    "max_count": 1,
+    "min_lr": 0.0001,
+    "momentum": 0.9,
+    "official_test_epochs": [
+      1,
+      5,
+      10,
+      20,
+      40,
+      80,
+      120,
+      160
+    ],
+    "seed": 2026100321,
+    "stage": "snn",
+    "teacher_architecture": "resnet18",
+    "teacher_base_width": 64,
+    "teacher_chunk": 512,
+    "temperature": 2.0,
+    "training_examples": 50000,
+    "use_full_cifar100_training_set": true,
+    "warmup_epochs": 5,
+    "weight_decay": 0.0005
+  },
+  "experiments": {
+    "vgg16_l2_t2_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 2,
+      "timesteps": 2
+    },
+    "vgg16_l2_t2_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 2,
+      "timesteps": 2
+    },
+    "vgg16_l2_t2_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 2,
+      "timesteps": 2
+    },
+    "vgg16_l2_t2_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 2,
+      "timesteps": 2
+    },
+    "vgg16_l2_t4_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "vgg16_l2_t4_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "vgg16_l2_t4_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "vgg16_l2_t4_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "vgg16_l4_t2_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 4,
+      "timesteps": 2
+    },
+    "vgg16_l4_t2_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 4,
+      "timesteps": 2
+    },
+    "vgg16_l4_t2_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 4,
+      "timesteps": 2
+    },
+    "vgg16_l4_t2_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 4,
+      "timesteps": 2
+    },
+    "vgg16_l4_t4_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    },
+    "vgg16_l4_t4_gn_atan": {
+      "method": "gn_atan",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    },
+    "vgg16_l4_t4_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    },
+    "vgg16_l4_t4_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    },
+    "vgg16_l4_t4_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    },
+    "vgg16_l4_t4_gn_triangular": {
+      "method": "gn_triangular",
+      "qcfs_levels": 4,
+      "timesteps": 4
+    }
+  }
+}

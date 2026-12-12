@@ -1,7 +1,9 @@
 """Paper recipes, independent of local experiment directories."""
 import json
+import math
 from pathlib import Path
 
+from src.conversion.group_neuron import GROUP_METHODS
 from src.conversion.paper_surrogates import PAPER_SURROGATES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,9 +32,17 @@ def recipe(name, path=DEFAULT_CONFIG):
     if cfg['stage'] not in ('ann', 'qat', 'snn'):
         raise ValueError('Expected ann, qat or snn stage')
     if cfg['method'] not in ('phase', 'triangular', 'atan', 'diagonal',
-                              'phase_triangular_density', 'phase_curvature', *PAPER_SURROGATES):
+                              'phase_triangular_density', 'phase_curvature', *PAPER_SURROGATES, *GROUP_METHODS):
         raise ValueError('Unknown surrogate method')
     horizon = cfg['timesteps']
+    if cfg.get('snn_from_scratch'):
+        if (cfg['dataset'], cfg['architecture'], cfg['stage'], cfg['method'], horizon,
+                cfg['max_count'], cfg.get('temporal_encoding', 'rate')) != (
+                'cifar100', 'resnet18', 'snn', 'phase_triangular_density', 4, 1, 'rate'):
+            raise ValueError('Random ECL training requires CIFAR100 ResNet18 with four-step Full J')
+        threshold = cfg.get('threshold_init')
+        if not isinstance(threshold, (int, float)) or not math.isfinite(threshold) or threshold <= 0:
+            raise ValueError('Random ECL training requires a finite positive threshold_init')
     if (not isinstance(horizon, int) or horizon < 1 or
             (horizon not in (2, 4) and cfg['method'] not in PAPER_SURROGATES)
             or cfg['max_count'] not in (1, 3)):
@@ -43,6 +53,18 @@ def recipe(name, path=DEFAULT_CONFIG):
             or cfg.get('temporal_encoding', 'rate') != 'rate'
             or cfg.get('train_event_thresholds', False)):
         raise ValueError('Paper surrogates require signed binary ResNet18/20 or VGG16 SNNs with fixed thresholds')
+    if cfg['method'] in GROUP_METHODS and (
+            cfg['stage'] != 'snn' or cfg['max_count'] != 1
+            or cfg['architecture'] not in ('resnet18', 'resnet20', 'resnet34', 'vgg16')
+            or cfg.get('temporal_encoding', 'rate') != 'rate' or cfg.get('train_event_thresholds', False)):
+        raise ValueError('Group Neuron requires a rate-coded ResNet18/20/34 or VGG16 SNN with fixed thresholds')
+    if 'gn_curvature_weight' in cfg:
+        weight = cfg['gn_curvature_weight']
+        if not isinstance(weight, (int, float)) or not math.isfinite(weight) or weight < 0:
+            raise ValueError('GN curvature weight must be nonnegative and finite')
+        if (cfg['dataset'], cfg['architecture'], cfg['method'], cfg['qcfs_levels'], horizon) != (
+                'cifar100', 'resnet18', 'gn_full_j', 4, 4):
+            raise ValueError('GN curvature requires CIFAR100 ResNet18 GN Full J at L=4 and T=4')
     if cfg['stage'] == 'snn':
         if cfg['method'] == 'atan' and (cfg['max_count'] != 1 or cfg['architecture'] == 'resnet50'):
             raise ValueError('ATan uses standard binary events on ResNet18/20/34 or VGG16')

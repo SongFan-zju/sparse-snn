@@ -16,19 +16,33 @@ def _local_slope(margin, use_atan: tl.constexpr):
 
 
 @triton.jit
+def _threshold_at(threshold, index, valid, channels: tl.constexpr, spatial: tl.constexpr):
+    if channels == 1:
+        theta = tl.load(threshold)
+    else:
+        theta = tl.load(threshold + (index // spatial) % channels, valid, other=1.)
+    return theta
+
+
+@triton.jit
 def _events_and_slopes(
     currents, threshold, outputs, slopes, neurons,
     steps: tl.constexpr, block: tl.constexpr, save_slopes: tl.constexpr,
-    use_atan: tl.constexpr,
+    use_atan: tl.constexpr, channels: tl.constexpr = 1, spatial: tl.constexpr = 1,
+    repeated: tl.constexpr = False, skip=None,
 ):
     index = tl.program_id(0) * block + tl.arange(0, block)
     valid = index < neurons
-    theta = tl.load(threshold)
+    theta = _threshold_at(threshold, index, valid, channels, spatial)
     membrane = tl.full((block,), 0, tl.float32) + theta * 0.5
     count = tl.full((block,), 0, tl.float32)
     for t in tl.static_range(steps):
         offset = index + t * neurons
-        membrane = membrane + tl.load(currents + offset, valid, 0)
+        source_offset = index if repeated else offset
+        current = tl.load(currents + source_offset, valid, 0).to(tl.float32)
+        if skip is not None:
+            current = current + tl.load(skip + offset, valid, 0)
+        membrane = membrane + current
         eligible = count >= 1
         event = (membrane > theta).to(tl.float32) - (
             (membrane <= -1.0e-3) & eligible
@@ -47,11 +61,11 @@ def _events_and_slopes(
 @triton.jit
 def _surrogate_bptt(
     gradient, threshold, slopes, input_gradient, neurons,
-    steps: tl.constexpr, block: tl.constexpr,
+    steps: tl.constexpr, block: tl.constexpr, channels: tl.constexpr, spatial: tl.constexpr,
 ):
     index = tl.program_id(0) * block + tl.arange(0, block)
     valid = index < neurons
-    theta = tl.load(threshold)
+    theta = _threshold_at(threshold, index, valid, channels, spatial)
     carry = tl.full((block,), 0, tl.float32)
     for t in tl.static_range(steps - 1, -1, -1):
         offset = index + t * neurons
@@ -69,9 +83,11 @@ class _SurrogateSequenceCUDA(torch.autograd.Function):
         outputs = torch.empty_like(currents)
         slopes = torch.empty_like(currents)
         neurons = currents.numel() // steps
+        ctx.channels = threshold.numel()
+        ctx.spatial = currents.shape[-2] * currents.shape[-1] if ctx.channels > 1 else 1
         _events_and_slopes[(triton.cdiv(neurons, 256),)](
             currents, threshold, outputs, slopes, neurons, steps, 256, True, use_atan,
-            enable_fp_fusion=False,
+            ctx.channels, ctx.spatial, enable_fp_fusion=False,
         )
         ctx.save_for_backward(threshold, slopes)
         ctx.steps = steps
@@ -86,7 +102,7 @@ class _SurrogateSequenceCUDA(torch.autograd.Function):
         neurons = gradient.numel() // ctx.steps
         _surrogate_bptt[(triton.cdiv(neurons, 256),)](
             gradient, threshold, slopes, input_gradient, neurons, ctx.steps, 256,
-            enable_fp_fusion=False,
+            ctx.channels, ctx.spatial, enable_fp_fusion=False,
         )
         return input_gradient, None, None, None
 
@@ -108,3 +124,22 @@ def hard_sequence_cuda(currents, threshold, *, output_dtype=None):
         enable_fp_fusion=False,
     )
     return outputs
+
+
+def hard_repeated_t2_cuda(current, threshold, output_dtype):
+    neurons = current.numel()
+    output = torch.empty((2, *current.shape), device=current.device, dtype=output_dtype)
+    _events_and_slopes[(triton.cdiv(neurons, 256),)](
+        current, threshold, output, output, neurons, 2, 256, False, False,
+        repeated=True, enable_fp_fusion=False)
+    return output
+
+
+def hard_residual_cuda(residual, skip, threshold):
+    steps = len(residual)
+    output = torch.empty_like(skip)
+    neurons = residual.numel() // steps
+    _events_and_slopes[(triton.cdiv(neurons, 256),)](
+        residual, threshold, output, output, neurons, steps, 256, False, False,
+        skip=skip, enable_fp_fusion=False)
+    return output

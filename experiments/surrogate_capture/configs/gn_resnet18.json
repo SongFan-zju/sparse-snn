@@ -1,0 +1,188 @@
+{
+  "defaults": {
+    "architecture": "resnet18",
+    "augmentation": "mixup_cutmix",
+    "base_width": 64,
+    "batch_size": 768,
+    "dataset": "cifar100",
+    "epochs": 160,
+    "eval_epochs": [],
+    "gradient_clip": 5.0,
+    "kd_weight": 0.5,
+    "lr": 0.008,
+    "max_count": 1,
+    "min_lr": 0.0001,
+    "momentum": 0.9,
+    "official_test_epochs": [
+      1,
+      5,
+      10,
+      20,
+      40,
+      80,
+      120,
+      160
+    ],
+    "seed": 2026100321,
+    "stage": "snn",
+    "teacher_chunk": 512,
+    "temperature": 2.0,
+    "training_examples": 50000,
+    "use_full_cifar100_training_set": true,
+    "warmup_epochs": 5,
+    "weight_decay": 0.0005
+  },
+  "experiments": {
+    "resnet18_l2_t2_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 2,
+      "teacher_architecture": "resnet18",
+      "teacher_base_width": 64,
+      "timesteps": 2
+    },
+    "resnet18_l2_t2_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 2,
+      "teacher_architecture": "resnet18",
+      "teacher_base_width": 64,
+      "timesteps": 2
+    },
+    "resnet18_l2_t2_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 2,
+      "teacher_architecture": "resnet18",
+      "teacher_base_width": 64,
+      "timesteps": 2
+    },
+    "resnet18_l2_t2_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 2,
+      "teacher_architecture": "resnet18",
+      "teacher_base_width": 64,
+      "timesteps": 2
+    },
+    "resnet18_l2_t4_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "resnet18_l2_t4_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "resnet18_l2_t4_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "resnet18_l2_t4_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 2,
+      "timesteps": 4
+    },
+    "resnet18_l4_t2_gn_adali": {
+      "method": "gn_adali",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 2
+    },
+    "resnet18_l4_t2_gn_dspike": {
+      "method": "gn_dspike",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 2
+    },
+    "resnet18_l4_t2_gn_full_j": {
+      "method": "gn_full_j",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 2
+    },
+    "resnet18_l4_t2_gn_sigmoid": {
+      "method": "gn_sigmoid",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 2
+    },
+    "resnet18_l4_t4_gn_adali": {
+      "batch_size": 1024,
+      "method": "gn_adali",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_atan": {
+      "batch_size": 1024,
+      "method": "gn_atan",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_curvature": {
+      "batch_size": 1024,
+      "gn_curvature_weight": 1.0,
+      "method": "gn_full_j",
+      "official_test_epochs": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160
+      ],
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_dspike": {
+      "batch_size": 1024,
+      "method": "gn_dspike",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_full_j": {
+      "batch_size": 1024,
+      "method": "gn_full_j",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_full_j_lr004": {
+      "batch_size": 1024,
+      "lr": 0.004,
+      "method": "gn_full_j",
+      "min_lr": 5e-05,
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_sigmoid": {
+      "batch_size": 1024,
+      "method": "gn_sigmoid",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    },
+    "resnet18_l4_t4_gn_triangular": {
+      "batch_size": 1024,
+      "method": "gn_triangular",
+      "qcfs_levels": 4,
+      "schedule": "warmup_cosine",
+      "timesteps": 4
+    }
+  }
+}

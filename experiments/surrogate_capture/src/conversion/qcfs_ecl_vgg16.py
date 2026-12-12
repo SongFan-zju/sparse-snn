@@ -121,8 +121,11 @@ class ECLVGG16(nn.Module):
                     _sequence(previous.thresh, timesteps, method))
         self.eval().requires_grad_(method != 'hard')
 
+    def _pack_images(self, images):
+        return images.unsqueeze(0).expand(self.timesteps, *images.shape).flatten(0, 1)
+
     def forward(self, images):
-        x = images.unsqueeze(0).expand(self.timesteps, *images.shape).flatten(0, 1)
+        x = self._pack_images(images)
         for stage in range(1, 6):
             x = getattr(self.source, f'layer{stage}')(x)
         for index in range(len(self.source.classifier) - 1):

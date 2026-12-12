@@ -1,0 +1,52 @@
+{
+  "defaults": {},
+  "experiments": {
+    "ecl_scratch": {
+      "architecture": "resnet18",
+      "augmentation": "mixup_cutmix",
+      "base_width": 64,
+      "batch_size": 768,
+      "dataset": "cifar100",
+      "epochs": 160,
+      "eval_epochs": [],
+      "gradient_clip": 5.0,
+      "kd_weight": 0.5,
+      "lr": 0.2,
+      "max_count": 1,
+      "method": "phase_triangular_density",
+      "min_lr": 0.0001,
+      "momentum": 0.9,
+      "official_test_epochs": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160
+      ],
+      "seed": 2026100321,
+      "snn_from_scratch": true,
+      "stage": "snn",
+      "teacher_chunk": 512,
+      "temperature": 2.0,
+      "threshold_init": 2.0,
+      "timesteps": 4,
+      "training_examples": 50000,
+      "use_full_cifar100_training_set": true,
+      "warmup_epochs": 5,
+      "weight_decay": 0.0005
+    }
+  }
+}

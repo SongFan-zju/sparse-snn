@@ -6,6 +6,8 @@ The `paper` branch is a compact research handoff for writing and reproducing the
 
 Training keeps the deterministic signed spiking forward and changes its backward pass. A triangular initial-phase distribution is shared across the complete neuron trajectory, producing a conditional-mean charge Jacobian. Deployment uses one deterministic SNN trajectory. L denotes source-ANN quantization levels and T the number of SNN timesteps.
 
+[Group Neuron training and tests](experiments/surrogate_capture/GROUP_NEURON.zh-CN.md) include the GN-specific mean-trajectory Jacobian, five surrogate controls, the optional diagonal curvature correction and a separate ECL run with a randomly initialized student.
+
 Start with these files:
 
 | Purpose | Entry |

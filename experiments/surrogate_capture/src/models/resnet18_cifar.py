@@ -37,7 +37,10 @@ class BasicBlock(nn.Module):
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         residual = self.relu1(self.bn1(self.conv1(x)))
         residual = self.bn2(self.conv2(residual))
-        return self.relu2(residual + self.shortcut(x))
+        shortcut = self.shortcut(x)
+        if getattr(self.relu2, 'fuse_residual_add', False):
+            return self.relu2.forward_residual(residual, shortcut)
+        return self.relu2(residual + shortcut)
 
 
 class ResNet18Cifar(nn.Module):

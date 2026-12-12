@@ -3,6 +3,7 @@ from contextlib import nullcontext
 from functools import partial
 import json
 import math
+import os
 from pathlib import Path
 import subprocess
 import time
@@ -47,16 +48,21 @@ def schedule(optimizer, cfg, epoch):
     return lr
 
 
+def teacher_probabilities(teacher, images, cfg):
+    with torch.no_grad():
+        return torch.cat([(teacher(x) / cfg['temperature']).softmax(1)
+                          for x in images.split(cfg['teacher_chunk'])])
+
+
 def train_step(runner, model, optimizer, images, y1, y2, lam, cfg, teacher=None, sparsifier=None,
-               *, autocast=nullcontext, scaler=None):
+               *, autocast=nullcontext, scaler=None, cached_targets=None, save_targets=None):
     optimizer.zero_grad(set_to_none=True)
     probabilities = None
     if cfg['kd_weight']:
         if teacher is None or teacher.training:
             raise ValueError('KD requires a frozen teacher in eval mode')
-        with torch.no_grad():
-            probabilities = torch.cat([(teacher(x) / cfg['temperature']).softmax(1)
-                                       for x in images.split(cfg['teacher_chunk'])])
+        probabilities = (teacher_probabilities(teacher, images, cfg)
+                         if cached_targets is None else cached_targets)
     with autocast():
         logits = runner(images)
         ce = lam * F.cross_entropy(logits, y1) + (1 - lam) * F.cross_entropy(logits, y2)
@@ -65,7 +71,9 @@ def train_step(runner, model, optimizer, images, y1, y2, lam, cfg, teacher=None,
         loss = ce + cfg['kd_weight'] * kd
     if not torch.isfinite(loss):
         raise RuntimeError('Nonfinite training loss')
-    if cfg.get('method') == 'phase_curvature':
+    if cfg.get('gn_curvature_weight', 0):
+        model.curvature_backward(logits, loss, cfg['kd_weight'], cfg['temperature'])
+    elif cfg.get('method') == 'phase_curvature':
         if runner is not model or cfg['kd_weight']:
             raise ValueError('Curvature phase uses one device and CE without KD')
         model.curvature_backward(logits, loss)
@@ -91,6 +99,8 @@ def train_step(runner, model, optimizer, images, y1, y2, lam, cfg, teacher=None,
         project_event_thresholds(model)
     row = dict(loss=float(loss.detach()), ce=float(ce.detach()), kd=float(kd.detach()),
                gradient_norm=float(norm))
+    if save_targets is not None:
+        save_targets(probabilities)
     if scaler is not None:
         row['optimizer_step_applied'] = scaler.get_scale() >= scale_before
         if not row['optimizer_step_applied'] and not math.isfinite(row['gradient_norm']):
@@ -99,7 +109,8 @@ def train_step(runner, model, optimizer, images, y1, y2, lam, cfg, teacher=None,
 
 
 def train_epoch(model, runner, optimizer, teacher, raw, labels, indices, streams, cfg, device,
-                *, capture=None, step_offset=0, update_offset=0, autocast=nullcontext, scaler=None):
+                *, capture=None, step_offset=0, update_offset=0, autocast=nullcontext, scaler=None,
+                teacher_epoch=None):
     model.train()
     order = indices[torch.randperm(len(indices), generator=streams['order']).numpy()]
     if cfg.get('augmentation')=='qcfs_author':
@@ -131,6 +142,12 @@ def train_epoch(model, runner, optimizer, teacher, raw, labels, indices, streams
     max_norm, steps, applied = 0., 0, 0
     for offset in range(0, len(order), cfg['batch_size']):
         chosen = order[offset:offset + cfg['batch_size']]
+        targets = save_targets = None
+        if teacher_epoch is not None:
+            tag = teacher_epoch.tag(chosen, streams)
+            targets = teacher_epoch.lookup(steps, offset, len(chosen), tag, device)
+            if teacher_epoch.targets is not None:
+                save_targets = partial(teacher_epoch.store, steps, offset, tag)
         step = step_offset + steps + 1
         recording = capture is not None and capture.wants(step)
         mix = {} if recording else None
@@ -151,7 +168,8 @@ def train_epoch(model, runner, optimizer, teacher, raw, labels, indices, streams
                                else 'mixed mean cross entropy',
                 loss_scale=1. if scaler is None else scaler.get_scale(), **mix)
         observation = train_step(runner, model, optimizer, images, y1, y2, lam, cfg, teacher,
-                                 autocast=autocast, scaler=scaler)
+                                 autocast=autocast, scaler=scaler, cached_targets=targets,
+                                 save_targets=save_targets)
         updated = observation.get('optimizer_step_applied', True)
         applied += int(updated)
         if recording:
@@ -168,6 +186,14 @@ def train_epoch(model, runner, optimizer, teacher, raw, labels, indices, streams
 
 
 def prepare_model(cfg, args, raw, roles, device):
+    if cfg.get('snn_from_scratch'):
+        if args.source or args.thresholds:
+            raise ValueError('Random ECL initialization requires no student weights or threshold file')
+        source = backbone(cfg)
+        # Only the threshold buffers are needed to construct the signed IF layers.
+        thresholds = {name: torch.tensor([float(cfg['threshold_init'])])
+                      for name, _ in activation_sites(source, cfg)}
+        return convert(install_qat(source, thresholds, cfg), cfg, training=True)
     if cfg['stage'] == 'ann':
         return load_ann(args.source, cfg) if args.source else backbone(cfg)
     if cfg['stage']=='qat' and cfg.get('qat_from_scratch',False):
@@ -212,18 +238,39 @@ def capture_code():
 
 
 def train(cfg, args, device):
+    from src.conversion.group_neuron import GROUP_METHODS, MEMBERS, set_gn_adali_epoch
+
+    base_epochs = cfg.get('continuation_base_epochs')
+    schedule_cfg = dict(cfg, epochs=base_epochs) if base_epochs else cfg
+    if base_epochs and (not args.resume or cfg['method'] not in GROUP_METHODS
+                        or not 0 < base_epochs < cfg['epochs']):
+        raise ValueError('GN continuation requires resume past the base schedule')
     if cfg['epochs'] < 1:
         raise ValueError('This preset describes an external ANN; use it for evaluation, not retraining')
     if cfg['kd_weight'] and not args.teacher:
         raise ValueError('This recipe requires --teacher (an ordinary ANN checkpoint)')
+    cache_root = getattr(args, 'teacher_target_cache', None)
+    if cache_root and (not cfg['kd_weight'] or cfg['dataset'] != 'cifar100'
+                       or cfg.get('augmentation') not in (None, 'crop_flip', 'mixup_cutmix')):
+        raise ValueError('Teacher target cache requires CIFAR-100 KD with crop/flip or Mixup/CutMix')
     amp = getattr(args, 'amp', 'none')
     capture_every = getattr(args, 'capture_every', 0)
+    scratch = cfg.get('snn_from_scratch', False)
+    if scratch and (args.source or args.thresholds or amp == 'float16' or args.data_parallel or capture_every):
+        raise ValueError('Random ECL training supports single-device FP32/BF16 with no source or capture')
+    gn_curvature = cfg.get('gn_curvature_weight', 0)
+    if gn_curvature and (args.data_parallel or amp == 'float16' or capture_every):
+        raise ValueError('GN curvature uses one device without FP16 scaling or gradient capture')
+    uses_probe = cfg.get('method') == 'phase_curvature' or gn_curvature
     if capture_every < 0:
         raise ValueError('--capture-every must be nonnegative')
-    if (amp != 'none' or capture_every) and (
-            cfg['method'] not in PAPER_SURROGATES or cfg['stage'] != 'snn'
-            or args.data_parallel or cfg.get('augmentation') == 'qcfs_author'):
-        raise ValueError('Capture and AMP use the single-device signed AdaLi/Dspike SNN recipe with crop/flip or mix augmentation')
+    if amp != 'none' or capture_every:
+        methods = PAPER_SURROGATES if capture_every else (*PAPER_SURROGATES, *GROUP_METHODS)
+        if scratch:
+            methods = (*methods, 'phase_triangular_density')
+        if (cfg['method'] not in methods or cfg['stage'] != 'snn' or args.data_parallel
+                or cfg.get('augmentation') == 'qcfs_author'):
+            raise ValueError('Capture or AMP requires a supported single-device SNN recipe with crop/flip or mix augmentation')
     if amp == 'float16' and device.type != 'cuda':
         raise ValueError('Float16 AMP requires CUDA')
     autocast = nullcontext if amp == 'none' else partial(torch.autocast, device.type, dtype=getattr(torch, amp))
@@ -261,6 +308,15 @@ def train(cfg, args, device):
         raise ValueError('Training image count differs from the declared recipe')
     model = (load_model(out / 'latest.pt', cfg, training=True) if saved else
              prepare_model(cfg, args, raw, roles, device)).to(device)
+    if scratch and device.type == 'cuda':
+        from src.conversion.triangular_density_horizon import TriangularDensityHorizonSequence
+        model.to(memory_format=torch.channels_last)
+        for node in model.modules():
+            if isinstance(node, TriangularDensityHorizonSequence):
+                node.fused_events = True
+                node.channels_last_currents = True
+                node.compact_bf16_currents = amp == 'bfloat16'
+                node.fuse_residual_add = amp == 'bfloat16'
     teacher_cfg = dict(cfg, architecture=cfg.get('teacher_architecture', cfg['architecture']),
                        base_width=cfg.get('teacher_base_width', cfg['base_width']))
     teacher = load_ann(args.teacher, teacher_cfg).to(device).eval().requires_grad_(False) if cfg['kd_weight'] else None
@@ -276,6 +332,11 @@ def train(cfg, args, device):
                   teacher_sha256=digest(args.teacher) if args.teacher else None,
                   thresholds_sha256=digest(args.thresholds) if args.thresholds else None,
                   split_sha256=digest(args.split_file) if cfg['dataset'] == 'cifar100' else None)
+    teacher_cache = None
+    if cache_root:
+        from src.teacher_cache import TeacherTargetCache
+        teacher_cache = TeacherTargetCache(cache_root, cfg, teacher_cfg, inputs['teacher_sha256'],
+                                           raw, labels, device)
     first, steps, applied, elapsed = 1, 0, 0, 0.
     if saved:
         if inputs['teacher_sha256'] != saved['inputs']['teacher_sha256'] or inputs['split_sha256'] != saved['inputs']['split_sha256']:
@@ -289,14 +350,14 @@ def train(cfg, args, device):
         if 'surrogate_state' in saved:
             restore_surrogate_state(model, saved['surrogate_state'])
         restore_rng(saved['rng'], streams)
-        if cfg.get('method') == 'phase_curvature':
+        if uses_probe:
             if 'probe_rng' not in saved:
                 raise ValueError('Curvature resume requires the saved probe RNG state')
             model.set_probe_rng_state(saved['probe_rng'])
         first, steps, elapsed = saved['epoch'] + 1, saved['steps'], saved['training_seconds']
         applied = saved.get('optimizer_updates', steps)
         if first > cfg['epochs']:
-            if settings and 'final_row' in saved and not (out/'summary.json').is_file():
+            if (settings or base_epochs) and 'final_row' in saved and not (out/'summary.json').is_file():
                 report(dict(status='complete', config=cfg, final=saved['final_row']), out/'summary.json')
             report(dict(status='already_complete', epoch=saved['epoch'], output=str(out)))
             return
@@ -305,6 +366,29 @@ def train(cfg, args, device):
                    torch_version=str(torch.__version__), training_examples=len(roles['training']))
     if amp != 'none':
         runtime['amp'] = amp
+    if scratch:
+        runtime.update(student_initialization='random', channels_last=device.type == 'cuda',
+                       event_backend='triton_with_pytorch_fallback' if device.type == 'cuda' else 'pytorch')
+    if gn_curvature:
+        runtime['gn_curvature'] = dict(weight=gn_curvature, probes_per_batch=1,
+                                      diagonal='Gauss-Newton of CE and temperature-scaled KD')
+    if cfg['method'] in GROUP_METHODS:
+        runtime.update(group_size=MEMBERS, channels_last=model.channels_last,
+                       event_backend='triton_with_pytorch_fallback' if cfg.get('gn_triton', True) else 'pytorch')
+        if cfg['method'] in ('gn_triangular', 'gn_atan', 'gn_dspike', 'gn_adali'):
+            runtime['surrogate_margin_units'] = 'member threshold spacing'
+    if teacher_cache is not None:
+        runtime['teacher_target_cache_key'] = teacher_cache.key
+    fused_channels = os.environ.get('SPARSE_SNN_PER_CHANNEL_SG_TRITON') == '1'
+    if cfg['method'] in PAPER_SURROGATES:
+        if os.environ.get('SPARSE_SNN_PAPER_SG_TRITON') != '1':
+            runtime['event_backend'] = 'pytorch'
+        else:
+            runtime['event_backend'] = ('triton_scalar_or_channel_with_pytorch_fallback' if fused_channels
+                                        else 'triton_scalar_with_pytorch_fallback')
+    elif cfg['method'] == 'atan':
+        runtime['event_backend'] = ('triton_scalar_or_channel_with_pytorch_fallback' if fused_channels
+                                    else 'triton_scalar_with_pytorch_fallback')
     save(out / 'config.json', dict(recipe=cfg, inputs=inputs, runtime=runtime), json_format=True)
     recorder = None
     if settings:
@@ -316,15 +400,17 @@ def train(cfg, args, device):
         result = dict(format_version=1, config=cfg, inputs=inputs, runtime=runtime,
                       model=cpu_state(model), optimizer=optimizer.state_dict(), rng=rng_state(streams),
                       epoch=epoch, steps=steps, training_seconds=seconds)
-        if cfg['method'] in PAPER_SURROGATES:
+        if scratch or cfg['method'] in (*PAPER_SURROGATES, *GROUP_METHODS):
             result.update(surrogate_state=surrogate_state(model), amp=amp, optimizer_updates=applied,
                           scaler=scaler.state_dict() if scaler is not None else None,
                           scheduler=dict(name=cfg.get('schedule','warmup_cosine'),
                                          completed_epoch=epoch, total_epochs=cfg['epochs'],
                                          lr=[group['lr'] for group in optimizer.param_groups]))
+        if base_epochs:
+            result['scheduler']['base_epochs'] = base_epochs
         if settings:
             result['capture_settings'] = settings
-        if cfg.get('method') == 'phase_curvature':
+        if uses_probe:
             result['probe_rng'] = model.get_probe_rng_state()
         return result
 
@@ -338,7 +424,7 @@ def train(cfg, args, device):
         save(out/'latest.pt', initial)
         del initial
     journal = out/'epochs.jsonl'
-    if recorder and saved and journal.exists():
+    if (recorder or base_epochs) and saved and journal.exists():
         rows = [line for line in journal.read_bytes().splitlines(keepends=True)
                 if line.endswith(b'\n') and json.loads(line)['epoch'] < first]
         temporary = journal.with_suffix('.pending')
@@ -352,11 +438,19 @@ def train(cfg, args, device):
         epoch_started = time.monotonic()
         if cfg['method'] == 'adali':
             set_adali_epoch(model, epoch, cfg['epochs'])
-        lr = schedule(optimizer, cfg, epoch)
+        if cfg['method'] == 'gn_adali':
+            set_gn_adali_epoch(model, min(epoch, schedule_cfg['epochs']), schedule_cfg['epochs'])
+        lr = schedule(optimizer, schedule_cfg, min(epoch, schedule_cfg['epochs']))
         if recorder:
             recorder.start_epoch(epoch)
-        row = train_epoch(model, runner, optimizer, teacher, raw, labels, roles['training'], streams, cfg, device,
-                          capture=recorder, step_offset=steps, update_offset=applied, autocast=autocast, scaler=scaler)
+        cached_epoch = (teacher_cache.epoch(epoch, len(roles['training']), cfg['batch_size'])
+                        if teacher_cache is not None else nullcontext())
+        with cached_epoch as teacher_epoch:
+            row = train_epoch(model, runner, optimizer, teacher, raw, labels, roles['training'], streams, cfg, device,
+                              capture=recorder, step_offset=steps, update_offset=applied, autocast=autocast,
+                              scaler=scaler, teacher_epoch=teacher_epoch)
+            if teacher_epoch is not None:
+                row.update(teacher_epoch.finish())
         epoch_steps = row.pop('steps')
         skipped = row.pop('skipped_optimizer_steps', 0)
         steps += epoch_steps
@@ -380,7 +474,7 @@ def train(cfg, args, device):
         if (recorder or epoch == 1 or epoch % args.checkpoint_every == 0 or epoch == stop_epoch
                 or epoch in cfg['eval_epochs'] or epoch in cfg.get('official_test_epochs', [])):
             current = checkpoint(epoch, row['training_seconds'])
-            if not recorder:
+            if not recorder and not base_epochs:
                 save(out / 'latest.pt', current)
             if (epoch in cfg['eval_epochs'] or epoch == cfg['epochs']
                     or epoch in cfg.get('official_test_epochs', [])
@@ -398,7 +492,7 @@ def train(cfg, args, device):
                             unadapted=False, metrics=metrics), out / f'test_epoch{epoch}.json')
         with journal.open('a') as handle:
             handle.write(json.dumps(row, allow_nan=False) + '\n')
-        if recorder:
+        if recorder or (base_epochs and current is not None):
             current['final_row'] = row
             save(out / 'latest.pt', current)
         report(row)

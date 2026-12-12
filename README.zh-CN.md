@@ -6,6 +6,8 @@
 
 训练前向仍采用确定性的 signed 脉冲，只替换反向。把同一三角分布初始相位作用于完整神经元轨迹，计算条件平均输出电荷的 Jacobian，处理发放、复位与后续撤回之间的时间信用。部署只运行一条确定性 SNN 轨迹。L 表示来源 ANN 的量化级数，T 表示 SNN 时间步。
 
+[Group Neuron 训练与测试](experiments/surrogate_capture/GROUP_NEURON.zh-CN.md) 包括从 GN 发放规则推导的 Full J、五种替代梯度对照、可选的二阶修正和独立的 ECL 随机初始化实验。
+
 建议按下面的入口阅读：
 
 | 内容 | 入口 |

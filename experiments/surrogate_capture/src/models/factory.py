@@ -53,6 +53,18 @@ def install_qat(model, thresholds, cfg):
 
 def convert(source, cfg, *, training=False):
     t, cap = cfg['timesteps'], cfg['max_count']
+    from src.conversion.group_neuron import GROUP_METHODS, GroupResNet18, GroupVGG16
+    if cfg['method'] in GROUP_METHODS:
+        if training and cfg.get('gn_curvature_weight', 0):
+            from src.conversion.group_curvature import CurvatureGroupResNet18
+            return CurvatureGroupResNet18(
+                source, strength=cfg['gn_curvature_weight'], seed=cfg['seed'],
+                use_triton=cfg.get('gn_triton', True), channels_last=cfg.get('gn_channels_last', True)
+            ).requires_grad_(True)
+        group_model = GroupVGG16 if cfg['architecture'] == 'vgg16' else GroupResNet18
+        model = group_model(source, t, cfg['method'], use_triton=cfg.get('gn_triton', True),
+                            channels_last=cfg.get('gn_channels_last', True))
+        return model.requires_grad_(training)
     if cfg['architecture'] in ('resnet20', 'resnet34', 'vgg16') and cap != 1:
         raise ValueError('This CNN uses fixed standard binary events')
     encoding = cfg.get('temporal_encoding', 'rate')
@@ -165,6 +177,9 @@ def load_model(path, cfg, *, training=False, allow_encoding_change=False):
         return load_qat(path, cfg)
     saved, state = read_checkpoint(path)
     recorded = saved.get('config', {})
+    from src.conversion.group_neuron import GROUP_METHODS
+    if (cfg['method'] in GROUP_METHODS) != (recorded.get('method') in GROUP_METHODS) and recorded:
+        raise ValueError('Checkpoint neuron type differs from requested recipe')
     if (recorded.get('temporal_encoding', 'rate') != cfg.get('temporal_encoding', 'rate')
             and not allow_encoding_change):
         raise ValueError('Checkpoint temporal encoding differs; only explicit conversion initialization may change it')

@@ -1,11 +1,12 @@
 """Standard ATan (alpha=2) backward on normalized signed-ECL margins."""
 
 import math
+import os
 
 import torch
 from torch.autograd.function import once_differentiable
 
-from .qcfs_ecl_resnet18 import DualThresholdSequence, ECLResNet18
+from .qcfs_ecl_resnet18 import DualThresholdSequence, ECLResNet18, channel_threshold_layout
 
 
 def atan_slope(margin):
@@ -34,6 +35,8 @@ class _ATanEvent(torch.autograd.Function):
 
 
 class ATanSequence(DualThresholdSequence):
+    fused_channel_events = os.environ.get('SPARSE_SNN_PER_CHANNEL_SG_TRITON') == '1'
+
     def __init__(self, threshold, timesteps, *, fused_cuda=True):
         super().__init__(threshold, timesteps=timesteps, signed=True)
         self.fused_cuda = fused_cuda
@@ -41,11 +44,16 @@ class ATanSequence(DualThresholdSequence):
     def forward(self, x):
         if not torch.is_grad_enabled():
             return super().forward(x)
+        if x.dtype == torch.bfloat16:
+            # Keep the ECL membrane and emitted charge in FP32, as in the BF16 Full J runs.
+            x = x.float()
         if (self.fused_cuda and self.timesteps in (2, 3, 4, 7)
                 and x.is_cuda and x.device == self.threshold.device
                 and x.dtype == self.threshold.dtype == torch.float32
                 and x.is_contiguous() and x.requires_grad and x.numel()
-                and x.shape[0] % self.timesteps == 0 and self.threshold.numel() == 1
+                and x.shape[0] % self.timesteps == 0
+                and (self.threshold.numel() == 1 or self.fused_channel_events
+                     and channel_threshold_layout(x, self.threshold))
                 and self.threshold.ndim <= x.ndim):
             try:
                 from .ecl_triangular_triton import atan_sequence_cuda
